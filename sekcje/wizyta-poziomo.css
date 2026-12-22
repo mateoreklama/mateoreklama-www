@@ -1,0 +1,26 @@
+.wiz { overflow: clip; }
+.wiz__wrap { position: relative; min-height: calc(100svh - var(--head-h)); display: flex; flex-direction: column; justify-content: center; }
+.wiz__track { display: flex; align-items: stretch; gap: clamp(1.25rem, 3vw, 3rem); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; padding: clamp(2rem, 4vw, 3.5rem) max(var(--gut), calc((100% - var(--max)) / 2)); scroll-padding-inline: max(var(--gut), calc((100% - var(--max)) / 2)); }
+.wiz__kroki { list-style: none; padding: 0; display: flex; gap: inherit; flex: none; }
+.wiz__panel { flex: none; scroll-snap-align: start; }
+.wiz__intro { width: clamp(17rem, 30vw, 27rem); align-self: center; }
+.wiz__intro p { margin-top: 1.5rem; color: var(--tekst-2); }
+.wiz__krok { background: var(--tlo); width: clamp(16rem, 24vw, 22rem); border-top: 1px solid var(--linia); padding-top: 1.5rem; display: flex; flex-direction: column; gap: .75rem; min-height: min(22rem, 52svh); }
+.wiz__nr { font: 400 clamp(4rem, 7vw, 6.5rem)/.85 var(--f-head); color: var(--akcent); font-variant-numeric: lining-nums; margin-bottom: auto; }
+.wiz__krok h3 { font-weight: 400; font-size: clamp(1.9rem, 2.6vw, 2.4rem); }
+.wiz__krok p { color: var(--tekst-2); font-size: 1.0625rem; }
+.wiz__bar { display: none; }
+.wiz.is-pin .wiz__wrap { height: calc(100svh - var(--head-h)); min-height: 0; overflow: clip; }
+.wiz.is-pin .wiz__track { overflow: visible; scroll-snap-type: none; will-change: transform; width: max-content; }
+.wiz.is-pin .wiz__bar { display: block; position: absolute; left: max(var(--gut), calc((100% - var(--max)) / 2)); right: max(var(--gut), calc((100% - var(--max)) / 2)); bottom: 2.25rem; height: 1px; background: var(--linia); }
+.wiz.is-pin .wiz__bar i { display: block; height: 3px; margin-top: -1px; background: var(--akcent); transform: scaleX(0); transform-origin: left; }
+@media (max-width: 56.25rem) {
+  .wiz__wrap { min-height: 0; display: block; }
+  .wiz__track { display: block; overflow: visible; scroll-snap-type: none; padding-block: clamp(3rem, 12vw, 4.5rem); }
+  .wiz__intro { width: auto; margin-bottom: 2.5rem; }
+  .wiz__kroki { flex-direction: column; gap: 0; }
+  .wiz__krok { width: auto; min-height: 0; display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); grid-template-areas: "nr h" "nr p"; column-gap: 1.25rem; row-gap: .4rem; padding-block: 1.5rem 1.75rem; }
+  .wiz__nr { grid-area: nr; font-size: 4.25rem; margin: 0; }
+  .wiz__krok h3 { grid-area: h; font-size: 1.75rem; }
+  .wiz__krok p { grid-area: p; }
+}

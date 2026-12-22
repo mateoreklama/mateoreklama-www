@@ -1,0 +1,14 @@
+/* === grupy-uslug === */
+.gu__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--gap); align-items: start; }
+.gu--r .gu__grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+.gu--r .gu__foto { order: 2; }
+.gu__foto { position: sticky; top: calc(var(--head-h) + 2rem); aspect-ratio: 4 / 5; overflow: hidden; background: var(--c-surface); }
+.gu__foto picture, .gu__foto img { width: 100%; height: 100%; object-fit: cover; }
+.gu__ksz0 { border-radius: 999px 999px var(--r) var(--r); } .gu__ksz1 { border-radius: var(--r) 10rem var(--r) var(--r); } .gu__ksz2 { border-radius: var(--r) var(--r) var(--r) 10rem; }
+.gu__n { display: block; font: var(--w-head, 600) clamp(3rem, 6vw, 5rem)/1 var(--f-head); color: var(--tekst-2); font-variant-numeric: tabular-nums; }
+.gu__body h2 { margin-top: .75rem; }
+.gu__body > p { margin-top: 1rem; color: var(--tekst-2); }
+.gu__rows { list-style: none; padding: 0; margin-top: 2rem; }
+.gu__rows li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem; padding-block: 1.1rem; border-top: 1px solid var(--linia); }
+.gu__rows h3 { font-size: 1.1875rem; } .gu__rows p { margin-top: .25rem; color: var(--tekst-2); }
+@media (max-width: 56.25rem) { .gu__grid, .gu--r .gu__grid { grid-template-columns: minmax(0, 1fr); } .gu--r .gu__foto { order: 0; } .gu__foto { position: static; aspect-ratio: 4 / 3; max-width: 30rem; } }

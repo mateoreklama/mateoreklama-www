@@ -1,0 +1,8 @@
+.kad { background: var(--tlo); }
+.kad__ramka { position: relative; height: calc(100svh - var(--head-h)); min-height: 28rem; overflow: clip; display: grid; place-items: end start; }
+.kad__img { position: absolute; inset: 0; z-index: 0; }
+.kad__img picture, .kad__img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.kad__ramka::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(0deg, color-mix(in oklch, var(--c-dark) 90%, transparent), transparent 70%); pointer-events: none; }
+.kad__t { position: relative; z-index: 2; margin: 0; padding: clamp(1.5rem, 5vw, 4rem) var(--gut); max-width: 18ch; font: 400 clamp(2.2rem, 5.4vw, 5rem)/1.05 var(--f-head); color: var(--c-dark-ink); }
+.kad.is-pin .kad__ramka { clip-path: inset(14% 26% 14% 26%); }
+@media (max-width: 56.25rem) { .kad__ramka { height: 70svh; } }

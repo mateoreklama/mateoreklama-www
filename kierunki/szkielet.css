@@ -1,0 +1,17 @@
+/* Kierunek "Szkielet": neutralny punkt wyjścia dla silnika, bez charakteru branży (szare tło, stalowy akcent, fonty systemowe, zero plików fontów).
+   To NIE jest wygląd do wdrożenia: nowy projekt pisze własny kierunek `kierunki/<nazwa>.css` z briefu branży i usuwa ten plik z kopii. */
+@layer tokens {
+  :root {
+    --c-bg: #f4f4f2; --c-surface: #e6e6e2; --c-ink: #1d1f20; --c-ink-soft: #4a4d4f;
+    --c-brand: #3b5b73; --c-brand-ink: #ffffff; --c-dark: #25282a; --c-dark-ink: #eceeed;
+    --c-accent: #cfd6d2; --c-accent-ink: #1d1f20; --c-line: #cfcfca; --c-focus: #3b5b73;
+    --f-head: system-ui, -apple-system, "Segoe UI", sans-serif; --f-body: system-ui, -apple-system, "Segoe UI", sans-serif;
+    --w-head: 700; --ls-head: -.02em;
+    --t-h1: clamp(2.2rem, 5vw, 4rem); --t-h2: clamp(1.7rem, 3.4vw, 2.75rem); --t-h3: 1.2rem;
+    --head-bg: var(--c-bg); --head-ink: var(--c-ink); --head-focus: var(--c-brand); --head-btn-bg: var(--c-brand); --head-btn-ink: var(--c-brand-ink);
+    --r: .5rem; --btn-r: .5rem;
+  }
+}
+@layer components {
+  :where(.tel, .ep__n, .kk__card, .zt__row dt) { font-variant-numeric: lining-nums tabular-nums; }
+}

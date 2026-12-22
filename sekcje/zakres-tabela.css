@@ -1,0 +1,9 @@
+/* === zakres-tabela === */
+.zt__head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 1.5rem var(--gap); align-items: start; margin-bottom: clamp(1.5rem, 3vw, 2.5rem); }
+.zt__head p { color: var(--tekst-2); }
+.zt__head .akcje { margin-top: 1.5rem; }
+.zt__rows { border-top: 3px solid var(--tekst); }
+.zt__row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: .5rem var(--gap); padding-block: 1rem; border-bottom: 1px solid var(--linia); }
+.zt__row dt { font: 700 1.25rem/1.2 var(--f-head); letter-spacing: -.02em; }
+.zt__row dd { color: var(--tekst-2); }
+@media (max-width: 56.25rem) { .zt__head, .zt__row { grid-template-columns: minmax(0, 1fr); } }

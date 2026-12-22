@@ -1,0 +1,3 @@
+# DEMO: blokada indeksowania wersji podglądowej.
+User-agent: *
+Disallow: /

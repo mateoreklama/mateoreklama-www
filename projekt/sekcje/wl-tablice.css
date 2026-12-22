@@ -1,0 +1,7 @@
+.tb{background:var(--sciana);overflow:clip}.tb h2{max-width:20ch}
+.tb-l{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;view-timeline:--tb block}
+.tb-l li{position:relative;padding-top:5rem;transform-origin:50% 0}.tb-l li:nth-child(2){padding-top:8rem}
+.tb-l li::before{content:"";position:absolute;inset:0 18% auto;height:5rem;border:solid var(--c-line);border-width:0 .35rem}.tb-l li:nth-child(2)::before{height:8rem}
+.tb-l li>div{background:var(--noc);border-radius:1.2rem;padding:2rem;min-height:16rem}.tb-l h3{margin:1.4rem 0 .7rem;font-size:1.6rem}.tb-l p{color:var(--cichy)}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.tb-l li{animation:buja3 linear both;animation-timeline:--tb;animation-range:entry 0 cover 65%}@keyframes buja3{0%{rotate:6deg}30%{rotate:-4deg}55%{rotate:2.5deg}80%{rotate:-1deg}100%{rotate:0deg}}}}
+@media(max-width:60rem){.tb-l{grid-template-columns:minmax(0,1fr);gap:0;margin-top:1rem}.tb-l li,.tb-l li:nth-child(n){padding-top:2.5rem}.tb-l li::before,.tb-l li:nth-child(n)::before{height:2.5rem}.tb-l li>div{min-height:0}}

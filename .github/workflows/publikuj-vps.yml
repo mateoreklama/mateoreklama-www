@@ -1,0 +1,85 @@
+# Publikacja na serwer cyberfolks (FTPS). Tylko ręcznie: Actions -> Publikuj na serwer -> Run workflow.
+# Sekrety (Settings -> Secrets and variables -> Actions): FTP_HOST, FTP_USER, FTP_PASSWORD, PODGLAD_TOKEN.
+name: Publikuj na serwer
+on:
+  workflow_dispatch:
+    inputs:
+      tryb:
+        description: "zaslepka = publicznie strona w przygotowaniu (pełna po ?podglad=TOKEN), publikacja = strona dla wszystkich"
+        type: choice
+        options: [zaslepka, publikacja]
+        default: zaslepka
+      folder:
+        description: "Folder względem korzenia konta FTP, które widzi public_html (domyślnie ./ = korzeń public_html)"
+        type: string
+        default: ./
+      port:
+        description: "Port FTP (zwykle 21)"
+        type: string
+        default: "21"
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Budowa wersji produkcyjnej
+        env:
+          OUT: ${{ runner.temp }}/prod
+          TRYB: ${{ inputs.tryb }}
+          TOKEN: ${{ secrets.PODGLAD_TOKEN }}
+        run: |
+          if [ "$TRYB" = "zaslepka" ]; then bash tools/build_prod.sh "$TOKEN"; else bash tools/build_prod.sh; fi
+      - name: Wysyłka FTPS (lftp)
+        env:
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          HOST: ${{ secrets.FTP_HOST }}
+          USER_FTP: ${{ secrets.FTP_USER }}
+          PORT: ${{ inputs.port }}
+          DIR: ${{ inputs.folder }}
+        run: |
+          sudo apt-get install -y lftp >/dev/null
+          # serwer nie wysyła certyfikatu pośredniego: pobieramy go z adresu z certyfikatu serwera i weryfikujemy łańcuch do zaufanego głównego
+          CA="$RUNNER_TEMP/ca.pem"; cp /etc/ssl/certs/ca-certificates.crt "$CA"
+          openssl s_client -starttls ftp -connect "$HOST:$PORT" </dev/null 2>/dev/null | openssl x509 -outform PEM > "$RUNNER_TEMP/leaf.pem"
+          AIA=$(openssl x509 -in "$RUNNER_TEMP/leaf.pem" -noout -ext authorityInfoAccess | grep -o 'http[^ ]*\.\(cer\|crt\|der\)' | head -1)
+          echo "Certyfikat pośredni: pobrano z adresu AIA (${AIA:+ok})"
+          curl -fsSL "$AIA" -o "$RUNNER_TEMP/inter.cer"
+          (openssl x509 -inform DER -in "$RUNNER_TEMP/inter.cer" 2>/dev/null || openssl x509 -in "$RUNNER_TEMP/inter.cer") >> "$CA"
+          # UWAGA: lftp dopisuje nazwę katalogu źródłowego do celu, gdy cel kończy się ukośnikiem (powstawał /src/ na serwerze).
+          # Dlatego źródło jest z ukośnikiem na końcu, a cel bez ukośnika ("./" -> ".").
+          SRC="$RUNNER_TEMP/prod/src/"
+          TARGET="${DIR%/}"; [ -z "$TARGET" ] && TARGET="."
+          echo "Cel na serwerze: $TARGET"
+          lftp --env-password -u "$USER_FTP" -p "$PORT" "$HOST" <<EOF
+          set ftp:ssl-force true
+          set ftp:ssl-protect-data true
+          set ssl:verify-certificate true
+          set ssl:ca-file "$RUNNER_TEMP/ca.pem"
+          set net:max-retries 2
+          set cmd:fail-exit true
+          set ftp:passive-mode true
+          set net:timeout 20
+          set cache:enable false
+          mkdir -p -f "$TARGET"
+          mirror -R --verbose=1 --parallel=3 "$SRC" "$TARGET"
+          bye
+          EOF
+      - name: Weryfikacja na żywo (czy serwer serwuje nowy index.html)
+        env:
+          TRYB: ${{ inputs.tryb }}
+          TOKEN: ${{ secrets.PODGLAD_TOKEN }}
+          DIR: ${{ inputs.folder }}
+        run: |
+          case "$DIR" in ./|.|"") ;; *) echo "Folder testowy ($DIR): pomijam weryfikację"; exit 0;; esac
+          DOMENA=$(grep -o 'rel="canonical" href="https://[^/"]*' "$RUNNER_TEMP/prod/src/index.html" | sed 's#.*https://##')
+          [ -n "$DOMENA" ] || { echo "Brak canonical w index.html: pomijam weryfikację"; exit 0; }
+          WANT=$(sha256sum "$RUNNER_TEMP/prod/src/index.html" | cut -d' ' -f1)
+          COOKIE=""; [ "$TRYB" = "zaslepka" ] && COOKIE="podglad=$TOKEN"
+          for i in 1 2 3 4; do
+            GOT=$(curl -s -m 30 -H "Cookie: $COOKIE" "https://$DOMENA/?v=$RANDOM" | sha256sum | cut -d' ' -f1)
+            [ "$GOT" = "$WANT" ] && { echo "OK: serwer serwuje nowy index.html"; exit 0; }
+            echo "próba $i: inny index.html niż zbudowany, czekam"; sleep 10
+          done
+          echo "::error::Serwer nie serwuje nowego index.html (wysyłka mogła trafić w złe miejsce)"; exit 1

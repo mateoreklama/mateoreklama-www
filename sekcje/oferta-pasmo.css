@@ -1,0 +1,27 @@
+/* === oferta-pasmo === */
+.op__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1.5rem; margin-bottom: clamp(1.5rem, 3vw, 2.5rem); }
+.op__side { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; }
+.op__nav, .op__btn { display: none; }
+.op__head p { margin-top: .75rem; max-width: 48ch; color: var(--tekst-2); }
+.op__track { display: flex; gap: .75rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: .25rem max(var(--gut), calc((100% - var(--max)) / 2)) 1.5rem; scroll-padding-inline: max(var(--gut), calc((100% - var(--max)) / 2)); overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: var(--c-accent) transparent; }
+.op__track > li { flex: 0 0 min(19rem, 78vw); scroll-snap-align: start; }
+.op__card { position: relative; display: block; aspect-ratio: 3 / 4; overflow: hidden; background: var(--c-dark); }
+.op__img, .op__img picture, .op__img img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.op__img img { object-fit: cover; transition: transform .6s var(--ease); }
+.op__card:hover .op__img img { transform: scale(1.04); }
+.op__cap { position: absolute; inset: auto 0 0; display: grid; gap: .35rem; padding: 5.5rem 1.25rem 1.25rem; color: var(--c-foto-ink); background: linear-gradient(transparent, var(--c-scrim-mid) 38%, var(--c-scrim)); }
+.op__t { font: 700 1.375rem/1.15 var(--f-head); letter-spacing: -.02em; }
+.op__d { font-size: .9375rem; color: var(--c-foto-ink); }
+@media (prefers-reduced-motion: reduce) { .op__img img { transition: none; } }
+
+/* Przeciąganie myszką i strzałki tylko tam, gdzie jest mysz i JS; na telefonie zostaje natywne przewijanie palcem */
+.op__img img { -webkit-user-drag: none; user-select: none; }
+@media (hover: hover) and (pointer: fine) {
+  .js .op__nav { display: inline-flex; gap: .5rem; }
+  .js .op__btn { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 1.5px solid currentColor; border-radius: var(--btn-r, 0); background: transparent; color: inherit; cursor: pointer; transition: background-color .2s, color .2s, opacity .2s; }
+  .js .op__btn:hover:not(:disabled) { background: var(--tekst); color: var(--tlo); border-color: var(--tekst); }
+  .js .op__btn:disabled { opacity: .35; cursor: not-allowed; border-style: dashed; }
+  .js .op__track { cursor: grab; }
+  .js .op__track[data-drag] { cursor: grabbing; scroll-snap-type: none; user-select: none; }
+  .js .op__track[data-drag] a { pointer-events: none; }
+}

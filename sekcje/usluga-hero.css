@@ -1,0 +1,10 @@
+/* === usluga-hero === */
+.uh { padding-block: clamp(1.5rem, 3vw, 2.5rem) clamp(2rem, 4vw, 3.5rem); }
+.uh__grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 2rem var(--gap); align-items: center; }
+.uh h1 { margin-block: 1.25rem 1.25rem; line-height: 1; max-width: 14ch; }
+.uh__lead { font-size: var(--t-lead); margin-bottom: 1.5rem; }
+.uh__foto { position: relative; aspect-ratio: 4 / 5; max-height: min(34rem, 70vh); border-radius: 0; overflow: hidden; }
+.uh__foto::after { content: ""; position: absolute; right: 0; bottom: 0; width: 28%; height: 14%; background: var(--c-accent);  }
+.uh__foto img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 56.25rem) { .uh__grid { grid-template-columns: minmax(0, 1fr); } .uh__foto { aspect-ratio: 4 / 3; max-height: none; border-radius: 0; } }
+.uh__foto picture { display: block; height: 100%; }

@@ -1,0 +1,8 @@
+/* === etapy-sticky === */
+.ep__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2rem var(--gap); align-items: start; }
+.ep__grid h2 { position: sticky; top: calc(var(--head-h) + 2rem); max-width: 14ch; }
+.ep__list { list-style: none; padding: 0; border-top: 1px solid var(--tekst); }
+.ep__list li { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 1.25rem; align-items: baseline; padding-block: 1.25rem; border-bottom: 1px solid var(--tekst); }
+.ep__n { font: 700 clamp(2.25rem, 4vw, 3.25rem)/1 var(--f-head); letter-spacing: 0; text-align: left; font-variant-numeric: lining-nums tabular-nums; }
+.ep__list p { margin-top: .35rem; }
+@media (max-width: 56.25rem) { .ep__grid { grid-template-columns: minmax(0, 1fr); } .ep__grid h2 { position: static; } .ep__list li { grid-template-columns: 3.5rem minmax(0, 1fr); } }

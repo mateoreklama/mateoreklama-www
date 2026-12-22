@@ -1,0 +1,15 @@
+.sz{view-timeline:--w block}
+.st{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:4rem;align-items:center;padding:6rem 0 6rem var(--bok);overflow:clip}
+.sl h2{font-size:clamp(2.4rem,4.1vw,4.6rem)}.sl p{margin-top:1.4rem;font-size:1.2rem;color:var(--cichy);max-width:32ch}
+.okno{border-radius:1rem 0 0 1rem;overflow:clip;background:var(--sciana);box-shadow:0 0 0 2px oklch(43% .025 264),0 0 9rem color-mix(in oklch,var(--ekran) 35%,transparent)}
+.ob2{display:flex;gap:.5rem;align-items:center;padding:.8rem 1.2rem;background:var(--panel);color:var(--cichy)}.ob2 b{width:.7rem;height:.7rem;border-radius:50%;background:oklch(48% .022 264)}.ob2 span{margin-left:1rem}
+.ek{position:relative;height:min(68svh,46vw);overflow:clip}.ek svg{position:absolute;inset:0 0 auto;width:100%}.ek img{position:absolute;inset:0 0 auto;width:100%;height:auto}
+.kr path{fill:none;stroke:var(--z);stroke-width:4;stroke-linecap:round;stroke-dasharray:1}.kl path{fill:var(--z)}.kl{opacity:0}.kl1{opacity:.35}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+.sz{height:300vh}.st{position:sticky;top:0;height:100svh;padding-block:0}
+.kr path,.kl,.ek img,.okno{animation:linear both;animation-timeline:--w}
+.kr path{animation-name:rysuj;animation-range:entry 70% contain 26%}@keyframes rysuj{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.kl{animation-name:blok;animation-range:contain 22% contain 40%}@keyframes blok{0%{opacity:0}30%{opacity:.5}45%{opacity:.12}100%{opacity:.8}}
+.ek img{animation-name:zap3;animation-range:contain 42% contain 100%}@keyframes zap3{0%{opacity:0}4%{opacity:.8}8%{opacity:.1}14%{opacity:.9}18%{opacity:.35}26%,36%{opacity:1;transform:translateY(0)}100%{opacity:1;transform:translateY(-52%)}}
+.okno{animation-name:luna;animation-range:contain 42% contain 60%}@keyframes luna{0%{box-shadow:0 0 0 2px oklch(43% .025 264),0 0 0 transparent}100%{box-shadow:0 0 0 2px oklch(100% 0 0),0 0 9rem color-mix(in oklch,var(--ekran) 45%,transparent)}}}}
+@media(max-width:60rem){.st{grid-template-columns:minmax(0,1fr);gap:2rem;padding-left:1.25rem;align-content:center}.sl{padding-right:1.25rem}.sl p{margin-top:.8rem;font-size:1.0625rem}.ek{height:74vw}}

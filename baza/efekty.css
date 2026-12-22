@@ -1,0 +1,88 @@
+/* efekty.css: biblioteka mechanik „wow” (2026-12-21, skill mateo-static-www 2-projektowanie.md i 4-ruch.md).
+   Strona główna projektowana od zera składa się z tych mechanik; kolor i kształt daje kierunek (tokeny).
+   Spis i przykłady HTML: biblioteka/efekty.md. Ruch zawsze pod prefers-reduced-motion: no-preference i .js,
+   treść widoczna bez JS i bez wsparcia animation-timeline. */
+@layer tokens {
+  :root {
+    --f-akcent: var(--f-head);   /* drugi krój w nagłówkach (*słowo*), kierunek nadpisuje, np. szeryfowa kursywa */
+    --akc-styl: italic;
+    --podkr-kolor: var(--c-accent);
+    --ziarno: .07;               /* siła ziarna 0..0,15 */
+  }
+}
+@layer utilities {
+  /* --- Chwyty nagłówkowe (warstwa utilities: wygrywają ze stylami sekcji, np. `.sekcja img`) */
+  /* --- (hn() w silnik/lib.php) --- */
+  .h-akc { font-family: var(--f-akcent); font-style: var(--akc-styl); font-weight: inherit; letter-spacing: -.01em; }
+  .h-podkr { position: relative; white-space: nowrap; isolation: isolate; }
+  .h-podkr::after { content: ""; position: absolute; inset: auto -.06em -.12em; block-size: .32em; background: var(--podkr-kolor);
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M2 14C40 6 90 4 198 9' fill='none' stroke='%23000' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+    z-index: -1; }
+  .h-foto { display: inline-block; vertical-align: -.08em; inline-size: 1.9em; block-size: .82em; border-radius: 999px; overflow: hidden; margin-inline: .08em; }
+  .h-foto img { position: static; inline-size: 100%; block-size: 100%; max-inline-size: none; object-fit: cover; border-radius: 0; }
+  /* Obrys i ogromny znak w tle: tylko dekoracja (aria-hidden), tekst do czytania zawsze pełnym kolorem */
+  .e-obrys { color: transparent; -webkit-text-stroke: max(1px, .012em) currentColor; }
+  .e-tlo-znak { position: relative; isolation: isolate; }
+  .e-tlo-znak::before { content: attr(data-znak); position: absolute; z-index: -1; inset-block-start: -.1em; inset-inline-end: -.04em;
+    font: 700 clamp(10rem, 28vw, 26rem)/.8 var(--f-head); color: color-mix(in oklch, currentColor 7%, transparent); pointer-events: none; }
+  .e-etykieta { display: inline-flex; align-items: center; gap: .5em; font-size: .875rem; font-weight: 600; margin-block-end: 1rem; }
+  .e-etykieta::before { content: ""; inline-size: 1.75rem; block-size: 1px; background: currentColor; }
+
+}
+@layer components {
+  /* --- Faktury z CSS/SVG (P4: bez grafik ze stocku i AI) --- */
+  .e-ziarno { position: relative; isolation: isolate; }
+  .e-ziarno::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: var(--ziarno); mix-blend-mode: multiply;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  .e-siatka { background-image: linear-gradient(var(--c-line) 1px, transparent 1px), linear-gradient(90deg, var(--c-line) 1px, transparent 1px); background-size: 3rem 3rem; }
+  .e-luk { border-radius: 50vw 50vw var(--r, 0) var(--r, 0) / 40vw 40vw var(--r, 0) var(--r, 0); overflow: clip; }
+  .e-fala { --fala: 2.5rem; mask: radial-gradient(var(--fala) at 50% calc(100% + var(--fala) * .6), #0000 98%, #000) 50% 0 / calc(var(--fala) * 3) 100%; }
+  .e-przelam { margin-block-start: calc(-1 * var(--wjazd, 6rem)); position: relative; z-index: 2; } /* element wjeżdża na poprzednią sekcję */
+
+  /* --- Układy ruchu przy przewijaniu --- */
+  .e-stos > * { position: sticky; inset-block-start: calc(var(--head-h, 4.5rem) + 1rem + var(--i, 0) * .75rem); }
+  .e-stos > :nth-child(2) { --i: 1; } .e-stos > :nth-child(3) { --i: 2; } .e-stos > :nth-child(4) { --i: 3; } .e-stos > :nth-child(5) { --i: 4; }
+  .e-poziomo { view-timeline: --poz block; block-size: var(--poz-h, 300vh); }
+  .e-poziomo > .e-poziomo__tor { position: sticky; inset-block-start: 0; block-size: 100svh; overflow: clip; display: flex; align-items: center; }
+  .e-poziomo__pas { display: flex; gap: var(--gap, 2rem); padding-inline: var(--gut, 1.5rem); }
+  @media (max-width: 48rem) { .e-poziomo { block-size: auto; } .e-poziomo > .e-poziomo__tor { position: static; block-size: auto; overflow-x: auto; scroll-snap-type: x mandatory; } .e-poziomo__pas > * { scroll-snap-align: start; } }
+}
+@layer utilities {
+  @media (prefers-reduced-motion: no-preference) {
+    /* Sekwencja wejścia hero: dzieci .e-sekwencja po kolei (przezroczystość dozwolona od 2026-12-21; axe bada stan końcowy) */
+    .js .e-sekwencja > * { animation: e-wej .9s var(--ease-expo) both; }
+    .js .e-sekwencja > :nth-child(2) { animation-delay: .12s; } .js .e-sekwencja > :nth-child(3) { animation-delay: .24s; }
+    .js .e-sekwencja > :nth-child(4) { animation-delay: .36s; } .js .e-sekwencja > :nth-child(5) { animation-delay: .48s; }
+    @keyframes e-wej { from { opacity: 0; transform: translateY(1.5rem); } }
+    .js .h-podkr::after { animation: e-kreska 1s .6s var(--ease-out) both; }
+    @keyframes e-kreska { from { clip-path: inset(0 100% 0 0); } }
+    @supports (animation-timeline: view()) {
+      /* Odsłanianie zdjęcia maską */
+      .js .e-odslon { animation: e-odslon linear both; animation-timeline: view(); animation-range: entry 5% entry 70%; }
+      @keyframes e-odslon { from { clip-path: inset(18% 12% 18% 12% round var(--r, 0)); scale: 1.08; } to { clip-path: inset(0 round var(--r, 0)); scale: 1; } }
+      /* Wjazd z przezroczystością */
+      .js .e-wjazd, .js .e-grupa > * { animation: e-wej linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+      /* Słowa w zdaniu (generator dzieli na <span>): rozjaśniają się kolejno przy przewijaniu */
+      .js .e-slowa span { animation: e-slowo linear both; animation-timeline: view(); animation-range: cover 10% cover 45%; }
+      @keyframes e-slowo { from { opacity: .18; } }
+      /* Stos kart: wcześniejsza karta lekko maleje, gdy następna na nią wjeżdża */
+      .js .e-stos > * { animation: e-stos linear both; animation-timeline: view(); animation-range: exit-crossing 0% exit-crossing 100%; }
+      @keyframes e-stos { to { scale: .92; filter: brightness(.85); } }
+      /* Sekcja przewijana poziomo ruchem pionowym */
+      @media (min-width: 48.0625rem) {
+        .js .e-poziomo__pas { animation: e-poz linear both; animation-timeline: --poz; animation-range: contain 0% contain 100%; }
+        @keyframes e-poz { to { transform: translateX(calc(-100% + 100vw - 2 * var(--gut, 1.5rem))); } }
+      }
+      /* Paralaksa dekoracji */
+      .js .e-dryf { animation: e-dryf linear both; animation-timeline: view(); }
+      @keyframes e-dryf { from { translate: 0 var(--dryf, 3rem); } to { translate: 0 calc(-1 * var(--dryf, 3rem)); } }
+    }
+  }
+  /* Podgląd zdjęcia przy kursorze (main.js ustawia --mx/--my i klasę .is-on) */
+  .e-podglad-foto { position: fixed; inset: 0 auto auto 0; z-index: 30; inline-size: 16rem; aspect-ratio: 4 / 5; border-radius: var(--r, .5rem); overflow: clip;
+    pointer-events: none; opacity: 0; translate: calc(var(--mx, 0) * 1px - 50%) calc(var(--my, 0) * 1px - 50%); scale: .9; transition: opacity .25s, scale .35s var(--ease-out); }
+  .e-podglad-foto.is-on { opacity: 1; scale: 1; }
+  .e-podglad-foto img { inline-size: 100%; block-size: 100%; object-fit: cover; }
+  @media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) { .e-podglad-foto { display: none; } }
+  .e-magnes { transition: translate .35s var(--ease-out); }
+}

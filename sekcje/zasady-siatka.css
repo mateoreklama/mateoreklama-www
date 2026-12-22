@@ -1,0 +1,18 @@
+/* === zasady-siatka === */
+.zs__grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: var(--gap); align-items: stretch; }
+.zs__foto { min-height: 22rem; border-radius: var(--r) var(--r) 10rem var(--r); overflow: hidden; }
+.zs__foto picture, .zs__foto img { width: 100%; height: 100%; object-fit: cover; }
+.zs__body { display: grid; align-content: center; gap: clamp(1.5rem, 3vw, 2.25rem); }
+.zs__body h2 { max-width: 18ch; }
+.zs__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--gap); list-style: none; padding: 0; }
+.zs__list li { display: grid; gap: .35rem; padding: 1.25rem 0 1.5rem; border-top: 2px solid var(--linia); }
+.zs__n { font: var(--w-head, 600) clamp(1.75rem, 3vw, 2.5rem)/1 var(--f-head); color: var(--akcent); font-variant-numeric: tabular-nums; }
+.zs__list p { color: var(--tekst-2); font-size: 1rem; }
+@media (max-width: 56.25rem) { .zs__grid { grid-template-columns: minmax(0, 1fr); } .zs__foto { min-height: 0; aspect-ratio: 16 / 10; border-radius: var(--r) var(--r) 6rem var(--r); } .zs__list { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: no-preference) { @supports (animation-timeline: view()) {
+  .zs__list li { animation: zs-up linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+  .zs__list li:nth-child(2n) { animation-range: entry 10% entry 80%; }
+  .zs__foto img { animation: zs-par linear both; animation-timeline: view(); animation-range: entry 0% exit 100%; }
+  @keyframes zs-up { from { transform: translateY(32px); } }
+  @keyframes zs-par { from { transform: scale(1.12) translateY(-3%); } to { transform: scale(1.12) translateY(3%); } }
+} }

@@ -1,0 +1,520 @@
+{
+ "url": "https://mateoreklama.pl",
+ "kierunek": "wlacznik",
+ "theme_color": "#0D0F13",
+ "noindex": true,
+ "ikony": {
+  "styl": "fill"
+ },
+ "podpis": "Kaseton nocą, który zapala się na oczach klienta; włącznik przełącza szyld i stronę www.",
+ "niezbudowane": [
+  "/oferta/",
+  "/tworzenie-stron-internetowych/",
+  "/druk-materialow-reklamowych/",
+  "/projekty-graficzne-materialow-reklamowych/",
+  "/pakiety-obsluga-wordpress/",
+  "/realizacje/",
+  "/realizacja/",
+  "/o-nas/",
+  "/kontakt/",
+  "/faq/",
+  "/polityka-prywatnosci/",
+  "/wycena-strony-internetowej/",
+  "/cennik-projekty-graficzne/"
+ ],
+ "firma": {
+  "nazwa": "MATEOREKLAMA",
+  "schema_typ": "LocalBusiness",
+  "telefon": "+48 507 513 486",
+  "telefon_tel": "+48507513486",
+  "email": "biuro@mateoreklama.pl",
+  "miasto": "Łódź",
+  "ulica": "Al. Tadeusza Kościuszki 101",
+  "kod": "90-441",
+  "obszar": [
+   "Łódź",
+   "Pabianice",
+   "Zgierz"
+  ],
+  "nip": "7262505785",
+  "vat": "PL7262505785",
+  "same_as": [
+   "https://www.facebook.com/mateoreklama",
+   "https://www.instagram.com/mateoreklama"
+  ],
+  "opis_krotki": "agencja reklamowa w Łodzi",
+  "opis_llms": "Agencja reklamowa z Łodzi, działa od 2009 roku: strony www, projekty graficzne, druk, oklejanie i montaż reklam."
+ },
+ "menu": [
+  [
+   "Oferta",
+   "/oferta/"
+  ],
+  [
+   "Realizacje",
+   "/realizacje/"
+  ],
+  [
+   "Cennik",
+   "/cennik-projekty-graficzne/"
+  ],
+  [
+   "O nas",
+   "/o-nas/"
+  ],
+  [
+   "Kontakt",
+   "/kontakt/"
+  ]
+ ],
+ "cta": [
+  "Wyceń projekt",
+  "#kontakt"
+ ],
+ "uslugi": [
+  {
+   "id": "www",
+   "nazwa": "Tworzenie stron internetowych",
+   "slug": "/tworzenie-stron-internetowych/"
+  },
+  {
+   "id": "montaz",
+   "nazwa": "Montaż reklam i oklejanie",
+   "slug": "/montaz-reklam-i-oklejanie/"
+  },
+  {
+   "id": "grafika",
+   "nazwa": "Projekty graficzne",
+   "slug": "/projekty-graficzne-materialow-reklamowych/"
+  },
+  {
+   "id": "druk",
+   "nazwa": "Druk reklamowy",
+   "slug": "/druk-materialow-reklamowych/"
+  },
+  {
+   "id": "opieka",
+   "nazwa": "Opieka nad WordPressem",
+   "slug": "/pakiety-obsluga-wordpress/"
+  }
+ ],
+ "faq": [
+  [
+   "Czy muszę mieć gotowy pomysł na reklamę?",
+   "Nie, wystarczy, że opowiesz, czym się zajmujesz i co reklama ma dać. Formę, treść i materiał zaproponujemy my. Jeśli masz przykłady, które Ci się podobają, prześlij je razem z briefem."
+  ],
+  [
+   "Czy jedna firma zrobi i projekt, i druk, i montaż?",
+   "Tak, projektujemy, drukujemy i montujemy reklamy. Możesz też zlecić nam tylko jeden etap, na przykład sam projekt ulotki."
+  ],
+  [
+   "Ile czeka się na projekt graficzny?",
+   "Zwykle 5–7 dni roboczych od akceptacji wyceny. Przy pilnym zleceniu powiedz nam o terminie od razu, wtedy sprawdzimy, czy damy radę szybciej."
+  ],
+  [
+   "Czy mogę zamówić mały nakład?",
+   "Tak, przy druku cyfrowym możesz zamówić krótką serię, a nawet jedną sztukę. Dobrze sprawdza się to przy wizytówkach albo ulotkach na jedno wydarzenie."
+  ],
+  [
+   "Kto ma prawa do gotowego projektu?",
+   "Ty. Po opłaceniu projektu przenosimy na Ciebie majątkowe prawa autorskie do finalnej grafiki. Pliki źródłowe udostępniamy za dodatkową opłatą."
+  ],
+  [
+   "Czy pracujecie tylko dla firm z Łodzi?",
+   "Strony www i projekty graficzne robimy dla firm z całej Polski, bo da się je prowadzić zdalnie. Na montaż i oklejanie dojeżdżamy w Łodzi i okolicach, między innymi do Pabianic i Zgierza."
+  ]
+ ],
+ "strony": {
+  "index": {
+   "plik": "index.html",
+   "slug": "/",
+   "breadcrumb": "Strona główna",
+   "title": "Agencja reklamowa Łódź: strony www, grafika, druk",
+   "description": "Agencja reklamowa z Łodzi, działamy od 2009 roku. Robimy strony www, projekty graficzne, druk, oklejanie i montaż reklam. Zadzwoń: 507 513 486.",
+   "faq": true,
+   "sekcje": [
+    {
+     "typ": "wl-hero",
+     "foto": "k-noc",
+     "h1": "Włączamy firmy w Łodzi",
+     "lead": "Na ulicy i w internecie. Szyldy, strony www, druk i oklejanie robimy od 2009 roku."
+    },
+    {
+     "typ": "wl-strona",
+     "h2": "Strona też ma włącznik",
+     "tekst": "Zaczynamy od szkicu, potem układamy treść, a na końcu ją zapalamy. Gotowa od 14 dni."
+    },
+    {
+     "typ": "wl-uslugi",
+     "h2": "Co włączamy",
+     "lista": [
+      [
+       "Strony www",
+       "WordPress i sklepy WooCommerce. Gotowe od 14 dni.",
+       "/tworzenie-stron-internetowych/"
+      ],
+      [
+       "Szyldy",
+       "Kasetony, tablice i litery. Projekt i montaż w jednym miejscu.",
+       "/montaz-reklam-i-oklejanie/"
+      ],
+      [
+       "Oklejanie",
+       "Witryny i auta. Folia trzyma od 5 do 10 lat.",
+       "/montaz-reklam-i-oklejanie/"
+      ],
+      [
+       "Druk",
+       "Wizytówki, ulotki, banery. Plik sprawdzamy przed drukiem.",
+       "/druk-materialow-reklamowych/"
+      ],
+      [
+       "Logo",
+       "Projekt od 400 zł netto, z plikami do druku i internetu.",
+       "/projekty-graficzne-materialow-reklamowych/"
+      ]
+     ]
+    },
+    {
+     "typ": "wl-realizacje",
+     "h2": "Realizacje, które możesz obejrzeć",
+     "tekst": "Każdy z tych projektów ma osobną stronę ze zdjęciami i opisem prac.",
+     "lista": [
+      [
+       "taniej-auto-bok",
+       "Taniej Auto, witryna i szyld",
+       "Oklejona witryna i szyld biura Taniej Auto",
+       "/realizacja/oklejenie-witryny-biura-szyld-litery-3d/"
+      ],
+      [
+       "rajskie-manu-desk",
+       "Rajskie Manu",
+       "Strona restauracji Rajskie Manu",
+       "/realizacja/strona-internetowa-rajskie-com-pl/"
+      ],
+      [
+       "woodwik-desk",
+       "WoodWik, sklep",
+       "Sklep internetowy WoodWik z meblami ze sklejki",
+       "/realizacja/sklep-internetowy-woodwik-pl/"
+      ],
+      [
+       "vorster-desk",
+       "Vorster",
+       "Strona producenta maszyn Vorster",
+       "/realizacja/strona-internetowa-vorster-pl/"
+      ],
+      [
+       "greg-garden-desk",
+       "Greg Garden",
+       "Strona firmy ogrodniczej Greg Garden",
+       "/realizacja/strona-internetowa-greggarden-pl/"
+      ],
+      [
+       "mediprotect-desk",
+       "Medi-Protect",
+       "Strona firmy Medi-Protect",
+       "/realizacja/strona-internetowa-mediprotect-pl/"
+      ],
+      [
+       "pole-pod-namiotem-desk",
+       "Pole pod Namiotem",
+       "Strona Pole pod Namiotem",
+       "/realizacja/strona-internetowa-polepodnamiotem-pl/"
+      ],
+      [
+       "shubi-desk",
+       "Shubi",
+       "Strona internetowa Shubi",
+       "/realizacja/strona-internetowa-shubi-pl/"
+      ],
+      [
+       "pura-vida-social-club-desk",
+       "Pura Vida Social Club",
+       "Strona Pura Vida Social Club",
+       "/realizacja/strona-internetowa-puravida-com-pl/"
+      ]
+     ]
+    },
+    {
+     "typ": "wl-opinie",
+     "h2": "28 opinii w Google",
+     "tekst": "Piszą je właściciele firm, dla których projektowaliśmy, drukowaliśmy i montowaliśmy.",
+     "lista": [
+      [
+       "„Bardzo szybko, sprawnie, wynik przerósł oczekiwania.”",
+       "Zbigniew Stelmaski"
+      ],
+      [
+       "„Fajna jakość, kolory się zgadzają, papier też daje radę.”",
+       "Łukasz Górski"
+      ],
+      [
+       "„Super kontakt, żadne zapytanie nie pozostało bez odpowiedzi.”",
+       "Paula Bielecka"
+      ]
+     ]
+    },
+    {
+     "typ": "wl-firma",
+     "h2": "Agencja reklamowa w Łodzi: od strony www po szyld nad wejściem",
+     "tekst": "MATEOREKLAMA od 2009 roku pracuje dla firm z Łodzi i okolic. Robimy strony internetowe, projekty graficzne, druk i montaż reklam, więc nie musisz szukać osobnego wykonawcy do każdej z tych rzeczy.",
+     "h3": "Kto prowadzi agencję?",
+     "kto": "Firmę prowadzi Mateusz Graczyk i to z nim ustalasz szczegóły zlecenia. Na co dzień pracujemy zdalnie, dlatego większość spraw załatwisz telefonicznie albo mailem. Jeśli wolisz się spotkać, zadzwoń wcześniej i umówimy termin.",
+     "ceny_h": "Ile to kosztuje?",
+     "ceny_t": "Podajemy ceny „od”, bo ostateczna kwota zależy od zakresu. Wszystkie są netto.",
+     "ceny": [
+      [
+       "Projekt logo (3 koncepcje)",
+       "od 400 zł"
+      ],
+      [
+       "Projekt wizytówki",
+       "od 120 zł"
+      ],
+      [
+       "Projekt ulotki A6 lub A5",
+       "od 200 zł"
+      ],
+      [
+       "Projekt baneru",
+       "od 150 zł"
+      ],
+      [
+       "Projekt oklejenia samochodu",
+       "od 600 zł"
+      ],
+      [
+       "Opieka nad stroną WordPress",
+       "od 60 zł / mies."
+      ],
+      [
+       "Strona lub sklep internetowy",
+       "wycena po briefie"
+      ]
+     ]
+    },
+    {
+     "typ": "wl-kroki",
+     "h2": "Jak wygląda współpraca?",
+     "lista": [
+      [
+       "chat-circle-text",
+       "Brief",
+       "Piszesz albo dzwonisz i mówisz, czego potrzebujesz. Przy stronie www wypełniasz formularz, zajmuje to 3–5 minut."
+      ],
+      [
+       "calculator",
+       "Wycena",
+       "Wycenę strony dostajesz w ciągu 24 godzin roboczych. Inne prace wyceniamy po ustaleniu zakresu."
+      ],
+      [
+       "pencil-ruler",
+       "Projekt",
+       "Pokazujemy projekt i nanosimy uwagi. W projektach graficznych 2 rundy poprawek są w cenie."
+      ],
+      [
+       "lightbulb",
+       "Realizacja",
+       "Uruchamiamy stronę, drukujemy materiały albo montujemy reklamę na miejscu."
+      ]
+     ]
+    },
+    {
+     "typ": "wl-faq",
+     "h2": "Najczęstsze pytania"
+    },
+    {
+     "typ": "wl-kontakt",
+     "h2": "Powiedz nam, czego potrzebujesz",
+     "tekst": "Zadzwoń albo napisz kilka zdań o zleceniu. Jeśli chodzi o stronę internetową, od razu wypełnij brief.",
+     "link": [
+      "Wypełnij brief strony",
+      "/wycena-strony-internetowej/"
+     ]
+    }
+   ]
+  },
+  "montaz": {
+   "plik": "montaz-reklam-i-oklejanie/index.html",
+   "slug": "/montaz-reklam-i-oklejanie/",
+   "breadcrumb": "Montaż reklam i oklejanie",
+   "title": "Montaż reklam Łódź, oklejanie witryn | MATEOREKLAMA",
+   "description": "Montaż reklam w Łodzi: kasetony LED, szyldy, tablice i banery. Oklejamy też witryny i samochody. Wyślij zdjęcie miejsca i zapytaj o cenę montażu.",
+   "faq": true,
+   "faq_lista": [
+    [
+     "Ile kosztuje oklejenie witryny albo montaż szyldu?",
+     "Cena zależy od wymiarów, materiału i miejsca montażu, dlatego każde zlecenie wyceniamy osobno. Najszybciej podamy kwotę, gdy przyślesz zdjęcie i przybliżone wymiary. Sam projekt oklejenia samochodu kosztuje od 600 zł netto, a projekt baneru od 150 zł netto."
+    ],
+    [
+     "Czy po oklejeniu witryny będzie widać, co jest na zewnątrz?",
+     "Tak, jeśli wybierzesz folię OWV. Jest perforowana, więc ze środka widzisz ulicę, a przechodnie widzą grafikę. Folia mrożona i pełna zasłaniają widok."
+    ],
+    [
+     "Czy folia zniszczy lakier samochodu?",
+     "Nie, jeśli lakier jest w dobrym stanie. Po zdjęciu folii zwykle wygląda tak jak wcześniej, a w czasie używania folia chroni go przed drobnymi rysami."
+    ],
+    [
+     "Jak długo wytrzyma folia na aucie?",
+     "Folia polimerowa zwykle 5–7 lat, a wylewana do 10 lat. Dużo zależy od słońca i od tego, czy samochód stoi w garażu."
+    ],
+    [
+     "Czy podłączacie kasetony do prądu?",
+     "Tak, instalacja elektryczna i ustawienie podświetlenia są częścią montażu kasetonu LED."
+    ],
+    [
+     "Gdzie dojeżdżacie?",
+     "Montaż reklam w Łodzi, Pabianicach, Zgierzu i okolicy wykonujemy na miejscu u klienta. Tak samo jest z oklejaniem witryn. Przy zleceniu dalej od Łodzi zadzwoń, powiemy, czy jesteśmy w stanie je zrobić."
+    ]
+   ],
+   "uslugi_schema": [
+    "Montaż reklam",
+    "Oklejanie witryn",
+    "Oklejanie samochodów"
+   ],
+   "sekcje": [
+    {
+     "typ": "wl-mhero",
+     "h1": "Montaż reklam i oklejanie witryn w Łodzi",
+     "lead": "Montaż reklam w Łodzi, Pabianicach, Zgierzu i okolicy robimy z dojazdem do Ciebie. Tak samo oklejamy witryny i auta firmowe."
+    },
+    {
+     "typ": "wl-tablice",
+     "h2": "Reklama na elewacji, płocie i nad wejściem",
+     "lista": [
+      [
+       "lightbulb",
+       "Kasetony LED",
+       "Montujemy kasetony jednostronne i dwustronne na elewacji, konstrukcji albo stelażu. Podłączamy zasilanie i ustawiamy podświetlenie."
+      ],
+      [
+       "signpost",
+       "Szyldy i tablice",
+       "Robimy je z PCV, dibondu, pleksi albo aluminium. Zawiesimy je na budynku, ogrodzeniu lub konstrukcji wolnostojącej."
+      ],
+      [
+       "flag-banner",
+       "Banery",
+       "Naciągamy je na ramy, mocujemy do ogrodzeń, rusztowań i ścian budynków. Pracujemy także na wysokości."
+      ]
+     ]
+    },
+    {
+     "typ": "wl-wnetrza",
+     "h2": "Oznakowanie wnętrz",
+     "tekst": "W biurach, sklepach i galeriach handlowych montujemy litery przestrzenne, logotypy 3D, lightboxy, panele dekoracyjne i ramy z grafiką. Robimy też oznakowanie pomieszczeń i systemy wystawiennicze.",
+     "dopisek": "Po montażu zostawiamy po sobie porządek."
+    },
+    {
+     "typ": "wl-folie",
+     "id": "fw-h",
+     "ikona": "storefront",
+     "h2": "Jaką folię wybrać na witrynę?",
+     "tekst": "To zależy od tego, czy chcesz widzieć ulicę ze środka lokalu. Projekt, druk i naklejenie folii robimy sami.",
+     "glowa": [
+      "Folia",
+      "Co daje",
+      "Gdzie się sprawdza"
+     ],
+     "wiersze": [
+      [
+       "OWV (One Way Vision)",
+       "Z ulicy widać grafikę, ze środka widać ulicę",
+       "Duże witryny sklepowe"
+      ],
+      [
+       "Mrożona",
+       "Zasłania wnętrze i daje prywatność",
+       "Biura, kliniki, salony beauty"
+      ],
+      [
+       "Polimerowa lub monomeryczna",
+       "Napisy, logo i grafika na szybie",
+       "Sklepy i punkty usługowe"
+      ],
+      [
+       "Dekoracyjna",
+       "Motyw na sezon albo promocję",
+       "Święta, wyprzedaże"
+      ]
+     ],
+     "dopisek": "Możemy też okleić całą powierzchnię witryny."
+    },
+    {
+     "typ": "wl-folie",
+     "id": "fa-h",
+     "ikona": "car",
+     "ciemne": true,
+     "h2": "Oklejanie samochodów firmowych",
+     "tekst": "Oklejamy auta firmowe, od samego logo po pełne oklejenie. Projekt zaczyna się od 600 zł netto i obejmuje wizualizację auta z trzech stron.",
+     "glowa": [
+      "Folia",
+      "Trwałość"
+     ],
+     "wiersze": [
+      [
+       "Monomeryczna",
+       "na krótkie kampanie"
+      ],
+      [
+       "Polimerowa",
+       "zwykle 5–7 lat"
+      ],
+      [
+       "Wylewana",
+       "do 10 lat przy dobrej pielęgnacji"
+      ]
+     ],
+     "dopisek": "Folię można później zdjąć. To ważne zwłaszcza przy autach w leasingu."
+    },
+    {
+     "typ": "wl-przyklad",
+     "h2": "Przykład: biuro Taniej Auto",
+     "tekst": "Zaprojektowaliśmy i okleiliśmy witrynę biura, a nad oknami zamontowaliśmy szyld z dibondu. W środku na ścianie jest logo 3D z liter z pleksi. Wszystko w kolorach marki klienta.",
+     "cytat": "„(…) projekt reklamy wielkopowierzchniowej i montaż oraz wiele innych ważnych dla firmy w kwestii reklam spraw - wszystko dokładnie zostało omówione, dopracowane, na czas, włącznie z realizacją.”",
+     "kto": "Katarzyna Wiktorowicz"
+    },
+    {
+     "typ": "wl-kroki",
+     "h2": "Jak zamówić montaż reklamy?",
+     "lista": [
+      [
+       "camera",
+       "Zdjęcie i adres",
+       "Wyślij zdjęcie miejsca i napisz, co ma tam powstać."
+      ],
+      [
+       "ruler",
+       "Pomiar i wycena",
+       "Mierzymy miejsce, dobieramy materiał i podajemy cenę."
+      ],
+      [
+       "pencil-ruler",
+       "Projekt",
+       "Przygotowujemy grafikę do Twojej akceptacji. Jeśli masz własny plik, sprawdzamy go przed drukiem."
+      ],
+      [
+       "wrench",
+       "Produkcja i montaż",
+       "Drukujemy, przygotowujemy konstrukcję i przyjeżdżamy na montaż w umówionym terminie."
+      ]
+     ]
+    },
+    {
+     "typ": "wl-faq",
+     "h2": "Pytania o montaż i oklejanie"
+    },
+    {
+     "typ": "wl-kontakt",
+     "h2": "Wyślij zdjęcie, podamy cenę",
+     "tekst": "Zrób telefonem zdjęcie witryny, ściany albo auta i wyślij je na biuro@mateoreklama.pl. Dopisz adres i mniej więcej podaj wymiary.",
+     "link": [
+      "Kontakt",
+      "/kontakt/"
+     ]
+    }
+   ]
+  }
+ }
+}

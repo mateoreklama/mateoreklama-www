@@ -1,0 +1,28 @@
+/* === karty-wysokie === */
+.kp__head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--gap); align-items: end; margin-bottom: clamp(2rem, 4vw, 3rem); }
+.kp__head p { color: var(--tekst-2); }
+.kp__row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 4fr); grid-template-rows: repeat(2, minmax(15rem, 1fr)); gap: 1rem; list-style: none; padding: 0; }
+.kp__row li:first-child { grid-row: span 2; } .kp__row li:last-child { grid-column: span 2; }
+.kp__row li { display: grid; }
+.kp__card { position: relative; display: block; min-height: 15rem; border-radius: var(--r); overflow: hidden; isolation: isolate; color: var(--c-dark-ink); background: var(--c-dark); transition: transform .3s var(--ease); }
+.kp__img, .kp__img picture, .kp__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.kp__card::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, color-mix(in oklch, var(--c-dark) 92%, transparent) 0%, color-mix(in oklch, var(--c-dark) 55%, transparent) 42%, transparent 70%); }
+.kp__txt { position: absolute; inset: auto 0 0 0; padding: 1.25rem; display: grid; gap: .35rem; }
+.kp__t { font: var(--w-head, 600) clamp(1.5rem, 2.4vw, 2.25rem)/1 var(--f-head); letter-spacing: -.03em; }
+.kp__row li:first-child .kp__t { font-size: clamp(2rem, 3.6vw, 3.25rem); }
+.kp__txt { max-width: 26rem; }
+.kp__d { font-size: .9375rem; line-height: 1.45; }
+.kp__card .cena { color: var(--c-accent); margin-top: .25rem; }
+.kp__card:focus-visible { outline-color: var(--focus); }
+.kp__more { margin-top: 2rem; }
+@media (hover: hover) { .kp__card:hover { transform: translateY(-4px); } }
+@media (max-width: 56.25rem) {
+  .kp__head { grid-template-columns: minmax(0, 1fr); }
+  .kp__row { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: .75rem; margin-inline: calc(-1 * var(--gut)); padding: 0 var(--gut) .5rem; scroll-padding-inline: var(--gut); scrollbar-width: none; }
+  .kp__row li { flex: 0 0 78%; scroll-snap-align: start; } .kp__card { min-height: 26rem; }
+}
+@media (prefers-reduced-motion: no-preference) { @supports (animation-timeline: view()) {
+  .kp__row li { animation: kp-up linear both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+  .kp__row li:nth-child(2n) { animation-range: entry 10% entry 70%; }
+  @keyframes kp-up { from { transform: translateY(40px); } }
+} }

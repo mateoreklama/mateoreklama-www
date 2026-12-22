@@ -1,0 +1,4 @@
+.ko{padding-bottom:2rem}.ko-g{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:3rem;align-items:end}
+.ko h2{font-size:clamp(2.4rem,5.4vw,5.6rem);letter-spacing:-.05em}
+.ko-a{display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;margin-block:1.8rem 1rem}
+@media(max-width:60rem){.ko-g{grid-template-columns:minmax(0,1fr);gap:1.5rem}}

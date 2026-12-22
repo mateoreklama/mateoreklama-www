@@ -1,0 +1,23 @@
+/* === hero-foto === */
+.hero-foto { position: sticky; top: var(--head-h); isolation: isolate; min-height: min(100svh - var(--head-h), 56rem); display: grid; align-items: end; overflow: clip; }
+main > section:not(.hero-foto) { position: relative; z-index: 1; }
+.hero-foto__img { position: absolute; inset: 0; z-index: -2; }
+.hero-foto__img picture, .hero-foto__img img { width: 100%; height: 100%; object-fit: cover; }
+.kadr-prawo img { object-position: 75% 50%; } .kadr-lewo img { object-position: 25% 50%; } .kadr-srodek img { object-position: 50% 50%; }
+.hero-foto::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, color-mix(in oklch, var(--c-dark) 82%, transparent) 0%, color-mix(in oklch, var(--c-dark) 35%, transparent) 42%, transparent 62%), linear-gradient(0deg, color-mix(in oklch, var(--c-dark) 55%, transparent), transparent 35%); }
+.hero-foto__in { padding-block: clamp(3rem, 8vw, 6rem) clamp(3rem, 7vw, 5.5rem); }
+.hero-foto h1 { max-width: 11ch; font-size: clamp(3rem, 7.5vw, 6rem); line-height: .95; }
+.hero-foto__lead { margin-top: 1.5rem; font-size: var(--t-lead); max-width: 34ch; }
+.hero-foto__pill { display: inline-flex; align-items: center; gap: .6rem; margin-top: 2rem; padding: .5rem 1rem; border: 1px solid var(--linia); border-radius: var(--pill); font-size: .9375rem; }
+.hero-foto__pill::before { content: ""; width: .5rem; height: .5rem; border-radius: 50%; background: var(--c-accent); }
+@media (max-width: 56.25rem) { .hero-foto { position: relative; top: 0; min-height: 40rem; } .hero-foto__img img { object-position: 68% 30%; } .hero-foto::before { background: linear-gradient(0deg, var(--c-dark) 0%, color-mix(in oklch, var(--c-dark) 88%, transparent) 42%, transparent 72%); } }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-foto h1 { animation: hf-rise 1s var(--ease) both; }
+  .hero-foto__img img { animation: hf-zoom 2.2s var(--ease) both; }
+  @keyframes hf-rise { from { transform: translateY(24px); } }
+  @keyframes hf-zoom { from { transform: scale(1.08); } }
+  @supports (animation-timeline: scroll()) { @media (min-width: 56.3rem) {
+    .hero-foto__img { animation: hf-out linear both; animation-timeline: scroll(root); animation-range: 0 100vh; }
+    @keyframes hf-out { to { transform: scale(1.08); filter: brightness(.55); } }
+  } }
+}

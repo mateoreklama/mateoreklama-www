@@ -1,0 +1,5 @@
+.wn-g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:3rem;align-items:center}
+.wn h2{font-size:clamp(2rem,3.5vw,3.6rem);hyphens:manual}.wn-g p:first-child{font:700 clamp(1.4rem,2.4vw,2.4rem)/1.35 Arc,sans-serif;font-stretch:108%;letter-spacing:-.02em;max-width:32ch;margin-bottom:1.5rem}
+.wn{view-timeline:--wn block}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.wn h2{animation:neon linear both;animation-timeline:--wn;animation-range:entry 20% cover 45%}@keyframes neon{0%,30%{color:var(--zgaszony);text-shadow:none}45%{color:var(--z)}55%{color:var(--zgaszony)}70%,100%{color:var(--z);text-shadow:0 0 .4em color-mix(in oklch,var(--z) 60%,transparent)}}}}
+@media(max-width:60rem){.wn-g{grid-template-columns:minmax(0,1fr)}}

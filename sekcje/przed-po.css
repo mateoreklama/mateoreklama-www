@@ -1,0 +1,40 @@
+/* === przed-po === */
+.pp { padding-block: clamp(2.5rem, 4.5vw, 4rem); }
+.pp__head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1rem var(--gap); align-items: end; margin-bottom: 1.5rem; }
+.pp__head h2 { font-size: clamp(1.9rem, 3.6vw, 3.25rem); line-height: 1.05; max-width: 18ch; }
+.pp__head p { max-width: 38ch; color: var(--tekst-2); }
+.pp__frame { position: relative; aspect-ratio: 2.3 / 1; overflow: hidden; border-radius: 0 var(--rog, 0) 0 0; background: var(--c-surface); }
+.pp__frame picture, .pp__frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pp__seam { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.pp__seam line { stroke: var(--akcent); stroke-width: 3; stroke-linecap: square; }
+.pp__seam--m { display: none; }
+.pp__tag { position: absolute; padding: .35rem .9rem; font-weight: 700; font-size: 1.0625rem; background: var(--tlo); color: var(--tekst); border-radius: 0 .75rem 0 0; }
+.pp__tag--po { inset: 1rem auto auto 1rem; }
+.pp__tag--przed { inset: auto 1rem 1rem auto; }
+.pp__pin { position: absolute; }
+.pp__pin--n0 { inset: 43% auto auto 45%; } .pp__pin--n1 { inset: 50% auto auto 12%; } .pp__pin--n2 { inset: 80% auto auto 72%; }
+.pp__dot { position: relative; width: 2.25rem; height: 2.25rem; margin: -1.125rem 0 0 -1.125rem; padding: 0; border: 3px solid var(--tlo); border-radius: 50%; background: var(--akcent); cursor: pointer; box-shadow: 0 0 0 0 color-mix(in oklch, var(--akcent) 55%, transparent); transition: transform .2s var(--ease); }
+.pp__dot::before, .pp__dot::after { content: ""; position: absolute; inset: 50% auto auto 50%; width: .9rem; height: 2px; background: var(--tlo); transform: translate(-50%, -50%); }
+.pp__dot::after { transform: translate(-50%, -50%) rotate(90deg); }
+.pp__tip { position: absolute; left: 50%; bottom: calc(100% + .9rem); width: min(17rem, 70vw); transform: translate(-50%, .25rem); display: grid; gap: .2rem; padding: .85rem 1rem; background: var(--tlo); color: var(--tekst); border-radius: 0 .75rem 0 0; visibility: hidden; opacity: 0; pointer-events: none; transition: opacity .2s var(--ease), transform .2s var(--ease), visibility 0s .2s; }
+.pp__tip span { font-size: .9375rem; color: var(--tekst-2); }
+.pp__pin--n2 .pp__tip { left: auto; right: -1rem; transform: translate(0, .25rem); }
+.pp__pin--n1 .pp__tip { left: -1rem; transform: translate(0, .25rem); }
+.pp__pin:hover .pp__tip, .pp__pin:focus-within .pp__tip { visibility: visible; opacity: 1; transform: translate(-50%, 0); transition-delay: 0s; }
+.pp__pin--n2:hover .pp__tip, .pp__pin--n2:focus-within .pp__tip, .pp__pin--n1:hover .pp__tip, .pp__pin--n1:focus-within .pp__tip { transform: none; }
+.pp__pin:hover .pp__dot, .pp__pin:focus-within .pp__dot { transform: scale(1.12); }
+@media (prefers-reduced-motion: no-preference) {
+  .pp__dot { animation: pp-puls 2.6s ease-out infinite; }
+  .pp__pin--n1 .pp__dot { animation-delay: .8s; } .pp__pin--n2 .pp__dot { animation-delay: 1.6s; }
+  @keyframes pp-puls { 0% { box-shadow: 0 0 0 0 color-mix(in oklch, var(--akcent) 55%, transparent); } 70%, 100% { box-shadow: 0 0 0 .9rem transparent; } }
+  @supports (animation-timeline: view()) {
+    .pp__seam line { stroke-dasharray: 1; stroke-dashoffset: 1; animation: pp-rysuj linear both; animation-timeline: view(); animation-range: entry 10% cover 45%; }
+    @keyframes pp-rysuj { to { stroke-dashoffset: 0; } }
+  }
+}
+@media (max-width: 56.25rem) {
+  .pp__head { grid-template-columns: minmax(0, 1fr); }
+  .pp__frame { aspect-ratio: 1.62 / 1; }
+  .pp__seam--d { display: none; } .pp__seam--m { display: block; }
+  .pp__pin--n0 { inset: 45% auto auto 45%; } .pp__pin--n1 { inset: 52% auto auto 12%; } .pp__pin--n2 { inset: 72% auto auto 72%; }
+}
