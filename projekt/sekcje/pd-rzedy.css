@@ -1,0 +1,5 @@
+.rz.sek{padding-block:3rem 6rem}.rz h2{font-size:clamp(1.9rem,3.4vw,3.4rem);margin-bottom:1.5rem}
+.rz a{display:grid;grid-template-columns:auto minmax(0,5fr) minmax(0,6fr) auto;gap:2rem;align-items:center;padding:1.6rem 1rem;border-bottom:1px solid var(--c-line);border-radius:1rem;transition:background .25s,color .25s}
+.rz h3{font-size:clamp(1.4rem,2.6vw,2.4rem);line-height:1.1}.rz p{color:var(--cichy)}
+.rz a:hover,.rz a:focus-visible{background:var(--z);color:var(--ciemny)}.rz a:hover p,.rz a:focus-visible p{color:var(--ciemny)}.rz a:hover .kolo,.rz a:focus-visible .kolo{background:var(--noc)}
+@media(max-width:60rem){.rz a{grid-template-columns:auto minmax(0,1fr);gap:.8rem 1.2rem}.rz p{grid-column:1/-1}.rz .rz-s{display:none}}

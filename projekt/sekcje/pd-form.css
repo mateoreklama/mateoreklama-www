@@ -1,0 +1,16 @@
+.pfs.sek{padding-block:3rem 5rem}.pfs h2{font-size:clamp(1.9rem,3.2vw,3.2rem);margin-bottom:1rem}
+.pfs-g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:3rem;align-items:start}.pfs--1 .pfs-g{grid-template-columns:minmax(0,1fr);max-width:56rem}
+.pf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 1.2rem;padding:clamp(1.2rem,3vw,2.2rem);border-radius:1.4rem;background:var(--sciana)}.pf-sz{grid-column:1/-1}.pf p{margin:0}
+.pf h3{margin-top:1rem;color:var(--z);font-size:1.2rem}
+.pf-p label,.pf-gr legend{display:block;font-weight:700;margin-bottom:.35rem}.pf label span{font-weight:400}.pf-p label span{color:var(--cichy)}
+.pf input:not([type=radio],[type=checkbox],[type=hidden]),.pf textarea{width:100%;min-height:3rem;padding:.7rem .9rem;border-radius:.7rem;border:1px solid var(--zgaszony);background:var(--noc);color:inherit;font:inherit}
+.pf :is(input,textarea):focus-visible{outline:3px solid var(--z);outline-offset:2px}
+.pf-gr{border:0;padding:0;margin:0;min-width:0}.pf-gr div{display:flex;flex-wrap:wrap;gap:.5rem}
+.pf-gr label{display:inline-flex;gap:.5rem;align-items:center;min-height:2.75rem;padding:.4rem .9rem;border-radius:10rem;background:var(--panel);cursor:pointer}.pf-gr label:has(:checked){box-shadow:inset 0 0 0 2px var(--z)}
+.pf input[type=radio],.pf input[type=checkbox]{width:1.5rem;height:1.5rem;flex:none;accent-color:var(--z)}
+.pf-zg label{display:flex;gap:.7rem;align-items:flex-start;color:var(--cichy)}.pf-zg a{text-decoration:underline}
+.pf-hp{position:absolute;left:-200vw}.pf-st{font-weight:700;color:var(--z)}.pf-st:empty{display:none}
+.pf-bok{font-style:normal;margin-top:2rem;display:grid;gap:.6rem}.pf-bok p{display:flex;gap:.8rem;align-items:center}.pf-bok .ik{color:var(--z);flex:none}.pf-bok a{display:inline-flex;min-height:2.25rem;align-items:center}
+@media(max-width:60rem){.pfs-g{grid-template-columns:minmax(0,1fr)}.pf{grid-template-columns:minmax(0,1fr)}}
+.pfs.sek:has(.pfs-h1){padding-top:7.5rem}.pfs-h1{font-size:clamp(2.6rem,5vw,5rem);line-height:1;margin-bottom:1.5rem}.pfs-h1+h2{font-size:1.5rem}
+@media(max-width:60rem){.pfs.sek:has(.pfs-h1){padding-top:6.5rem}}

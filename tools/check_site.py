@@ -158,7 +158,7 @@ def check_braces(root: Path) -> None:
 
 def main(root: Path) -> int:
     check_braces(root)
-    pages = sorted(root.glob("*.html"))
+    pages = sorted(root.rglob("*.html"))
     if not pages:
         err(f"Brak plików HTML w {root}")
     navs, footers = {}, {}
@@ -175,7 +175,7 @@ def main(root: Path) -> int:
         raw = path.read_text(encoding="utf-8")
         p = Page()
         p.feed(raw)
-        name = path.name
+        name = str(path.relative_to(root))
         is_util = name in ("404.html", "dziekujemy.html", "zaslepka.html")
 
         if p.lang != "pl":

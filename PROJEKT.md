@@ -13,9 +13,16 @@ Specyfikacja i prototyp: gałąź `propozycja-mateoreklama`, `propozycje/mateore
 Teksty: zatwierdzone w czacie „Audyt SEO mateoreklama.pl” (etap 2), źródło w `projekt/strona.json`.
 
 ## Podstrony
-Zbudowane: `/`, `/montaz-reklam-i-oklejanie/`. Reszta po poprawkach Mateo.
-Niezbudowane adresy w podglądzie prowadzą na działającą stronę (`strona.json` → `niezbudowane`); usunąć po zbudowaniu.
-Adresy obecnej strony zostają 1:1 (page-sitemap.xml i realizacja-sitemap.xml).
+Komplet: 39 stron (oferta, usługi, cennik, pakiety, o nas, kontakt, brief, FAQ, polityka, dziękujemy, realizacje + 23 strony realizacji).
+Treść stron innych niż główna i montaż pochodzi ze starej strony i czeka na akceptację Mateo.
+Zatwierdzone wcześniej: „Tworzenie stron internetowych”.
+Poprawione względem starej: staż „od 2009”, kopie zapasowe tylko Opiekun i Konsjerż, grafika 5–7 dni, logo z księgą 1230 zł brutto.
+6 FAQ: usługi, cennik, pakiety, oferta. Bez FAQ: o nas, kontakt, brief, realizacje, polityka (strony pomocnicze).
+
+## Formularze (tylko VPS)
+`statyczne/kontakt.php` (antyspam z odprojektudorealizacji.pl) + `statyczne/_form/phpmailer`.
+Na serwerze trzeba ręcznie utworzyć `public_html/_form/config.php` wg `statyczne/config.example.php`. Hasła nie trzymamy w repo.
+Na podglądzie Vercel formularz nie wysyła i pokazuje adres e-mail. Test lokalny z atrapą SMTP: 3/3 wysłane.
 
 ## Bramka przed linkiem (23.12.2026)
 1–2. Inspiracje i koncepcja: B wybrana przez Mateo 23.12.
@@ -25,13 +32,18 @@ Adresy obecnej strony zostają 1:1 (page-sitemap.xml i realizacja-sitemap.xml).
 6. Krytyka (Opus): 31/40, po poprawkach 34/40, 0 P0/P1; projekt 8, kreatywność 8.
 7. Lighthouse mobile ×3, pomiar lokalny: główna 100 (LCP 1,6 s, CLS 0), montaż 99 (LCP 2,1 s). SEO 69 tylko przez noindex.
 
+Bramka całości (23.12, 39 stron): check_site 0, html-validate 0, axe 0, brak poziomego przewijania 320–1440.
+Lighthouse lokalnie mobile: główna 98, realizacje 97 (LCP 2,6 s, lekko ponad 2,5), case 100, cennik 99; SEO obniżone tylko przez noindex.
+Sloplint: tylko FAIL 19 (zakresy liczb) i 48 (uchylone). Krytyka Opus była tylko dla głównej i montażu.
+
 ## Odstępstwa od WYGLAD.md
 Strona w całości ciemna; przypięte sceny „Strona też ma włącznik” i „Realizacje” wyższe niż ekran (z założenia).
 
 ## Przed publikacją
-Usunąć `noindex`; polityka prywatności; 301/adresy; zdjęcia kasetonu, druku i oklejonego auta od Mateo;
+Usunąć `noindex`; akceptacja polityki prywatności (nowa: bez cookies i Google Analytics); config SMTP; adresy; zdjęcia kasetonu, druku i oklejonego auta od Mateo;
 zgoda na cytowanie opinii. VPS dopiero na „publikuj”.
 
 ## Dziennik
 - 23.12.2026: budowa strony głównej i montażu wg koncepcji B; podgląd Vercel.
 - 23.12.2026: projekt przeniesiony do repo mateoreklama/mateoreklama-www (gałąź main); teksty zaakceptowane przez Mateo.
+- 23.12.2026: porządki w repo; zbudowane wszystkie podstrony i realizacje, formularze, podgląd Vercel.

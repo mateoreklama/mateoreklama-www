@@ -153,6 +153,9 @@ foreach ($mapa as $p) { $ll .= '- [' . $p['breadcrumb'] . '](' . $base . ($p['sl
 file_put_contents("$out/llms.txt", $ll);
 file_put_contents("$out/site.webmanifest", json_encode(['name' => $f['nazwa'], 'short_name' => $f['nazwa'], 'start_url' => '/', 'display' => 'browser', 'background_color' => $S['theme_color'], 'theme_color' => $S['theme_color'], 'icons' => [['src' => '/assets/img/icon-192.png', 'sizes' => '192x192', 'type' => 'image/png'], ['src' => '/assets/img/icon-512.png', 'sizes' => '512x512', 'type' => 'image/png']]], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT));
 foreach (['kontakt.php'] as $s) { if (file_exists("$ROOT/statyczne/$s")) copy("$ROOT/statyczne/$s", "$out/$s"); }
+// Antyspam i PHPMailer (config.php z hasłem SMTP powstaje tylko na serwerze, nigdy w repo).
+if (is_dir("$ROOT/statyczne/_form")) { @mkdir("$out/_form/phpmailer", 0777, true); foreach (glob("$ROOT/statyczne/_form/phpmailer/*.php") as $pf) copy($pf, "$out/_form/phpmailer/" . basename($pf)); }
+file_put_contents("$out/.vercelignore", "kontakt.php\n_form\n");
 $ht = file_get_contents("$ROOT/statyczne/.htaccess");
 $ht = preg_replace("~script-src 'self'[^;]*; style-src [^;]*;~", "script-src 'self' '$scriptHash'; style-src 'self' '$styleHash';", $ht);
 file_put_contents("$out/.htaccess", $ht);

@@ -1,0 +1,5 @@
+.ce.sek{padding-block:3.5rem}.ce h2{font-size:clamp(1.8rem,3vw,3rem);margin-bottom:1.5rem}
+.ce-s{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:1rem}
+.ce-s>li{padding:1.4rem;border-radius:1.2rem;background:var(--panel)}.ce h3{font-size:1.125rem}
+.ce-c{margin-block:.8rem}.ce-c b{display:block;font:800 1.7rem/1.1 Arc,sans-serif;color:var(--z)}.ce-c span{color:var(--cichy);font-size:.9375rem}
+.ce-s .bl-l{gap:.25rem;font-size:.9375rem;margin-bottom:0;color:var(--cichy)}

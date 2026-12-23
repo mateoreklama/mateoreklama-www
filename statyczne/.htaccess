@@ -9,6 +9,9 @@ ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # Katalog formularza (PHPMailer, config, liczniki) niedostępny z przeglądarki
+  RewriteRule ^_form(/|$) - [F,L]
+
   # [ZASLEPKA-MARKER] tu build_prod.sh wstawia zaślepkę (tryb z tokenem)
 
   # HTTPS

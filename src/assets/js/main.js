@@ -193,3 +193,25 @@
     scrollTo({ top: re.getBoundingClientRect().top + scrollY + dl * (0.04 + 0.92 * p), behavior: "instant" });
   });
 })();
+
+// Formularze: token antyspamowy z kontakt.php i wysyłka bez przeładowania.
+(() => {
+  const forms = document.querySelectorAll("form.pf");
+  forms.forEach((f) => {
+    const st = f.querySelector(".pf-st"), btn = f.querySelector("button[type=submit]");
+    const blad = "Nie udało się wysłać formularza. Napisz na biuro@mateoreklama.pl albo zadzwoń: 507 513 486.";
+    const token = () => fetch("/kontakt.php?token=1", { headers: { Accept: "application/json" } }).then((r) => r.json()).then((d) => { f.elements.t.value = d.t || ""; }).catch(() => {});
+    token();
+    f.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      btn.disabled = true; st.textContent = "Wysyłam…";
+      try {
+        const r = await fetch(f.action, { method: "POST", body: new FormData(f), headers: { Accept: "application/json" } });
+        const d = await r.json();
+        if (d.ok) { f.reset(); st.textContent = "Dziękujemy, wiadomość wysłana. Odezwiemy się."; token(); }
+        else st.textContent = d.message ? d.message + " biuro@mateoreklama.pl" : Object.values(d.errors || {}).join(" ") || blad;
+      } catch { st.textContent = blad; }
+      btn.disabled = false;
+    });
+  });
+})();

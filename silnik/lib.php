@@ -79,8 +79,9 @@ function minify_css(string $css): string {
     return trim(str_replace(';}', '}', $css));
 }
 
-function crumbs(string $name): string {
-    return '<nav class="crumbs" aria-label="Okruszki"><ol><li><a href="/">Strona główna</a></li><li aria-current="page">' . e($name) . '</li></ol></nav>';
+function crumbs(string $name, ?array $rodzic = null): string {
+    $r = $rodzic ? '<li><a href="' . $rodzic[1] . '">' . e($rodzic[0]) . '</a></li>' : '';
+    return '<nav class="crumbs" aria-label="Okruszki"><ol><li><a href="/">Strona główna</a></li>' . $r . '<li aria-current="page">' . e($name) . '</li></ol></nav>';
 }
 
 function header_html(string $cur): string {
@@ -144,7 +145,8 @@ function ld_graph(string $key, array $p): string {
     $g[] = ['@type' => $key === 'kontakt' ? 'ContactPage' : ($key === 'o-firmie' ? 'AboutPage' : 'WebPage'), '@id' => "$url#strona", 'url' => $url, 'name' => $p['title'], 'inLanguage' => 'pl-PL', 'isPartOf' => ['@id' => "$base/#witryna"], 'about' => ['@id' => "$base/#firma"]];
     if ($key === 'index') { $g[] = ['@type' => 'WebSite', '@id' => "$base/#witryna", 'url' => "$base/", 'name' => $f['nazwa'], 'inLanguage' => 'pl-PL']; }
     $cr = [['@type' => 'ListItem', 'position' => 1, 'name' => 'Strona główna', 'item' => "$base/"]];
-    if ($key !== 'index') { $cr[] = ['@type' => 'ListItem', 'position' => 2, 'name' => $p['breadcrumb'], 'item' => $url]; }
+    if (!empty($p['rodzic'])) { $cr[] = ['@type' => 'ListItem', 'position' => 2, 'name' => $p['rodzic'][0], 'item' => $base . $p['rodzic'][1]]; }
+    if ($key !== 'index') { $cr[] = ['@type' => 'ListItem', 'position' => count($cr) + 1, 'name' => $p['breadcrumb'], 'item' => $url]; }
     $g[] = ['@type' => 'BreadcrumbList', 'itemListElement' => $cr];
     if (!empty($p['faq'])) {
         $g[] = ['@type' => 'FAQPage', 'mainEntity' => array_map(fn($q) => ['@type' => 'Question', 'name' => $q[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $q[1]]], $p['faq_lista'] ?? $S['faq'])];

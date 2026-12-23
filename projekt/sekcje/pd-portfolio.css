@@ -1,0 +1,7 @@
+.po.sek{padding-block:3rem 4rem}.po h2{font-size:clamp(1.8rem,3vw,3rem);margin-bottom:1.5rem}
+.po-s{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,18rem),1fr));gap:2rem 1.4rem}
+.po a{display:block}.po picture{display:block;border-radius:1rem;overflow:clip;box-shadow:0 0 0 2px var(--c-line);transition:box-shadow .3s}
+.po img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.po a:hover picture,.po a:focus-visible picture{box-shadow:0 0 0 2px var(--z),0 0 3.5rem color-mix(in oklch,var(--z) 40%,transparent)}
+.po h3{font-size:1.2rem;margin-top:.2rem}.po-k{display:block;margin-top:.9rem;color:var(--cichy);font-size:.9375rem}
+.po+.po{padding-top:0}

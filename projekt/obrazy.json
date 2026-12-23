@@ -75,6 +75,861 @@
    480
   ]
  },
+ "r-alkazar-pl-f1": {
+  "w": 1200,
+  "h": 1200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-alkazar-pl-f2": {
+  "w": 780,
+  "h": 1200,
+  "ws": [
+   480
+  ]
+ },
+ "r-alkazar-pl-f3": {
+  "w": 780,
+  "h": 1200,
+  "ws": [
+   480
+  ]
+ },
+ "r-alkazar-pl-f4": {
+  "w": 780,
+  "h": 1200,
+  "ws": [
+   480
+  ]
+ },
+ "r-alkazar-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-autoszkolazolka-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-autoszkolazolka-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-autoszkolazolka-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-autoszkolazolka-pl-m3": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-autoszkolazolka-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-bireta-pl-f1": {
+  "w": 1200,
+  "h": 1200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-bireta-pl-f2": {
+  "w": 780,
+  "h": 1200,
+  "ws": [
+   480
+  ]
+ },
+ "r-bireta-pl-f3": {
+  "w": 780,
+  "h": 1200,
+  "ws": [
+   480
+  ]
+ },
+ "r-bireta-pl-f4": {
+  "w": 780,
+  "h": 1200,
+  "ws": [
+   480
+  ]
+ },
+ "r-bireta-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-damac-info-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-damac-info-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-damac-info-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-damac-info-pl-m3": {
+  "w": 600,
+  "h": 1298,
+  "ws": [
+   480
+  ]
+ },
+ "r-damac-info-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-dobreopryski-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-dobreopryski-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-dobreopryski-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-dobreopryski-pl-m3": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-dobreopryski-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-drirenakopec-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-drirenakopec-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-drirenakopec-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-drirenakopec-pl-m3": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-drirenakopec-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-fizjopelmedic-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-fizjopelmedic-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-fizjopelmedic-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-fizjopelmedic-pl-m3": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-fizjopelmedic-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-greggarden-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-greggarden-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-greggarden-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-greggarden-pl-m3": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-greggarden-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-kliklab-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-kliklab-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-kliklab-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-kliklab-pl-m3": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-kliklab-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-meblujnawymiar-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-meblujnawymiar-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-meblujnawymiar-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-meblujnawymiar-pl-m3": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-meblujnawymiar-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-mediprotect-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-mediprotect-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-mediprotect-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-mediprotect-pl-m3": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-mediprotect-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-motorradcafediekurve-de-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-motorradcafediekurve-de-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-motorradcafediekurve-de-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-motorradcafediekurve-de-m3": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-motorradcafediekurve-de-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-panratownik-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-panratownik-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-panratownik-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-panratownik-pl-m3": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-panratownik-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-polepodnamiotem-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-polepodnamiotem-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-polepodnamiotem-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-polepodnamiotem-pl-m3": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-polepodnamiotem-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-puravida-com-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-puravida-com-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-puravida-com-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-puravida-com-pl-m3": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-puravida-com-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-rajskie-com-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-rajskie-com-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-rajskie-com-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-rajskie-com-pl-m3": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-rajskie-com-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-shubi-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-shubi-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-shubi-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-shubi-pl-m3": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-shubi-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-stacja-skoszewy-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-stacja-skoszewy-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-stacja-skoszewy-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-stacja-skoszewy-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-taniej-auto-f1": {
+  "w": 1200,
+  "h": 1200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-taniej-auto-f2": {
+  "w": 1200,
+  "h": 1200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-taniej-auto-t": {
+  "w": 800,
+  "h": 800,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-urbanparty-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-urbanparty-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-urbanparty-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-urbanparty-pl-m3": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-urbanparty-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-vdm-automation-com-f1": {
+  "w": 1200,
+  "h": 1200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-vdm-automation-com-f2": {
+  "w": 780,
+  "h": 1200,
+  "ws": [
+   480
+  ]
+ },
+ "r-vdm-automation-com-f3": {
+  "w": 780,
+  "h": 1200,
+  "ws": [
+   480
+  ]
+ },
+ "r-vdm-automation-com-f4": {
+  "w": 780,
+  "h": 1200,
+  "ws": [
+   480
+  ]
+ },
+ "r-vdm-automation-com-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-vorster-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-vorster-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-vorster-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-vorster-pl-m3": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-vorster-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
+ "r-woodwik-pl-d": {
+  "w": 1200,
+  "h": 2200,
+  "ws": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "r-woodwik-pl-m1": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-woodwik-pl-m2": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-woodwik-pl-m3": {
+  "w": 600,
+  "h": 1300,
+  "ws": [
+   480
+  ]
+ },
+ "r-woodwik-pl-t": {
+  "w": 800,
+  "h": 450,
+  "ws": [
+   480,
+   800
+  ]
+ },
  "rajskie-manu-desk": {
   "w": 640,
   "h": 1386,
