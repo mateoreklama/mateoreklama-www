@@ -47,3 +47,4 @@ zgoda na cytowanie opinii. VPS dopiero na „publikuj”.
 - 23.12.2026: budowa strony głównej i montażu wg koncepcji B; podgląd Vercel.
 - 23.12.2026: projekt przeniesiony do repo mateoreklama/mateoreklama-www (gałąź main); teksty zaakceptowane przez Mateo.
 - 23.12.2026: porządki w repo; zbudowane wszystkie podstrony i realizacje, formularze, podgląd Vercel.
+- 23.12.2026: projekt WSTRZYMANY na prośbę Mateo. Wznowienie: poprawki i akceptacja tekstów podstron, potem punkty „Przed publikacją”. Podgląd https://mateoreklama-nowa-mateoreklamaldz.vercel.app jest publiczny (Vercel Authentication wyłączone, włączyć w ustawieniach projektu w razie potrzeby).
