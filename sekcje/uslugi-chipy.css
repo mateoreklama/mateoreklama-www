@@ -1,6 +1,0 @@
-/* === uslugi-chipy === */
-.uc__list { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: clamp(1.5rem, 3vw, 2.5rem); }
-.uc__list a { display: inline-flex; align-items: center; gap: .75rem; min-height: 3.5rem; padding: .75rem 1.5rem; border: 2px solid var(--tekst); border-radius: var(--btn-r, 0); font: 600 1.125rem/1.2 var(--f-body); transition: background-color .2s, color .2s; }
-.uc__list a::after { content: "\2192"; transition: transform .2s var(--ease); }
-.uc__list a:hover { background: var(--tekst); color: var(--tlo); }
-.uc__list a:hover::after { transform: translateX(.25rem); }

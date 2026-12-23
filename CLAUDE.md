@@ -5,8 +5,8 @@ Czytaj na początku każdej sesji, razem z `PROJEKT.md`.
 ## Kolejność pracy
 1. Przeczytaj `PROJEKT.md` (dane klienta, decyzje, dziennik zmian).
 2. **Przeczytaj `WYGLAD.md`** (standard wyglądu: linki, typografia, rytm, kompozycja, zdjęcia, ruch).
-3. **Nowa strona: najpierw kierunek wizualny**: `inspiracje-www` (8–12 stron z branży z ostatnich 60 dni, zapis w `projekt/strona.json` → `inspiracje`), kierunek z `kierunki/` (albo nowy plik obok), układ strony głównej z min. 4 różnych sekcji z `sekcje/` (albo nowa sekcja: `sekcje/<id>.php` + `.css`), podpis strony (`podpis`). Przed kodem plansza 2–3 koncepcji hero do wyboru przez Mateo (skill `mateo-static-www`, etap koncepcji). Starter to silnik i biblioteka, nie wzór wyglądu. Ruch: stała baza w `baza/ruch.css`, reszta w kierunku.
-4. **Zmiany robisz w `projekt/` (treść, układ stron, zdjęcia), `kierunki/`, `sekcje/` i `baza/`. Nigdy ręcznie w `src/`** (generator go nadpisuje). Budowa: `python3 silnik/obrazy.py` (gdy doszły zdjęcia) → `python3 silnik/maski.py` (gdy są maski w `projekt/maski/`) → `python3 silnik/og.py` (gdy zmienił się hero lub kierunek) → `php silnik/build.php`.
+3. Kierunek jest wybrany (koncepcja B „Włącznik”, `kierunki/wlacznik.css`). Sekcje strony są w `projekt/sekcje/`; nowe dodajesz tam. Nie projektuj od nowa.
+4. **Zmiany robisz w `projekt/` (treść, układ stron, sekcje, zdjęcia), `kierunki/` i `baza/`. Nigdy ręcznie w `src/`** (generator go nadpisuje). Budowa: `python3 silnik/obrazy.py` (gdy doszły zdjęcia) → `python3 silnik/maski.py` (gdy są maski w `projekt/maski/`) → `python3 silnik/og.py` (gdy zmienił się hero lub kierunek) → `php silnik/build.php`.
 5. Uruchom kontrolę: `python3 tools/check_site.py src` + `npx html-validate src/*.html` + `python3 tools/axe_and_shots.py src shots <axe.min.js>`.
    Dodatkowo `python3 tools/podobienstwo.py src/index.html`, sloplint Hallmark (`--render`) i krytyka Impeccable zrzutu strony głównej (powyżej 50% wspólnych klas z odciskiem lub domyślne fonty startera = zmień układ). Zero błędów = można publikować podgląd.
 6. Dopisz linijkę do dziennika zmian w `PROJEKT.md` (data, co, dlaczego).
@@ -16,7 +16,7 @@ Czytaj na początku każdej sesji, razem z `PROJEKT.md`.
 
 ## Czego nie robić
 - Nie kopiować układu sekcji startera ani odprojektudorealizacji.pl do nowego projektu; nie robić kilku wariantów różniących się tylko kolorem i fontem (warianty mają osobne układy).
-- Nie używać domyślnej pary Fraunces + Manrope ani kremowego tła z szeryfowym nagłówkiem jako odruchu; ta estetyka jest OK tylko wtedy, gdy wynika z briefu branży (wpis w `PROJEKT.md`). Fonty: `biblioteka/fonty/` (7 grotesków, skrót) albo dowolny font OFL przez `bash tools/dodaj_font.sh <nazwa>` do `projekt/fonty/` (szeryf, mono, display; wąskie tylko w dużych nagłówkach branż technicznych, `WYGLAD.md` sekcja 2); pula grotesków nie jest limitem.
+- Nie używać domyślnej pary Fraunces + Manrope ani kremowego tła z szeryfowym nagłówkiem jako odruchu; ta estetyka jest OK tylko wtedy, gdy wynika z briefu branży (wpis w `PROJEKT.md`). Fonty są w `projekt/fonty/`.
 - Nie powtarzać „kafelków z ikonami” więcej niż raz na stronie.
 - Nie dodawać frameworków, bibliotek JS, jQuery, Bootstrapa, Tailwinda z CDN, npm w `src/`.
 - Nie ładować niczego z obcych domen (Google Fonts, CDN-y, ikony z zewnątrz). Fonty tylko lokalnie w woff2.

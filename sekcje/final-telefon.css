@@ -1,9 +1,0 @@
-/* === final-telefon === */
-.ft__grid { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: var(--gap); align-items: center; }
-.ft h2 { max-width: 14ch; }
-.ft__txt { margin-top: 1.25rem; font-size: var(--t-lead); }
-.ft__tel { display: inline-block; margin-top: 1.5rem; font-size: clamp(1.6rem, 4.4vw, 4rem); font-weight: var(--w-head, 600); line-height: 1; letter-spacing: -.03em; background: linear-gradient(currentColor, currentColor) 0 100% / 0 4px no-repeat; padding-bottom: .1em; transition: background-size .35s var(--ease); }
-.ft__tel:hover { background-size: 100% 4px; }
-.ft__foto { aspect-ratio: 4 / 5; border-radius: var(--r); overflow: hidden; transform: rotate(3deg); box-shadow: 0 30px 60px -30px color-mix(in oklch, var(--c-dark) 60%, transparent); }
-.ft__foto picture, .ft__foto img { width: 100%; height: 100%; object-fit: cover; }
-@media (max-width: 56.25rem) { .ft__grid { grid-template-columns: minmax(0, 1fr); } .ft__foto { max-width: 16rem; } }

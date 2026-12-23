@@ -1,4 +1,0 @@
-/* === tekst === */
-.tx .tx__h1 { margin-top: 1.5rem; font-size: clamp(2.2rem, 5vw, 3.75rem); }
-.tx .tx__h2 { margin-top: 0; font-size: var(--t-h2); max-width: 22ch; }
-.tx .prose > p { color: var(--tekst-2); } .tx .tx__h1 + p, .tx .tx__h2 + p { margin-top: 1.5rem; }

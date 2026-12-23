@@ -1,8 +1,0 @@
-.wst { padding-block: clamp(3.5rem, 7vw, 6rem); }
-.wst__grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: var(--gap); align-items: center; }
-.wst__h2 { font-size: clamp(2.4rem, 5vw, 4.6rem); line-height: 1.03; max-width: 15ch; margin-bottom: 2rem; }
-.wst__txt p { color: var(--tekst-2); max-width: 46ch; }
-.wst__txt .strzalka { color: var(--tekst); margin-top: 1rem; }
-.wst__foto { aspect-ratio: 4 / 5; max-height: calc(100svh - var(--head-h) - 6rem); justify-self: end; width: 100%; }
-.wst__foto picture, .wst__foto img { width: 100%; height: 100%; object-fit: cover; }
-@media (max-width: 56.25rem) { .wst__grid { grid-template-columns: minmax(0, 1fr); } .wst__foto { order: -1; aspect-ratio: 16 / 11; } }
