@@ -37,7 +37,7 @@ Lighthouse lokalnie mobile: główna 98, realizacje 97 (LCP 2,6 s, lekko ponad 2
 Sloplint: tylko FAIL 19 (zakresy liczb) i 48 (uchylone). Krytyka Opus była tylko dla głównej i montażu.
 
 ## Odstępstwa od WYGLAD.md
-Strona w całości ciemna; przypięte sceny „Strona też ma włącznik” i „Realizacje” wyższe niż ekran (z założenia).
+Sekcje ciemne i jasne na przemian (24.12, Mateo: „pół na pół”; flaga `jasna` w strona.json, tokeny `.jasna` w kierunku); przypięte sceny „Strona też ma włącznik” i „Realizacje” wyższe niż ekran (z założenia).
 
 ## Przed publikacją
 Usunąć `noindex`; akceptacja polityki prywatności (nowa: bez cookies i Google Analytics); config SMTP; adresy; zdjęcia kasetonu, druku i oklejonego auta od Mateo;
@@ -48,3 +48,4 @@ zgoda na cytowanie opinii. VPS dopiero na „publikuj”.
 - 23.12.2026: projekt przeniesiony do repo mateoreklama/mateoreklama-www (gałąź main); teksty zaakceptowane przez Mateo.
 - 23.12.2026: porządki w repo; zbudowane wszystkie podstrony i realizacje, formularze, podgląd Vercel.
 - 23.12.2026: projekt WSTRZYMANY na prośbę Mateo. Wznowienie: poprawki i akceptacja tekstów podstron, potem punkty „Przed publikacją”. Podgląd https://mateoreklama-nowa-mateoreklamaldz.vercel.app jest publiczny (Vercel Authentication wyłączone, włączyć w ustawieniach projektu w razie potrzeby).
+- 24.12.2026: projekt wznowiony. Za dużo czarnych sekcji → sekcje ciemne i jasne na przemian. Przepisane seo-mateo + humanizer: oferta, druk, grafika, obsługa, pakiety, cennik, O nas (nowe 6 FAQ), FAQ, kontakt, realizacje; bez zmian teksty zatwierdzone (główna, montaż, tworzenie stron). Kontrole: check_site 0, html-validate 0, axe 0, Lighthouse mobile główna 94–98 (mediana 97), oferta 100, cennik 99. Bramka SEO: otwarte tylko „brak obrazków” w usługach tekstowych i brak FAQ na stronach technicznych. Teksty czekają na akceptację.

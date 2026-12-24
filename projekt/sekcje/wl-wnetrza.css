@@ -3,3 +3,4 @@
 .wn{view-timeline:--wn block}
 @supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.wn h2{animation:neon linear both;animation-timeline:--wn;animation-range:entry 20% cover 45%}@keyframes neon{0%,30%{color:var(--zgaszony);text-shadow:none}45%{color:var(--z)}55%{color:var(--zgaszony)}70%,100%{color:var(--z);text-shadow:0 0 .4em color-mix(in oklch,var(--z) 60%,transparent)}}}}
 @media(max-width:60rem){.wn-g{grid-template-columns:minmax(0,1fr)}}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.jasna.wn h2{animation-name:neon-j}@keyframes neon-j{0%,30%{color:var(--zgaszony);text-shadow:none}45%{color:var(--tekst-1)}55%{color:var(--zgaszony)}70%,100%{color:var(--tekst-1);text-shadow:none}}}}

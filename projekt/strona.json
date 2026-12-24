@@ -128,7 +128,8 @@
     {
      "typ": "wl-strona",
      "h2": "Strona też ma włącznik",
-     "tekst": "Zaczynamy od szkicu, potem układamy treść, a na końcu ją zapalamy. Gotowa od 14 dni."
+     "tekst": "Zaczynamy od szkicu, potem układamy treść, a na końcu ją zapalamy. Gotowa od 14 dni.",
+     "jasna": true
     },
     {
      "typ": "wl-uslugi",
@@ -220,7 +221,8 @@
        "Strona Pura Vida Social Club",
        "/realizacja/strona-internetowa-puravida-com-pl/"
       ]
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "wl-opinie",
@@ -278,7 +280,8 @@
        "Strona lub sklep internetowy",
        "wycena po briefie"
       ]
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "wl-kroki",
@@ -308,7 +311,8 @@
     },
     {
      "typ": "wl-faq",
-     "h2": "Najczęstsze pytania"
+     "h2": "Najczęstsze pytania",
+     "jasna": true
     },
     {
      "typ": "wl-kontakt",
@@ -390,7 +394,8 @@
      "typ": "wl-wnetrza",
      "h2": "Oznakowanie wnętrz",
      "tekst": "W biurach, sklepach i galeriach handlowych montujemy litery przestrzenne, logotypy 3D, lightboxy, panele dekoracyjne i ramy z grafiką. Robimy też oznakowanie pomieszczeń i systemy wystawiennicze.",
-     "dopisek": "Po montażu zostawiamy po sobie porządek."
+     "dopisek": "Po montażu zostawiamy po sobie porządek.",
+     "jasna": true
     },
     {
      "typ": "wl-folie",
@@ -425,7 +430,8 @@
        "Święta, wyprzedaże"
       ]
      ],
-     "dopisek": "Możemy też okleić całą powierzchnię witryny."
+     "dopisek": "Możemy też okleić całą powierzchnię witryny.",
+     "jasna": true
     },
     {
      "typ": "wl-folie",
@@ -452,7 +458,8 @@
        "do 10 lat przy dobrej pielęgnacji"
       ]
      ],
-     "dopisek": "Folię można później zdjąć. To ważne zwłaszcza przy autach w leasingu."
+     "dopisek": "Folię można później zdjąć. To ważne zwłaszcza przy autach w leasingu.",
+     "jasna": true
     },
     {
      "typ": "wl-przyklad",
@@ -485,7 +492,8 @@
        "Produkcja i montaż",
        "Drukujemy, przygotowujemy konstrukcję i przyjeżdżamy na montaż w umówionym terminie."
       ]
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "wl-faq",
@@ -506,17 +514,17 @@
    "plik": "oferta/index.html",
    "slug": "/oferta/",
    "breadcrumb": "Oferta",
-   "title": "Oferta agencji reklamowej w Łodzi | MATEOREKLAMA",
-   "description": "Strony internetowe, projekty graficzne, druk, oklejanie i montaż reklam oraz opieka nad WordPressem. Jedna firma z Łodzi od 2009 roku.",
+   "title": "Agencja reklamowa Łódź: oferta | MATEOREKLAMA",
+   "description": "Oferta agencji reklamowej w Łodzi: strony i sklepy, projekty graficzne, druk, oklejanie, montaż reklam i opieka nad WordPressem. Zapytaj o wycenę.",
    "sekcje": [
     {
      "typ": "pd-glowa",
      "h1": "Oferta agencji reklamowej w Łodzi",
-     "lead": "Od projektu do realizacji. Zamawiasz stronę, grafikę, druk i montaż w jednym miejscu."
+     "lead": "MATEOREKLAMA robi w Łodzi strony internetowe, projekty graficzne, druk i montaż reklam dla małych i średnich firm. Działamy od 2009 roku."
     },
     {
      "typ": "pd-rzedy",
-     "h2": "Czym możemy się zająć",
+     "h2": "Co możesz u nas zamówić?",
      "lista": [
       [
        "globe",
@@ -548,7 +556,8 @@
        "Aktualizacje, kopie zapasowe i zmiany na stronie.",
        "/obsluga-stron-internetowych-wordpress/"
       ]
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "wl-faq",
@@ -568,27 +577,27 @@
    "faq_lista": [
     [
      "Czy mogę zamówić tylko jedną usługę?",
-     "Tak. Możesz zlecić sam projekt wizytówki, sam druk albo samą stronę. Gdy potrzebujesz kilku rzeczy, spinamy je w jeden zakres."
+     "Tak, możesz zlecić sam projekt, sam druk albo samą stronę. Gdy potrzebujesz kilku rzeczy, ustalamy je w jednym zakresie."
     ],
     [
      "Czy przyjeżdżacie obejrzeć miejsce montażu?",
-     "Przy szyldach i oklejaniu ustalamy wymiary i miejsce przed wyceną. Spotkanie umawiamy telefonicznie."
+     "Przy szyldach i oklejaniu przed wyceną ustalamy wymiary i miejsce. Spotkanie umawiamy telefonicznie."
     ],
     [
      "Czy mogę przyjść do biura bez umawiania?",
-     "Pracujemy zdalnie i nie przyjmujemy klientów bez zapowiedzi. Zadzwoń, a ustalimy termin spotkania."
+     "Nie, pracujemy zdalnie i biuro nie ma stałych godzin przyjęć. Zadzwoń, a ustalimy termin spotkania."
     ],
     [
      "Czy obsługujecie firmy spoza Łodzi?",
-     "Tak. Strony i projekty graficzne robimy dla firm z całej Polski. Montaż i oklejanie ustalamy zależnie od miejsca."
+     "Tak, strony i projekty graficzne robimy dla firm z całej Polski. Montaż i oklejanie ustalamy zależnie od miejsca."
     ],
     [
-     "Ile kosztują Wasze usługi?",
-     "Projekty graficzne mają cennik na osobnej stronie, a opieka nad WordPressem stałe pakiety. Strony, druk i montaż wyceniamy po poznaniu zakresu."
+     "Ile kosztują usługi agencji?",
+     "Projekty graficzne zaczynają się od 120 zł netto, a opieka nad WordPressem od 60 zł netto miesięcznie. Strony, druk i montaż wyceniamy po poznaniu zakresu."
     ],
     [
      "Jak zamówić wycenę?",
-     "Wypełnij formularz kontaktowy albo brief strony, napisz na biuro@mateoreklama.pl lub zadzwoń pod +48 507 513 486."
+     "Napisz przez formularz kontaktowy albo na biuro@mateoreklama.pl, możesz też zadzwonić pod +48 507 513 486. Przy stronie internetowej wypełnij brief."
     ]
    ],
    "uslugi_schema": [
@@ -635,7 +644,8 @@
      "link": [
       "Pakiety opieki",
       "/pakiety-obsluga-wordpress/"
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "wl-folie",
@@ -674,7 +684,8 @@
       "Sklep działa na WordPressie, więc zamówienia, produkty i treści masz w jednym panelu. Ustawiamy koszyk i płatności, a funkcje dobieramy do tego, co sprzedajesz.",
       "Przykłady znajdziesz w realizacjach: WoodWik sprzedaje meble ze sklejki, Urban Party catering, a Klik & Lab fotoksiążki i kubki z nadrukiem."
      ],
-     "ton": "sciana"
+     "ton": "sciana",
+     "jasna": true
     },
     {
      "typ": "pd-portfolio",
@@ -754,7 +765,8 @@
        "Uruchamiamy stronę pod Twoją domeną."
       ]
      ],
-     "dopisek": "Realizacja trwa od 14 dni. Rozbudowany serwis i sklep zajmują więcej czasu niż one page."
+     "dopisek": "Realizacja trwa od 14 dni. Rozbudowany serwis i sklep zajmują więcej czasu niż one page.",
+     "jasna": true
     },
     {
      "typ": "pd-blok",
@@ -775,7 +787,8 @@
       "WordPress i wtyczki trzeba regularnie aktualizować. Możesz robić to sam albo wybrać pakiet opieki, najtańszy kosztuje 60 zł netto miesięcznie. W pakietach Opiekun i Konsjerż masz też kopie zapasowe.",
       "Jednorazowe zmiany rozliczamy godzinowo, po 130 zł netto za godzinę."
      ],
-     "ton": "sciana"
+     "ton": "sciana",
+     "jasna": true
     },
     {
      "typ": "pd-blok",
@@ -791,7 +804,8 @@
     },
     {
      "typ": "wl-faq",
-     "h2": "Pytania o strony internetowe"
+     "h2": "Pytania o strony internetowe",
+     "jasna": true
     },
     {
      "typ": "wl-kontakt",
@@ -843,14 +857,14 @@
    "plik": "druk-materialow-reklamowych/index.html",
    "slug": "/druk-materialow-reklamowych/",
    "breadcrumb": "Druk",
-   "title": "Druk reklamowy Łódź: offset i wielki format | MATEOREKLAMA",
-   "description": "Drukujemy wizytówki, ulotki, katalogi, banery i folie dla firm z Łodzi. Offset, druk cyfrowy i wielkoformatowy, plik sprawdzamy przed drukiem.",
+   "title": "Druk reklamowy Łódź: ulotki, banery | MATEOREKLAMA",
+   "description": "Druk reklamowy w Łodzi: wizytówki, ulotki, katalogi, banery i folie. Offset, druk cyfrowy i wielkoformatowy. Plik sprawdzamy przed drukiem. Łódź.",
    "sekcje": [
     {
      "typ": "pd-glowa",
      "wariant": "boks",
      "h1": "Druk materiałów reklamowych w Łodzi",
-     "lead": "Od wizytówki po baner. Dobieramy technologię i materiał, a plik sprawdzamy przed drukiem.",
+     "lead": "Drukujemy dla firm wizytówki, ulotki, katalogi, banery i folie. Dobieramy technologię i materiał, a plik sprawdzamy przed drukiem.",
      "fakty": [
       [
        "file",
@@ -872,7 +886,7 @@
     {
      "typ": "pd-blok",
      "uklad": "kolumny",
-     "h2": "Co drukujemy",
+     "h2": "Co drukujemy?",
      "karty": [
       [
        "file",
@@ -904,28 +918,30 @@
         "Długopisy i kubki na zamówienie"
        ]
       ]
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "pd-blok",
-     "h2": "Materiały dobrane do miejsca",
+     "h2": "Na czym drukujemy?",
      "akapity": [
-      "Drukujemy na papierach o różnych gramaturach i fakturach, foliach samoprzylepnych, banerach, siatkach mesh, pleksi i PCV.",
-      "Inne podłoże sprawdzi się w biurze, a inne na elewacji. Dobieramy je do miejsca ekspozycji, trwałości i sposobu montażu."
+      "Na papierach o różnych gramaturach i fakturach, na foliach samoprzylepnych, banerach, siatkach mesh, pleksi i PCV.",
+      "Materiał dobieramy do miejsca. Ulotka do ręki, baner na ogrodzeniu i folia na witrynie mają inne wymagania, więc zapytamy, gdzie wydruk będzie wisiał i jak długo."
      ],
      "ton": "sciana"
     },
     {
      "typ": "pd-blok",
-     "h2": "Kontrola pliku przed drukiem",
+     "h2": "Jak sprawdzamy plik przed drukiem?",
      "akapity": [
-      "Każdy plik sprawdzamy pod kątem rozdzielczości, kolorów, spadów i pasowania. Druk offsetowy przygotowujemy w CMYK, a przy dużym formacie dobieramy profil pod druk UV lub lateksowy i w razie potrzeby robimy próbę.",
-      "Po wydruku możemy spakować i dostarczyć zamówienie, a przy większych akcjach także je przechować."
+      "Patrzymy na rozdzielczość, kolory, spady i pasowanie. Do offsetu plik przygotowujemy w CMYK. Przy dużym formacie dobieramy profil pod druk UV lub lateksowy, a gdy trzeba, robimy próbę.",
+      "Gotowe zamówienie możemy spakować i dostarczyć. Przy większych akcjach także je przechowamy."
      ],
      "link": [
       "Potrzebujesz najpierw projektu? Zobacz cennik",
       "/cennik-projekty-graficzne/"
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "wl-faq",
@@ -933,7 +949,7 @@
     },
     {
      "typ": "wl-kontakt",
-     "h2": "Masz plik albo pomysł?",
+     "h2": "Zapytaj o wycenę druku",
      "tekst": "Napisz, co chcesz wydrukować, w jakim nakładzie i na kiedy. Przygotujemy wycenę.",
      "link": [
       "Kontakt",
@@ -945,23 +961,23 @@
    "faq_lista": [
     [
      "W jakim formacie przesłać plik do druku?",
-     "Najlepiej PDF w CMYK, ze spadami i osadzonymi fontami. Jeśli masz tylko plik z internetu albo zdjęcie, sprawdzimy, czy da się go użyć."
+     "Najlepiej jako PDF w CMYK, ze spadami i osadzonymi fontami. Jeśli masz tylko zdjęcie albo grafikę z internetu, sprawdzimy, czy da się jej użyć."
     ],
     [
      "Czy sprawdzacie pliki przed drukiem?",
-     "Tak. Kontrolujemy rozdzielczość, kolory, spady i pasowanie, zanim plik trafi na maszynę."
+     "Tak, każdy plik przechodzi kontrolę rozdzielczości, kolorów, spadów i pasowania."
     ],
     [
      "Czym różni się druk offsetowy od cyfrowego?",
-     "Offset opłaca się przy większych nakładach, a druk cyfrowy przy małych i wtedy, gdy każda sztuka ma inne dane."
+     "Offset opłaca się przy większych nakładach. Druk cyfrowy jest lepszy przy małych i wtedy, gdy każda sztuka ma inne dane."
     ],
     [
-     "Czy drukujecie też duże formaty?",
-     "Tak, drukujemy banery, siatki mesh, folie i plakaty wielkoformatowe w technologii solwentowej i lateksowej."
+     "Czy drukujecie duże formaty?",
+     "Tak, drukujemy banery, siatki mesh, folie i plakaty w technologii solwentowej i lateksowej."
     ],
     [
      "Czy zrobicie projekt, jeśli go nie mam?",
-     "Tak. Przygotujemy projekt i od razu pliki pod wybraną technologię druku."
+     "Tak, przygotujemy projekt razem z plikiem pod wybraną technologię druku."
     ],
     [
      "Ile kosztuje druk ulotek albo wizytówek?",
@@ -978,14 +994,14 @@
    "plik": "projekty-graficzne-materialow-reklamowych/index.html",
    "slug": "/projekty-graficzne-materialow-reklamowych/",
    "breadcrumb": "Projekty graficzne",
-   "title": "Projekty graficzne Łódź: logo i druk | MATEOREKLAMA",
-   "description": "Projektujemy logo, identyfikację, wizytówki, ulotki, menu i grafiki na samochód. Ceny od 120 zł netto, pliki gotowe do druku i internetu.",
+   "title": "Projekty graficzne Łódź: logo i ulotki | MATEOREKLAMA",
+   "description": "Projekty graficzne w Łodzi: logo od 400 zł, wizytówka od 120 zł, ulotka od 200 zł netto. Dwie rundy poprawek i pliki do druku. Zapytaj o projekt.",
    "sekcje": [
     {
      "typ": "pd-glowa",
      "wariant": "tekst",
-     "h1": "Projekty graficzne materiałów reklamowych",
-     "lead": "Projektujemy tak, żeby logo na wizytówce, szyldzie i stronie wyglądało jak jedna firma.",
+     "h1": "Projekty graficzne w Łodzi",
+     "lead": "Projektujemy logo, wizytówki, ulotki, menu i grafiki na samochód. Logo od 400 zł netto, wizytówka od 120 zł netto.",
      "przyciski": [
       [
        "Zobacz cennik",
@@ -1000,7 +1016,7 @@
     {
      "typ": "pd-blok",
      "uklad": "kolumny",
-     "h2": "Co projektujemy",
+     "h2": "Co możemy zaprojektować?",
      "karty": [
       [
        "pen-nib",
@@ -1043,20 +1059,21 @@
         "Grafiki do reklam"
        ]
       ]
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "pd-blok",
-     "h2": "Pliki gotowe do użycia",
+     "h2": "Jakie pliki dostajesz?",
      "akapity": [
-      "Znaki i ilustracje przygotowujemy w wektorze, więc można je powiększyć do rozmiaru banera bez utraty jakości.",
-      "Do druku dostajesz PDF ze spadami, a do internetu pliki PNG lub JPG. Przy logo także SVG oraz wersję kolorową i jednobarwną."
+      "Do druku PDF ze spadami, do internetu PNG lub JPG. Przy logo dostajesz też SVG oraz wersję kolorową i jednobarwną.",
+      "Znaki i ilustracje rysujemy w wektorze. Dzięki temu to samo logo wydrukujesz na wizytówce i na banerze bez utraty jakości."
      ],
      "ton": "sciana"
     },
     {
      "typ": "wl-kroki",
-     "h2": "Jak powstaje projekt",
+     "h2": "Ile trwa projekt i jak przebiega?",
      "lista": [
       [
        "envelope-simple",
@@ -1084,7 +1101,8 @@
        "Dostajesz materiały gotowe do druku i internetu."
       ]
      ],
-     "dopisek": "Zwykle trwa to 5–7 dni roboczych od przyjęcia briefu i wyceny."
+     "dopisek": "Zwykle trwa to 5–7 dni roboczych od przyjęcia briefu i wyceny.",
+     "jasna": true
     },
     {
      "typ": "wl-faq",
@@ -1092,7 +1110,7 @@
     },
     {
      "typ": "wl-kontakt",
-     "h2": "Co mamy zaprojektować?",
+     "h2": "Zapytaj o projekt",
      "tekst": "Opisz w kilku zdaniach firmę i materiał, którego potrzebujesz. Odpiszemy z wyceną.",
      "link": [
       "Kontakt",
@@ -1108,11 +1126,11 @@
    "faq_lista": [
     [
      "Ile kosztuje projekt logo?",
-     "Od 400 zł netto. W cenie są 3 koncepcje, 2 rundy poprawek i pliki PNG, JPG, PDF oraz SVG."
+     "Od 400 zł netto. W cenie są 3 koncepcje, 2 rundy poprawek oraz pliki PNG, JPG, PDF i SVG."
     ],
     [
      "Ile trwa projekt graficzny?",
-     "Zwykle 5–7 dni roboczych od przyjęcia briefu i wyceny. Pilne zlecenia ustalamy indywidualnie."
+     "Zwykle 5–7 dni roboczych od przyjęcia briefu i wyceny. Pilne zlecenia ustalamy osobno."
     ],
     [
      "Ile poprawek jest w cenie?",
@@ -1120,15 +1138,15 @@
     ],
     [
      "Czy dostanę pliki gotowe do druku?",
-     "Tak, PDF ze spadami oraz PNG lub JPG. Pliki źródłowe są dodatkowo płatne."
+     "Tak, dostajesz PDF ze spadami oraz PNG lub JPG. Pliki źródłowe są dodatkowo płatne."
     ],
     [
      "Kto ma prawa do projektu?",
-     "Po opłaceniu projektu przenosimy na Ciebie majątkowe prawa autorskie."
+     "Ty, po opłaceniu projektu przenosimy na Ciebie majątkowe prawa autorskie."
     ],
     [
-     "Czy przygotujecie pliki dla mojej drukarni?",
-     "Tak, jeśli prześlesz jej wytyczne."
+     "Czy przygotujecie pliki pod moją drukarnię?",
+     "Tak, prześlij jej wytyczne, a dopasujemy pliki."
     ]
    ],
    "uslugi_schema": [
@@ -1142,13 +1160,13 @@
    "slug": "/obsluga-stron-internetowych-wordpress/",
    "breadcrumb": "Obsługa WordPress",
    "title": "Obsługa stron WordPress Łódź | MATEOREKLAMA",
-   "description": "Aktualizujemy WordPressa i wtyczki, poprawiamy treści i pomagamy przy awariach. Pakiety od 60 zł netto miesięcznie lub rozliczenie godzinowe.",
+   "description": "Opieka nad stroną WordPress w Łodzi: aktualizacje, kopie zapasowe, zmiany i pomoc przy awarii. Od 60 zł netto miesięcznie lub 130 zł za godzinę.",
    "sekcje": [
     {
      "typ": "pd-glowa",
      "wariant": "boks",
-     "h1": "Obsługa stron internetowych WordPress",
-     "lead": "Ty prowadzisz firmę, a my pilnujemy, żeby strona działała i była aktualna.",
+     "h1": "Obsługa stron WordPress w Łodzi",
+     "lead": "Aktualizujemy WordPressa i wtyczki, poprawiamy treści i pomagamy przy awariach. Pakiety zaczynają się od 60 zł netto miesięcznie.",
      "przyciski": [
       [
        "Zobacz pakiety",
@@ -1176,7 +1194,7 @@
     {
      "typ": "pd-blok",
      "uklad": "numery",
-     "h2": "Czym się zajmujemy",
+     "h2": "Co robimy przy Twojej stronie?",
      "lista": [
       "Aktualizacje WordPressa, motywu i wtyczek",
       "Kopie zapasowe w pakietach Opiekun i Konsjerż",
@@ -1185,14 +1203,15 @@
       "Przyspieszanie strony",
       "Edycja treści i nowe podstrony",
       "Domena, hosting, poczta i certyfikat SSL"
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "pd-blok",
-     "h2": "Pakiet czy godziny?",
+     "h2": "Pakiet czy rozliczenie za godziny?",
      "akapity": [
-      "Pakiet miesięczny ma sens, gdy strona jest ważna dla sprzedaży i ktoś powinien regularnie do niej zaglądać.",
-      "Gdy potrzebujesz jednorazowej zmiany, rozliczamy ją godzinowo po 130 zł netto. Są też paczki: 3 godziny za 390 zł, 5 godzin za 600 zł i 10 godzin za 1100 zł netto."
+      "Pakiet ma sens, gdy strona przynosi Ci klientów i ktoś powinien zaglądać do niej co miesiąc.",
+      "Jednorazową zmianę rozliczamy po 130 zł netto za godzinę. Są też paczki godzin: 3 za 390 zł, 5 za 600 zł i 10 za 1100 zł netto."
      ],
      "ton": "sciana",
      "link": [
@@ -1202,11 +1221,12 @@
     },
     {
      "typ": "wl-faq",
-     "h2": "Pytania o obsługę strony"
+     "h2": "Pytania o obsługę strony",
+     "jasna": true
     },
     {
      "typ": "wl-kontakt",
-     "h2": "Masz stronę, która wymaga opieki?",
+     "h2": "Podaj adres swojej strony",
      "tekst": "Podaj jej adres i napisz, co się dzieje. Sprawdzimy i zaproponujemy rozwiązanie.",
      "link": [
       "Kontakt",
@@ -1218,11 +1238,11 @@
    "faq_lista": [
     [
      "Co obejmuje opieka nad stroną WordPress?",
-     "Aktualizacje WordPressa i wtyczek w każdym pakiecie. Wyższe pakiety dodają godziny pracy, szybszy kontakt i raporty, a Opiekun i Konsjerż także kopie zapasowe."
+     "Każdy pakiet obejmuje aktualizacje WordPressa i wtyczek. Wyższe dodają godziny pracy, szybszy kontakt i raporty, a Opiekun i Konsjerż także kopie zapasowe."
     ],
     [
      "Czy przejmiecie stronę zrobioną przez kogoś innego?",
-     "Tak, po sprawdzeniu, na czym stoi i w jakim jest stanie. Potrzebujemy dostępu do panelu i hostingu."
+     "Tak, najpierw sprawdzamy, na czym stoi i w jakim jest stanie. Potrzebujemy dostępu do panelu i hostingu."
     ],
     [
      "Jak szybko reagujecie na zgłoszenia?",
@@ -1230,7 +1250,7 @@
     ],
     [
      "Czy kopie zapasowe są w każdym pakiecie?",
-     "Nie. Kopie zapasowe są w pakietach Opiekun i Konsjerż."
+     "Nie, kopie zapasowe są w pakietach Opiekun i Konsjerż. Obejmują pliki strony i bazę danych."
     ],
     [
      "Co, gdy przekroczę godziny z pakietu?",
@@ -1250,17 +1270,17 @@
    "plik": "pakiety-obsluga-wordpress/index.html",
    "slug": "/pakiety-obsluga-wordpress/",
    "breadcrumb": "Pakiety opieki",
-   "title": "Pakiety obsługi WordPress od 60 zł netto | MATEOREKLAMA",
-   "description": "Cztery pakiety opieki nad stroną WordPress: Dozorca, Strażnik, Opiekun i Konsjerż. Od 60 do 489 zł netto miesięcznie, rocznie 10% taniej.",
+   "title": "Opieka WordPress Łódź: pakiety od 60 zł | MATEOREKLAMA",
+   "description": "Pakiety opieki nad stroną WordPress: Dozorca 60 zł, Strażnik 169 zł, Opiekun 299 zł, Konsjerż 489 zł netto miesięcznie. Rocznie 10% taniej. Sprawdź.",
    "sekcje": [
     {
      "typ": "pd-glowa",
      "h1": "Pakiety obsługi WordPress",
-     "lead": "Cztery poziomy opieki, od samych aktualizacji po kilka godzin pracy w miesiącu."
+     "lead": "Opieka WordPress w Łodzi i zdalnie: od samych aktualizacji za 60 zł po 4 godziny pracy za 489 zł netto miesięcznie."
     },
     {
      "typ": "pd-pakiety",
-     "h2": "Wybierz pakiet",
+     "h2": "Który pakiet do czego?",
      "pakiety": [
       [
        "Dozorca",
@@ -1310,13 +1330,14 @@
        ]
       ]
      ],
-     "dopisek": "Ceny netto, doliczamy 23% VAT. Przy płatności za rok z góry 10% taniej."
+     "dopisek": "Ceny netto, doliczamy 23% VAT. Przy płatności za rok z góry 10% taniej.",
+     "jasna": true
     },
     {
      "typ": "wl-folie",
      "id": "porownanie",
      "ikona": "check",
-     "h2": "Porównanie pakietów",
+     "h2": "Czym różnią się pakiety?",
      "tekst": "Najważniejsze różnice w jednym miejscu.",
      "glowa": [
       "Co obejmuje",
@@ -1405,7 +1426,8 @@
         "Zmiany graficzne"
        ]
       ]
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "wl-faq",
@@ -1425,7 +1447,7 @@
    "faq_lista": [
     [
      "Czy umowa jest na czas określony?",
-     "Umowa jest miesięczna. Przy płatności za rok z góry dostajesz 10% rabatu."
+     "Nie, umowa jest miesięczna. Przy płatności za rok z góry dostajesz 10% rabatu."
     ],
     [
      "Czy niewykorzystane godziny przechodzą dalej?",
@@ -1437,10 +1459,10 @@
     ],
     [
      "Czy mogę zmienić pakiet?",
-     "Tak. Na wyższy w dowolnym momencie, na niższy od kolejnego miesiąca."
+     "Tak, na wyższy w dowolnym momencie, a na niższy od kolejnego miesiąca."
     ],
     [
-     "Jak zrezygnować?",
+     "Jak zrezygnować z opieki?",
      "Z końcem miesiąca, a przy rozliczeniu rocznym z końcem roku."
     ],
     [
@@ -1460,12 +1482,12 @@
    "slug": "/cennik-projekty-graficzne/",
    "breadcrumb": "Cennik projektów",
    "title": "Cennik projektów graficznych Łódź | MATEOREKLAMA",
-   "description": "Ile kosztuje logo, wizytówka, ulotka, plakat czy projekt na samochód. Ceny netto i brutto, dwie rundy poprawek w cenie. Sprawdź cennik.",
+   "description": "Cennik projektów graficznych w Łodzi: logo od 400 zł, wizytówka od 120 zł, ulotka od 200 zł netto. Dwie rundy poprawek w cenie. Sprawdź ceny.",
    "sekcje": [
     {
      "typ": "pd-glowa",
-     "h1": "Cennik projektów graficznych",
-     "lead": "Ceny startowe netto i brutto. Dokładną kwotę potwierdzamy przed rozpoczęciem pracy.",
+     "h1": "Cennik projektów graficznych w Łodzi",
+     "lead": "Ceny „od” netto i brutto. Dokładną kwotę potwierdzamy przed rozpoczęciem pracy, a w cenie są dwie rundy poprawek.",
      "przyciski": [
       [
        "Zapytaj o projekt",
@@ -1475,7 +1497,7 @@
     },
     {
      "typ": "pd-ceny",
-     "h2": "Logo i identyfikacja",
+     "h2": "Ile kosztuje logo i identyfikacja?",
      "karty": [
       [
        "Projekt logo",
@@ -1520,11 +1542,12 @@
         "PDF ze spadami"
        ]
       ]
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "pd-ceny",
-     "h2": "Materiały do druku",
+     "h2": "Ile kosztują materiały do druku?",
      "ton": "sciana",
      "karty": [
       [
@@ -1628,7 +1651,8 @@
         "PNG lub JPG w potrzebnych rozmiarach"
        ]
       ]
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "pd-blok",
@@ -1648,7 +1672,8 @@
     },
     {
      "typ": "wl-faq",
-     "h2": "Pytania o cennik"
+     "h2": "Pytania o cennik",
+     "jasna": true
     },
     {
      "typ": "pd-form",
@@ -1671,11 +1696,11 @@
     ],
     [
      "Czy projekty są gotowe do druku?",
-     "Tak: w CMYK, ze spadami i w odpowiedniej rozdzielczości."
+     "Tak, są w CMYK, ze spadami i w odpowiedniej rozdzielczości."
     ],
     [
      "Ile trwa projekt?",
-     "5–7 dni roboczych od przyjęcia briefu i wyceny. Pilne terminy ustalamy indywidualnie."
+     "5–7 dni roboczych od przyjęcia briefu i wyceny. Pilne terminy ustalamy osobno."
     ],
     [
      "Kto ma prawa autorskie do projektu?",
@@ -1683,7 +1708,7 @@
     ],
     [
      "Jak wygląda płatność?",
-     "Po przyjęciu wyceny 50% na podstawie proformy, reszta po akceptacji projektu, przed wydaniem plików."
+     "Po przyjęciu wyceny płacisz 50% na podstawie proformy, a resztę po akceptacji projektu, przed wydaniem plików."
     ]
    ],
    "uslugi_schema": [
@@ -1696,44 +1721,45 @@
    "plik": "o-nas/index.html",
    "slug": "/o-nas/",
    "breadcrumb": "O nas",
-   "title": "O nas: agencja reklamowa z Łodzi od 2009 | MATEOREKLAMA",
-   "description": "MATEOREKLAMA działa w Łodzi od 2009 roku. Prowadzi ją Mateusz Graczyk. Strony internetowe, grafika, druk i montaż reklam od projektu do realizacji.",
+   "title": "O nas: MATEOREKLAMA, agencja z Łodzi od 2009",
+   "description": "MATEOREKLAMA to agencja reklamowa z Łodzi, działa od 2009 roku. Prowadzi ją Mateusz Graczyk. Strony, grafika, druk i montaż reklam. Napisz do nas.",
    "sekcje": [
     {
      "typ": "pd-glowa",
-     "h1": "O nas",
-     "lead": "MATEOREKLAMA to agencja reklamowa z Łodzi, która działa od 2009 roku. Prowadzi ją Mateusz Graczyk."
+     "h1": "O agencji MATEOREKLAMA",
+     "lead": "MATEOREKLAMA to agencja reklamowa z Łodzi, która od 2009 roku robi strony internetowe, grafikę, druk i montaż reklam dla firm."
     },
     {
      "typ": "pd-blok",
-     "h2": "Od projektu do realizacji",
+     "h2": "Kto się zajmie Twoim zleceniem?",
      "akapity": [
-      "Zajmujemy się stronami internetowymi, grafiką, drukiem i montażem reklam. Dzięki temu logo, ulotka, szyld i strona powstają w jednym miejscu i pasują do siebie.",
-      "Pracujemy zdalnie. Spotkania umawiamy wcześniej telefonicznie."
-     ]
+      "Firmę prowadzi Mateusz Graczyk. Logo, ulotkę, szyld i stronę możesz zamówić w jednym miejscu, więc nie przekazujesz plików między wykonawcami i wszystko do siebie pasuje.",
+      "Pracujemy zdalnie. Większość spraw załatwisz telefonicznie albo mailem, a spotkanie umawiamy wcześniej."
+     ],
+     "jasna": true
     },
     {
      "typ": "pd-blok",
      "uklad": "kolumny",
-     "h2": "Na czym nam zależy",
+     "h2": "Jak pracujemy?",
      "karty": [
       [
        "check",
-       "Fachowość",
+       "Projekt pod miejsce użycia",
        [],
-       "Projekt ma wyglądać dobrze i działać tam, gdzie będzie użyty: w druku, na elewacji i na ekranie."
+       "Zanim zaczniemy, pytamy, gdzie projekt trafi: do druku, na elewację czy na ekran."
       ],
       [
        "wrench",
-       "Elastyczność",
+       "Zakres pod budżet",
        [],
-       "Zakres dopasowujemy do potrzeb i budżetu. Możesz zamówić jedną rzecz albo cały zestaw."
+       "Możesz zamówić jedną rzecz albo cały zestaw."
       ],
       [
        "tag",
-       "Terminy",
+       "Termin w wycenie",
        [],
-       "Termin podajemy razem z wyceną i pilnujemy go."
+       "Datę podajemy razem z ceną, przed rozpoczęciem pracy."
       ]
      ]
     },
@@ -1796,7 +1822,12 @@
        "Strona Pura Vida Social Club",
        "/realizacja/strona-internetowa-puravida-com-pl/"
       ]
-     ]
+     ],
+     "jasna": true
+    },
+    {
+     "typ": "wl-faq",
+     "h2": "Pytania o agencję"
     },
     {
      "typ": "wl-kontakt",
@@ -1807,20 +1838,47 @@
       "/kontakt/"
      ]
     }
+   ],
+   "faq": true,
+   "faq_lista": [
+    [
+     "Od kiedy działa MATEOREKLAMA?",
+     "Od 2009 roku. Agencja ma siedzibę w Łodzi, a prowadzi ją Mateusz Graczyk."
+    ],
+    [
+     "Czym zajmuje się agencja?",
+     "Robimy strony i sklepy internetowe, projekty graficzne, druk, oklejanie i montaż reklam oraz opiekujemy się stronami na WordPressie."
+    ],
+    [
+     "Czy można przyjść do biura?",
+     "Tylko po wcześniejszym umówieniu telefonicznym, bo pracujemy zdalnie."
+    ],
+    [
+     "Czy pracujecie dla firm spoza Łodzi?",
+     "Tak, strony i projekty graficzne robimy dla firm z całej Polski. Montaż ustalamy zależnie od miejsca."
+    ],
+    [
+     "Gdzie zobaczyć Wasze realizacje?",
+     "Na stronie Realizacje. Każdy projekt ma tam opis prac i zdjęcia."
+    ],
+    [
+     "Jak się z Wami skontaktować?",
+     "Zadzwoń pod +48 507 513 486, napisz na biuro@mateoreklama.pl albo wyślij formularz kontaktowy."
+    ]
    ]
   },
   "kontakt": {
    "plik": "kontakt/index.html",
    "slug": "/kontakt/",
    "breadcrumb": "Kontakt",
-   "title": "Kontakt z agencją reklamową w Łodzi | MATEOREKLAMA",
-   "description": "Zadzwoń pod 507 513 486, napisz na biuro@mateoreklama.pl albo wyślij formularz. MATEOREKLAMA, Al. Kościuszki 101, Łódź.",
+   "title": "Kontakt: agencja reklamowa Łódź | MATEOREKLAMA",
+   "description": "Zadzwoń pod 507 513 486, napisz na biuro@mateoreklama.pl albo wyślij formularz. MATEOREKLAMA, Al. Kościuszki 101, Łódź. Spotkania po umówieniu.",
    "sekcje": [
     {
      "typ": "pd-form",
      "form": "kontakt",
      "h2": "Napisz, czego potrzebujesz",
-     "tekst": "Odpiszemy z pytaniami albo od razu z wyceną.",
+     "tekst": "Kontakt z agencją reklamową w Łodzi: napisz przez formularz, mailem albo zadzwoń. Odpiszemy z pytaniami lub od razu z wyceną.",
      "przycisk": "Wyślij wiadomość",
      "uwaga": "Spotkania umawiamy wcześniej telefonicznie.",
      "h1": "Kontakt"
@@ -1832,7 +1890,7 @@
    "slug": "/wycena-strony-internetowej/",
    "breadcrumb": "Wycena strony",
    "title": "Wycena strony internetowej: brief | MATEOREKLAMA",
-   "description": "Wypełnij brief w 3–5 minut, a w ciągu 24 godzin roboczych dostaniesz bezpłatną wycenę strony lub sklepu. Bez zobowiązań i ukrytych kosztów.",
+   "description": "Wypełnij brief w 3–5 minut, a w ciągu 24 godzin roboczych dostaniesz bezpłatną wycenę strony lub sklepu internetowego. Bez zobowiązań. Łódź i cała Polska.",
    "sekcje": [
     {
      "typ": "pd-glowa",
@@ -1844,7 +1902,8 @@
      "form": "brief",
      "h2": "Brief strony",
      "tekst": "Obowiązkowe są tylko: nazwa firmy, imię, e-mail i zgoda.",
-     "przycisk": "Wyślij brief"
+     "przycisk": "Wyślij brief",
+     "jasna": true
     }
    ]
   },
@@ -1852,8 +1911,8 @@
    "plik": "faq/index.html",
    "slug": "/faq/",
    "breadcrumb": "FAQ",
-   "title": "FAQ: strony, grafika, druk i oklejanie | MATEOREKLAMA",
-   "description": "Odpowiedzi na najczęstsze pytania o strony internetowe, opiekę nad WordPressem, projekty graficzne, druk i oklejanie w Łodzi.",
+   "title": "FAQ: strony, druk i oklejanie, Łódź | MATEOREKLAMA",
+   "description": "Ceny, terminy, pliki do druku, folie i opieka nad WordPressem. 25 odpowiedzi na pytania, które słyszymy w agencji reklamowej w Łodzi. Sprawdź.",
    "sekcje": [
     {
      "typ": "pd-glowa",
@@ -1866,15 +1925,15 @@
      "lista": [
       [
        "Ile kosztuje strona internetowa?",
-       "To zależy od zakresu, inaczej wycenimy prostą wizytówkę one-page, inaczej rozbudowany serwis firmowy, a jeszcze inaczej sklep WooCommerce z płatnościami i integracjami. Na cenę wpływa liczba podstron, indywidualność projektu graficznego, potrzebne funkcje oraz to, czy przygotowujemy też teksty i zdjęcia. Zamiast sztywnego cennika proponujemy krótki brief, wypełnisz go w 3–5 minut, a my w ciągu 24 godzin roboczych przygotujemy indywidualną, bezpłatną wycenę bez zobowiązań i bez ukrytych kosztów."
+       "Cena zależy od liczby podstron, funkcji i tego, czy trzeba przygotować teksty oraz zdjęcia. Wypełnij brief (3–5 minut), a w ciągu 24 godzin roboczych dostaniesz bezpłatną wycenę bez zobowiązań."
       ],
       [
        "Ile trwa stworzenie strony?",
-       "Standardowo realizację zaczynamy już od 14 dni, a dokładny termin ustalamy po zapoznaniu się z zakresem projektu. Prosta wizytówka powstaje szybciej niż wielostronicowy serwis czy sklep internetowy. Jeśli zależy Ci na czasie, powiedz nam o tym na etapie briefu, dopasujemy harmonogram do Twojego terminu."
+       "Od 14 dni. Dokładny termin podajemy po poznaniu zakresu, a sklep i rozbudowany serwis trwają dłużej niż prosta wizytówka. Jeśli masz konkretną datę, wpisz ją w briefie."
       ],
       [
        "Czy muszę mieć własną domenę i hosting?",
-       "Nie musisz mieć nic przygotowanego wcześniej. Współpracujemy z jedną z największych firm hostingowych w Polsce, więc możemy zająć się doborem i konfiguracją hostingu oraz domeny za Ciebie. Jeśli już masz domenę lub hosting, bez problemu postawimy stronę na Twoim koncie."
+       "Nie. Pomożemy dobrać i skonfigurować domenę oraz hosting, współpracujemy z jedną z największych firm hostingowych w Polsce. Jeśli masz swoje, postawimy stronę na Twoim koncie."
       ],
       [
        "Czy po wdrożeniu będę mógł samodzielnie edytować stronę?",
@@ -1884,7 +1943,8 @@
        "Czy strona będzie widoczna w Google?",
        "Przygotujemy ją tak, żeby Google mogło ją łatwo odczytać i pokazać. Konkretnej pozycji nikt uczciwie nie obieca. Miejsce w wynikach zależy też od konkurencji i od tego, czy strona jest rozwijana."
       ]
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "pd-faq",
@@ -1896,7 +1956,7 @@
       ],
       [
        "Co się dzieje, gdy przekroczę limit godzin w pakiecie?",
-       "Każdy pakiet ma określoną liczbę godzin miesięcznie, a niewykorzystane godziny nie przechodzą na kolejny miesiąc. Jeśli potrzebujesz więcej pracy niż przewiduje Twój abonament, dodatkowe godziny rozliczamy według stawki 130 zł netto/h. W każdej chwili możesz też zmienić pakiet na wyższy, zmiana obowiązuje od razu, a na niższy, od kolejnego miesiąca rozliczeniowego."
+       "Dodatkową pracę rozliczamy po 130 zł netto za godzinę. Możesz też przejść na wyższy pakiet od razu albo na niższy od kolejnego miesiąca."
       ],
       [
        "Jak szybko reagujecie na zgłoszenie awarii?",
@@ -1908,7 +1968,7 @@
       ],
       [
        "Czy mogę zrezygnować z pakietu w dowolnym momencie?",
-       "Umowy na opiekę nad stroną mają charakter miesięczny, bez długoterminowego zobowiązania. Możesz zrezygnować z końcem miesiąca (przy rozliczeniu miesięcznym) lub z końcem roku (przy rozliczeniu rocznym, które daje 10% rabatu ). Nie ma kar umownych ani ukrytych warunków wypowiedzenia."
+       "Tak, umowa jest miesięczna. Rezygnujesz z końcem miesiąca, a przy rozliczeniu rocznym (10% taniej) z końcem roku. Nie ma kar umownych."
       ]
      ]
     },
@@ -1918,25 +1978,26 @@
      "lista": [
       [
        "Ile kosztuje projekt logo?",
-       "Projekt logo zaczyna się od 400 zł netto i obejmuje 3 wstępne koncepcje, 2 rundy poprawek oraz pliki w formatach PNG, JPG, PDF i SVG, w wersji kolorowej i monochromatycznej. Jeśli potrzebujesz szerszego zakresu, oferujemy logo z księgą znaku oraz pełną identyfikację wizualną, pełny cennik projektów graficznych znajdziesz na osobnej stronie. Współpracujemy z klientami z Łodzi i całej Polski, dobierając zakres projektu do realnych potrzeb marki."
+       "Od 400 zł netto. W cenie są 3 koncepcje, 2 rundy poprawek i pliki PNG, JPG, PDF oraz SVG w wersji kolorowej i jednobarwnej. Szersze zakresy znajdziesz w cenniku."
       ],
       [
        "Ile poprawek jest w cenie projektu?",
-       "W cenie każdego projektu graficznego zawarte są 2 rundy poprawek, to wystarczająco, żeby dopracować projekt do Twoich oczekiwań. Kolejne zmiany wyceniamy indywidualnie według stawki godzinowej. Najlepszy sposób na ograniczenie liczby poprawek to dokładny brief na starcie, im precyzyjniej opiszesz oczekiwania, tym szybciej trafimy w punkt."
+       "Dwie rundy. Kolejne zmiany wyceniamy według stawki godzinowej. Im dokładniejszy brief, tym mniej poprawek."
       ],
       [
        "Czy przechodzą na mnie prawa autorskie?",
-       "Tak. Po opłaceniu projektu przenosimy na Ciebie majątkowe prawa autorskie do finalnej grafiki, możesz z niej korzystać bez ograniczeń. To ważne, bo bez formalnego przeniesienia praw autor nadal pozostaje właścicielem projektu. U nas ten punkt jest standardem."
+       "Tak. Po opłaceniu projektu przenosimy na Ciebie majątkowe prawa autorskie do gotowej grafiki."
       ],
       [
        "Jakie pliki otrzymam po realizacji?",
-       "Standardowo przekazujemy pliki PDF gotowe do druku (ze spadami) oraz wersje PNG/JPG do użytku online. Logo i identyfikację dostarczamy dodatkowo w formatach wektorowych (SVG), które umożliwiają skalowanie bez utraty jakości, od wizytówki po baner wielkoformatowy. Pliki źródłowe udostępniamy odpłatnie."
+       "PDF ze spadami do druku oraz PNG i JPG do internetu. Logo i identyfikację dostajesz też w SVG. Pliki źródłowe są płatne."
       ],
       [
        "Ile trwa realizacja projektu graficznego?",
-       "Standardowy czas to 5–7 dni roboczych od akceptacji briefu i wyceny, dotyczy to większości projektów, od wizytówki po plakat. Przy pilnych zleceniach termin ustalamy indywidualnie i staramy się dopasować do Twojego harmonogramu. Im dokładniejszy brief na starcie, tym mniej czasu zajmują poprawki."
+       "Zwykle 5–7 dni roboczych od przyjęcia briefu i wyceny. Pilne terminy ustalamy osobno."
       ]
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "pd-faq",
@@ -1944,23 +2005,23 @@
      "lista": [
       [
        "Jak przygotować plik do druku?",
-       "Plik gotowy do druku powinien spełniać kilka warunków: tryb kolorów CMYK (nie RGB), rozdzielczość minimum 300 DPI, spady 3 mm z każdej strony oraz czcionki zamienione na krzywe. Najbezpieczniejszy format zapisu to PDF (standard PDF/X-1a lub PDF/X-4). Nie masz jak tego przygotować? Nie martw się, nasz dział projektów graficznych przygotuje plik za Ciebie, a każde zlecenie przechodzi u nas kontrolę prepress przed skierowaniem na maszynę."
+       "Ustaw CMYK, co najmniej 300 DPI i 3 mm spadu z każdej strony, a fonty zamień na krzywe. Zapisz jako PDF (PDF/X-1a lub PDF/X-4). Jeśli nie masz jak, przygotujemy plik za Ciebie."
       ],
       [
        "Czym różni się druk offsetowy od cyfrowego?",
-       "Druk offsetowy jest opłacalny przy większych nakładach i zapewnia wysoką jakość przy katalogach, folderach czy ulotkach. Druk cyfrowy to szybsza i ekonomiczniejsza opcja dla niskich nakładów oraz materiałów personalizowanych. W naszej drukarni w Łodzi do wydruków zewnętrznych, banerów, folii, siatek mesh, stosujemy druk wielkoformatowy solwentowy lub lateksowy, odporny na warunki atmosferyczne. Dobór technologii dopasowujemy do Twoich potrzeb, budżetu i przeznaczenia materiału."
+       "Offset opłaca się przy większych nakładach, na przykład ulotek i katalogów. Druk cyfrowy jest szybszy przy małych nakładach i personalizacji. Banery, folie i siatki drukujemy solwentem lub lateksem."
       ],
       [
        "Czy mogę zamówić mały nakład?",
-       "Tak. Dzięki drukowi cyfrowemu realizujemy zarówno krótkie serie materiałów promocyjnych, jak i pojedyncze egzemplarze, bez konieczności zamawiania dużych ilości. Sprawdza się to np. przy wizytówkach, ulotkach na wydarzenie czy testowej partii przed większym drukiem."
+       "Tak. Drukiem cyfrowym zrobimy krótką serię, a nawet pojedyncze sztuki, na przykład próbną partię wizytówek."
       ],
       [
        "Ile trwa realizacja zamówienia druku?",
-       "Czas realizacji zależy od technologii i nakładu, krótkie serie cyfrowe realizujemy zwykle szybciej niż większe zlecenia wielkoformatowe czy projekty łączone z montażem, np. druk i montaż kasetonów. Terminy ustalamy indywidualnie już na etapie wyceny, tak by dopasować je do Twojego harmonogramu. Zapewniamy też pakowanie i dostawę gotowej realizacji."
+       "Zależy od technologii i nakładu. Krótkie serie cyfrowe są zwykle gotowe szybciej niż wielki format i zlecenia z montażem. Termin podajemy w wycenie."
       ],
       [
        "Na jakich materiałach mogę drukować?",
-       "Oferujemy szeroką gamę nośników: papier do druku offsetowego w różnych gramaturach, folie samoprzylepne do druku solwentowego i lateksowego, banery, siatki mesh, pleksi, PCV i inne podłoża. Dobór materiału dopasowujemy do miejsca ekspozycji i oczekiwanego efektu, inny nośnik sprawdzi się na zewnątrz, a inny w przestrzeni biurowej czy handlowej."
+       "Na papierze o różnych gramaturach, foliach samoprzylepnych, banerach, siatkach mesh, pleksi, PCV i innych podłożach. Dobieramy je do miejsca ekspozycji."
       ]
      ]
     },
@@ -1970,25 +2031,26 @@
      "lista": [
       [
        "Jak długo utrzymuje się oklejenie samochodu?",
-       "Trwałość zależy przede wszystkim od rodzaju folii i warunków eksploatacji. Folia monomeryczna sprawdza się przy kampaniach krótkoterminowych, folia polimerowa zachowuje estetyczny wygląd zwykle przez 5–7 lat, a folia wylewana przy dobrej pielęgnacji nawet do 10 lat. Realizujemy oklejanie samochodów w Łodzi i regionie, więc dobierając folię, bierzemy pod uwagę też lokalne warunki, nasłonecznienie czy sposób garażowania pojazdu."
+       "Folia polimerowa trzyma wygląd zwykle 5–7 lat, a wylewana przy dobrej pielęgnacji do 10 lat. Monomeryczna nadaje się na krótkie kampanie."
       ],
       [
        "Czy folia niszczy lakier auta?",
-       "Jeśli lakier jest w dobrej kondycji, ani aplikacja, ani demontaż folii mu nie zaszkodzą, po zdjęciu folii lakier zwykle wygląda tak jak wcześniej. Co więcej, folia dodatkowo chroni karoserię przed drobnymi zarysowaniami. Oklejenie jest w pełni odwracalne, co ma znaczenie zwłaszcza przy autach w leasingu. Kluczowe jest jednak profesjonalne przygotowanie powierzchni i użycie dobrej folii, i tym się zajmujemy."
+       "Nie, jeśli lakier jest w dobrym stanie. Folię można zdjąć, co ma znaczenie przy leasingu, a w trakcie używania chroni przed drobnymi rysami."
       ],
       [
        "Jakiej folii używacie do oklejania witryn?",
-       "Dobieramy folię do celu i miejsca. Stosujemy m.in. folie OWV (One Way Vision), które przepuszczają światło i sprawdzają się na dużych witrynach, folie mrożone/szronione idealne do biur, klinik i salonów beauty, folie polimerowe i monomeryczne na sklepy i punkty usługowe, folie dekoracyjne sezonowe oraz pełne oklejenie całej powierzchni witryny. Oklejanie witryn to jedna z najskuteczniejszych form promocji lokalnej w Łodzi."
+       "OWV na duże witryny, mrożone do biur, klinik i salonów, polimerowe i monomeryczne do sklepów i usług oraz dekoracyjne na sezon."
       ],
       [
        "Czy oklejenie witryny ogranicza widoczność do środka lokalu?",
-       "To zależy od rodzaju zastosowanej folii. Folia OWV (One Way Vision) jest perforowana i pozwala widzieć na zewnątrz z wnętrza lokalu, jednocześnie eksponując grafikę od strony ulicy, to najczęstszy wybór dla witryn sklepowych, które mają zachować widoczność do środka. Folie pełne (dekoracyjne, mrożone) całkowicie zasłaniają wnętrze, sprawdzają się tam, gdzie zależy Ci na prywatności, np. w gabinetach czy salonach beauty. Dobór folii omawiamy indywidualnie pod kątem Twoich potrzeb."
+       "Zależy od folii. OWV pozwala patrzeć ze środka na zewnątrz i pokazuje grafikę od ulicy. Folie pełne i mrożone zasłaniają wnętrze."
       ],
       [
        "Czy montujecie podświetlane kasetony reklamowe?",
-       "Tak, zajmujemy się kompleksowym montażem kasetonów reklamowych LED, zarówno jednostronnych, jak i dwustronnych. Usługa obejmuje montaż na elewacji, konstrukcji lub stelażu wraz z instalacją elektryczną i konfiguracją podświetlenia. Realizujemy też montaż kasetonów i lightboxów wewnętrznych, np. w biurach czy galeriach handlowych."
+       "Tak, montujemy kasetony LED jedno- i dwustronne z podłączeniem zasilania, a także lightboxy we wnętrzach."
       ]
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "wl-kontakt",
@@ -2004,15 +2066,15 @@
    "faq_lista": [
     [
      "Ile kosztuje strona internetowa?",
-     "To zależy od zakresu, inaczej wycenimy prostą wizytówkę one-page, inaczej rozbudowany serwis firmowy, a jeszcze inaczej sklep WooCommerce z płatnościami i integracjami. Na cenę wpływa liczba podstron, indywidualność projektu graficznego, potrzebne funkcje oraz to, czy przygotowujemy też teksty i zdjęcia. Zamiast sztywnego cennika proponujemy krótki brief, wypełnisz go w 3–5 minut, a my w ciągu 24 godzin roboczych przygotujemy indywidualną, bezpłatną wycenę bez zobowiązań i bez ukrytych kosztów."
+     "Cena zależy od liczby podstron, funkcji i tego, czy trzeba przygotować teksty oraz zdjęcia. Wypełnij brief (3–5 minut), a w ciągu 24 godzin roboczych dostaniesz bezpłatną wycenę bez zobowiązań."
     ],
     [
      "Ile trwa stworzenie strony?",
-     "Standardowo realizację zaczynamy już od 14 dni, a dokładny termin ustalamy po zapoznaniu się z zakresem projektu. Prosta wizytówka powstaje szybciej niż wielostronicowy serwis czy sklep internetowy. Jeśli zależy Ci na czasie, powiedz nam o tym na etapie briefu, dopasujemy harmonogram do Twojego terminu."
+     "Od 14 dni. Dokładny termin podajemy po poznaniu zakresu, a sklep i rozbudowany serwis trwają dłużej niż prosta wizytówka. Jeśli masz konkretną datę, wpisz ją w briefie."
     ],
     [
      "Czy muszę mieć własną domenę i hosting?",
-     "Nie musisz mieć nic przygotowanego wcześniej. Współpracujemy z jedną z największych firm hostingowych w Polsce, więc możemy zająć się doborem i konfiguracją hostingu oraz domeny za Ciebie. Jeśli już masz domenę lub hosting, bez problemu postawimy stronę na Twoim koncie."
+     "Nie. Pomożemy dobrać i skonfigurować domenę oraz hosting, współpracujemy z jedną z największych firm hostingowych w Polsce. Jeśli masz swoje, postawimy stronę na Twoim koncie."
     ],
     [
      "Czy po wdrożeniu będę mógł samodzielnie edytować stronę?",
@@ -2028,7 +2090,7 @@
     ],
     [
      "Co się dzieje, gdy przekroczę limit godzin w pakiecie?",
-     "Każdy pakiet ma określoną liczbę godzin miesięcznie, a niewykorzystane godziny nie przechodzą na kolejny miesiąc. Jeśli potrzebujesz więcej pracy niż przewiduje Twój abonament, dodatkowe godziny rozliczamy według stawki 130 zł netto/h. W każdej chwili możesz też zmienić pakiet na wyższy, zmiana obowiązuje od razu, a na niższy, od kolejnego miesiąca rozliczeniowego."
+     "Dodatkową pracę rozliczamy po 130 zł netto za godzinę. Możesz też przejść na wyższy pakiet od razu albo na niższy od kolejnego miesiąca."
     ],
     [
      "Jak szybko reagujecie na zgłoszenie awarii?",
@@ -2040,67 +2102,67 @@
     ],
     [
      "Czy mogę zrezygnować z pakietu w dowolnym momencie?",
-     "Umowy na opiekę nad stroną mają charakter miesięczny, bez długoterminowego zobowiązania. Możesz zrezygnować z końcem miesiąca (przy rozliczeniu miesięcznym) lub z końcem roku (przy rozliczeniu rocznym, które daje 10% rabatu ). Nie ma kar umownych ani ukrytych warunków wypowiedzenia."
+     "Tak, umowa jest miesięczna. Rezygnujesz z końcem miesiąca, a przy rozliczeniu rocznym (10% taniej) z końcem roku. Nie ma kar umownych."
     ],
     [
      "Ile kosztuje projekt logo?",
-     "Projekt logo zaczyna się od 400 zł netto i obejmuje 3 wstępne koncepcje, 2 rundy poprawek oraz pliki w formatach PNG, JPG, PDF i SVG, w wersji kolorowej i monochromatycznej. Jeśli potrzebujesz szerszego zakresu, oferujemy logo z księgą znaku oraz pełną identyfikację wizualną, pełny cennik projektów graficznych znajdziesz na osobnej stronie. Współpracujemy z klientami z Łodzi i całej Polski, dobierając zakres projektu do realnych potrzeb marki."
+     "Od 400 zł netto. W cenie są 3 koncepcje, 2 rundy poprawek i pliki PNG, JPG, PDF oraz SVG w wersji kolorowej i jednobarwnej. Szersze zakresy znajdziesz w cenniku."
     ],
     [
      "Ile poprawek jest w cenie projektu?",
-     "W cenie każdego projektu graficznego zawarte są 2 rundy poprawek, to wystarczająco, żeby dopracować projekt do Twoich oczekiwań. Kolejne zmiany wyceniamy indywidualnie według stawki godzinowej. Najlepszy sposób na ograniczenie liczby poprawek to dokładny brief na starcie, im precyzyjniej opiszesz oczekiwania, tym szybciej trafimy w punkt."
+     "Dwie rundy. Kolejne zmiany wyceniamy według stawki godzinowej. Im dokładniejszy brief, tym mniej poprawek."
     ],
     [
      "Czy przechodzą na mnie prawa autorskie?",
-     "Tak. Po opłaceniu projektu przenosimy na Ciebie majątkowe prawa autorskie do finalnej grafiki, możesz z niej korzystać bez ograniczeń. To ważne, bo bez formalnego przeniesienia praw autor nadal pozostaje właścicielem projektu. U nas ten punkt jest standardem."
+     "Tak. Po opłaceniu projektu przenosimy na Ciebie majątkowe prawa autorskie do gotowej grafiki."
     ],
     [
      "Jakie pliki otrzymam po realizacji?",
-     "Standardowo przekazujemy pliki PDF gotowe do druku (ze spadami) oraz wersje PNG/JPG do użytku online. Logo i identyfikację dostarczamy dodatkowo w formatach wektorowych (SVG), które umożliwiają skalowanie bez utraty jakości, od wizytówki po baner wielkoformatowy. Pliki źródłowe udostępniamy odpłatnie."
+     "PDF ze spadami do druku oraz PNG i JPG do internetu. Logo i identyfikację dostajesz też w SVG. Pliki źródłowe są płatne."
     ],
     [
      "Ile trwa realizacja projektu graficznego?",
-     "Standardowy czas to 5–7 dni roboczych od akceptacji briefu i wyceny, dotyczy to większości projektów, od wizytówki po plakat. Przy pilnych zleceniach termin ustalamy indywidualnie i staramy się dopasować do Twojego harmonogramu. Im dokładniejszy brief na starcie, tym mniej czasu zajmują poprawki."
+     "Zwykle 5–7 dni roboczych od przyjęcia briefu i wyceny. Pilne terminy ustalamy osobno."
     ],
     [
      "Jak przygotować plik do druku?",
-     "Plik gotowy do druku powinien spełniać kilka warunków: tryb kolorów CMYK (nie RGB), rozdzielczość minimum 300 DPI, spady 3 mm z każdej strony oraz czcionki zamienione na krzywe. Najbezpieczniejszy format zapisu to PDF (standard PDF/X-1a lub PDF/X-4). Nie masz jak tego przygotować? Nie martw się, nasz dział projektów graficznych przygotuje plik za Ciebie, a każde zlecenie przechodzi u nas kontrolę prepress przed skierowaniem na maszynę."
+     "Ustaw CMYK, co najmniej 300 DPI i 3 mm spadu z każdej strony, a fonty zamień na krzywe. Zapisz jako PDF (PDF/X-1a lub PDF/X-4). Jeśli nie masz jak, przygotujemy plik za Ciebie."
     ],
     [
      "Czym różni się druk offsetowy od cyfrowego?",
-     "Druk offsetowy jest opłacalny przy większych nakładach i zapewnia wysoką jakość przy katalogach, folderach czy ulotkach. Druk cyfrowy to szybsza i ekonomiczniejsza opcja dla niskich nakładów oraz materiałów personalizowanych. W naszej drukarni w Łodzi do wydruków zewnętrznych, banerów, folii, siatek mesh, stosujemy druk wielkoformatowy solwentowy lub lateksowy, odporny na warunki atmosferyczne. Dobór technologii dopasowujemy do Twoich potrzeb, budżetu i przeznaczenia materiału."
+     "Offset opłaca się przy większych nakładach, na przykład ulotek i katalogów. Druk cyfrowy jest szybszy przy małych nakładach i personalizacji. Banery, folie i siatki drukujemy solwentem lub lateksem."
     ],
     [
      "Czy mogę zamówić mały nakład?",
-     "Tak. Dzięki drukowi cyfrowemu realizujemy zarówno krótkie serie materiałów promocyjnych, jak i pojedyncze egzemplarze, bez konieczności zamawiania dużych ilości. Sprawdza się to np. przy wizytówkach, ulotkach na wydarzenie czy testowej partii przed większym drukiem."
+     "Tak. Drukiem cyfrowym zrobimy krótką serię, a nawet pojedyncze sztuki, na przykład próbną partię wizytówek."
     ],
     [
      "Ile trwa realizacja zamówienia druku?",
-     "Czas realizacji zależy od technologii i nakładu, krótkie serie cyfrowe realizujemy zwykle szybciej niż większe zlecenia wielkoformatowe czy projekty łączone z montażem, np. druk i montaż kasetonów. Terminy ustalamy indywidualnie już na etapie wyceny, tak by dopasować je do Twojego harmonogramu. Zapewniamy też pakowanie i dostawę gotowej realizacji."
+     "Zależy od technologii i nakładu. Krótkie serie cyfrowe są zwykle gotowe szybciej niż wielki format i zlecenia z montażem. Termin podajemy w wycenie."
     ],
     [
      "Na jakich materiałach mogę drukować?",
-     "Oferujemy szeroką gamę nośników: papier do druku offsetowego w różnych gramaturach, folie samoprzylepne do druku solwentowego i lateksowego, banery, siatki mesh, pleksi, PCV i inne podłoża. Dobór materiału dopasowujemy do miejsca ekspozycji i oczekiwanego efektu, inny nośnik sprawdzi się na zewnątrz, a inny w przestrzeni biurowej czy handlowej."
+     "Na papierze o różnych gramaturach, foliach samoprzylepnych, banerach, siatkach mesh, pleksi, PCV i innych podłożach. Dobieramy je do miejsca ekspozycji."
     ],
     [
      "Jak długo utrzymuje się oklejenie samochodu?",
-     "Trwałość zależy przede wszystkim od rodzaju folii i warunków eksploatacji. Folia monomeryczna sprawdza się przy kampaniach krótkoterminowych, folia polimerowa zachowuje estetyczny wygląd zwykle przez 5–7 lat, a folia wylewana przy dobrej pielęgnacji nawet do 10 lat. Realizujemy oklejanie samochodów w Łodzi i regionie, więc dobierając folię, bierzemy pod uwagę też lokalne warunki, nasłonecznienie czy sposób garażowania pojazdu."
+     "Folia polimerowa trzyma wygląd zwykle 5–7 lat, a wylewana przy dobrej pielęgnacji do 10 lat. Monomeryczna nadaje się na krótkie kampanie."
     ],
     [
      "Czy folia niszczy lakier auta?",
-     "Jeśli lakier jest w dobrej kondycji, ani aplikacja, ani demontaż folii mu nie zaszkodzą, po zdjęciu folii lakier zwykle wygląda tak jak wcześniej. Co więcej, folia dodatkowo chroni karoserię przed drobnymi zarysowaniami. Oklejenie jest w pełni odwracalne, co ma znaczenie zwłaszcza przy autach w leasingu. Kluczowe jest jednak profesjonalne przygotowanie powierzchni i użycie dobrej folii, i tym się zajmujemy."
+     "Nie, jeśli lakier jest w dobrym stanie. Folię można zdjąć, co ma znaczenie przy leasingu, a w trakcie używania chroni przed drobnymi rysami."
     ],
     [
      "Jakiej folii używacie do oklejania witryn?",
-     "Dobieramy folię do celu i miejsca. Stosujemy m.in. folie OWV (One Way Vision), które przepuszczają światło i sprawdzają się na dużych witrynach, folie mrożone/szronione idealne do biur, klinik i salonów beauty, folie polimerowe i monomeryczne na sklepy i punkty usługowe, folie dekoracyjne sezonowe oraz pełne oklejenie całej powierzchni witryny. Oklejanie witryn to jedna z najskuteczniejszych form promocji lokalnej w Łodzi."
+     "OWV na duże witryny, mrożone do biur, klinik i salonów, polimerowe i monomeryczne do sklepów i usług oraz dekoracyjne na sezon."
     ],
     [
      "Czy oklejenie witryny ogranicza widoczność do środka lokalu?",
-     "To zależy od rodzaju zastosowanej folii. Folia OWV (One Way Vision) jest perforowana i pozwala widzieć na zewnątrz z wnętrza lokalu, jednocześnie eksponując grafikę od strony ulicy, to najczęstszy wybór dla witryn sklepowych, które mają zachować widoczność do środka. Folie pełne (dekoracyjne, mrożone) całkowicie zasłaniają wnętrze, sprawdzają się tam, gdzie zależy Ci na prywatności, np. w gabinetach czy salonach beauty. Dobór folii omawiamy indywidualnie pod kątem Twoich potrzeb."
+     "Zależy od folii. OWV pozwala patrzeć ze środka na zewnątrz i pokazuje grafikę od ulicy. Folie pełne i mrożone zasłaniają wnętrze."
     ],
     [
      "Czy montujecie podświetlane kasetony reklamowe?",
-     "Tak, zajmujemy się kompleksowym montażem kasetonów reklamowych LED, zarówno jednostronnych, jak i dwustronnych. Usługa obejmuje montaż na elewacji, konstrukcji lub stelażu wraz z instalacją elektryczną i konfiguracją podświetlenia. Realizujemy też montaż kasetonów i lightboxów wewnętrznych, np. w biurach czy galeriach handlowych."
+     "Tak, montujemy kasetony LED jedno- i dwustronne z podłączeniem zasilania, a także lightboxy we wnętrzach."
     ]
    ]
   },
@@ -2196,15 +2258,15 @@
    "plik": "realizacja/oklejenie-witryny-biura-szyld-litery-3d/index.html",
    "slug": "/realizacja/oklejenie-witryny-biura-szyld-litery-3d/",
    "breadcrumb": "Taniej Auto",
-   "title": "Oklejenie witryny i szyld Taniej Auto | MATEOREKLAMA",
-   "description": "Projekt, oklejenie witryny, szyld z dibondu i logo 3D z pleksi dla biura Taniej Auto. Zobacz zdjęcia i zakres prac.",
+   "title": "Oklejenie witryny i szyld: Taniej Auto | MATEOREKLAMA",
+   "description": "Okleiliśmy witrynę biura, zamontowaliśmy szyld z dibondu i logo 3D z pleksi. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "Taniej Auto",
      "h1": "Witryna i szyld dla Taniej Auto",
-     "lead": "Oklejona witryna, szyld z dibondu i logo 3D z pleksi",
-     "h2": "Co zrobiliśmy",
+     "lead": "Okleiliśmy witrynę biura, zamontowaliśmy szyld z dibondu i logo 3D z pleksi.",
+     "h2": "Co zrobiliśmy?",
      "meta": [
       [
        "Klient",
@@ -2216,9 +2278,8 @@
       ]
      ],
      "opis": [
-      "Dla firmy Taniej Auto zaprojektowaliśmy i okleiliśmy witrynę biura. Nad oknami zamontowaliśmy szyld z dibondu z logo firmy.",
-      "Zachowaliśmy kolory marki i uporządkowaliśmy grafikę tak, żeby była czytelna z ulicy.",
-      "W środku biura powstało logo 3D z liter z pleksi."
+      "Dla firmy Taniej Auto zaprojektowaliśmy i okleiliśmy witrynę biura. Nad oknami zawisł szyld z dibondu z logo firmy.",
+      "Zostaliśmy przy kolorach marki i ułożyliśmy grafikę tak, żeby dało się ją przeczytać z ulicy. W środku biura jest logo 3D z liter z pleksi."
      ],
      "zakres": [
       "Projekt graficzny",
@@ -2236,7 +2297,8 @@
        "r-taniej-auto-f2",
        "Logo i oklejenie biura Taniej Auto"
       ]
-     ]
+     ],
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -2257,15 +2319,15 @@
    "plik": "realizacja/sklep-internetowy-kliklab-pl/index.html",
    "slug": "/realizacja/sklep-internetowy-kliklab-pl/",
    "breadcrumb": "kliklab.pl",
-   "title": "Sklep internetowy kliklab.pl | MATEOREKLAMA",
-   "description": "Realizacja: sklep internetowy Klik & Lab. Fotoksiążki, kubki z nadrukiem, zdjęcia do dokumentów online. Zobacz projekt MATEOREKLAMA.",
+   "title": "Sklep fotograficzny Klik & Lab | MATEOREKLAMA",
+   "description": "Sklep na WooCommerce z fotoksiążkami, kubkami z nadrukiem i zdjęciami do dokumentów. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "kliklab.pl",
-     "h1": "Sklep internetowy kliklab.pl",
-     "lead": "Sklep z fotoksiążkami, kubkami z nadrukiem i zdjęciami do dokumentów",
-     "h2": "Sklep internetowy z fotoksiążkami i kubkami",
+     "h1": "Sklep internetowy dla Klik & Lab",
+     "lead": "Sklep na WooCommerce z fotoksiążkami, kubkami z nadrukiem i zdjęciami do dokumentów.",
+     "h2": "Co potrafi sklep?",
      "meta": [
       [
        "Branża",
@@ -2281,16 +2343,15 @@
       ]
      ],
      "opis": [
-      "Sklep internetowy z fotoksiążkami i kubkami Klik & Lab powstał na WordPressie (BeTheme, WooCommerce).",
-      "Klik & Lab to lab fotograficzny z usługami w sieci: odbitki, kubki z nadrukiem, fotoksiążki i zdjęcia do dokumentów. Do tego dochodzą skanowanie, rekonstrukcja starych zdjęć i przegrywanie kaset VHS.",
-      "Oferta jest szeroka, więc sklep musi prowadzić klienta za rękę. Duże banery z promocjami, kreator online i jasny podział na kategorie pomagają szybko znaleźć usługę i zamówić ją bez wizyty w punkcie."
+      "Klik & Lab to lab fotograficzny: odbitki, kubki z nadrukiem, fotoksiążki i zdjęcia do dokumentów. Skanuje też i odnawia stare zdjęcia oraz przegrywa kasety VHS.",
+      "Usług jest dużo, więc podzieliliśmy je na kategorie. Kubek albo fotoksiążkę klient składa w kreatorze online i zamawia bez wizyty w punkcie."
      ],
      "zakres": [
-      "Sklep WooCommerce z koszykiem, kasą i logowaniem klientów.",
-      "Strona główna z banerem promocyjnym, darmową dostawą i rabatami przy większym zamówieniu.",
+      "Koszyk, kasa i logowanie klientów.",
+      "Baner promocyjny, darmowa dostawa i rabaty przy większym zamówieniu.",
       "Kategorie: odbitki, kubki, fotoksiążki, zdjęcia do dokumentów i usługi.",
       "Podstrony zdjęć do dowodu, paszportu, prawa jazdy, wizy i legitymacji.",
-      "Kreator online do kubków i fotoksiążek z przykładowymi realizacjami.",
+      "Kreator online z przykładami gotowych prac.",
       "Cennik, FAQ, dostawa i płatność, blog."
      ],
      "desk": "r-kliklab-pl-d",
@@ -2299,7 +2360,8 @@
       "r-kliklab-pl-m2",
       "r-kliklab-pl-m3"
      ],
-     "adres": "https://kliklab.pl/"
+     "adres": "https://kliklab.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -2320,15 +2382,15 @@
    "plik": "realizacja/sklep-internetowy-urbanparty-pl/index.html",
    "slug": "/realizacja/sklep-internetowy-urbanparty-pl/",
    "breadcrumb": "urbanparty.pl",
-   "title": "Sklep internetowy urbanparty.pl | MATEOREKLAMA",
-   "description": "Sklep internetowy z cateringiem Urban Party z Łodzi: party boxy, koszyk i dostawa. Zobacz realizację MATEOREKLAMA na WooCommerce.",
+   "title": "Sklep z cateringiem Urban Party, Łódź | MATEOREKLAMA",
+   "description": "Strona cateringu z Łodzi ze sklepem, w którym można zamówić party boxy z dostawą. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "urbanparty.pl",
-     "h1": "Sklep internetowy urbanparty.pl",
-     "lead": "Catering eventowy i party boxy z dostawą w Łodzi",
-     "h2": "Sklep internetowy z cateringiem",
+     "h1": "Sklep z party boxami Urban Party",
+     "lead": "Strona cateringu z Łodzi ze sklepem, w którym można zamówić party boxy z dostawą.",
+     "h2": "Co miała załatwić strona?",
      "meta": [
       [
        "Branża",
@@ -2344,17 +2406,16 @@
       ]
      ],
      "opis": [
-      "Sklep internetowy z cateringiem Urban Party powstał na WordPressie (WooCommerce).",
-      "Urban Party robi catering na imprezy, eventy firmowe i plenerowe, a do tego ma food trucki, przyczepy gastronomiczne i namioty eventowe. Część oferty, czyli gotowe party boxy, klienci mogą kupić od ręki.",
-      "Strona miała więc łączyć dwie rzeczy: pokazywać pełną ofertę cateringu dla firm i osób prywatnych oraz sprzedawać boxy przez internet, z koszykiem i dostawą."
+      "Urban Party robi catering na imprezy, eventy firmowe i plenerowe. Ma też food trucki, przyczepy gastronomiczne i namioty.",
+      "Strona pokazuje całą ofertę dla firm i osób prywatnych. Gotowe party boxy można od razu włożyć do koszyka i zamówić z dostawą."
      ],
      "zakres": [
-      "Sklep internetowy z party boxami: karty produktów, koszyk i informacje o dostawie.",
-      "Osobne podstrony dla każdej usługi: catering firmowy, finger food, lunche, przerwy kawowe i stół wiejski.",
-      "Wydzielona podstrona food trucków i przyczep gastronomicznych oraz namiotu weselnego.",
-      "Jasna, kolorowa oprawa, która pasuje do charakteru imprez i dobrze pokazuje zdjęcia jedzenia.",
-      "Na stronie głównej od razu widać, jak wygląda współpraca i co klient dostaje.",
-      "Połączenie z innymi miejscami klienta: restauracją Rajskie Manu i Polem pod Namiotem."
+      "Karty party boxów, koszyk i informacje o dostawie.",
+      "Osobne podstrony: catering firmowy, finger food, lunche, przerwy kawowe i stół wiejski.",
+      "Podstrona food trucków i przyczep oraz namiotu weselnego.",
+      "Jasna, kolorowa oprawa ze zdjęciami jedzenia.",
+      "Opis współpracy na stronie głównej.",
+      "Linki do Rajskie Manu i Pola pod Namiotem."
      ],
      "desk": "r-urbanparty-pl-d",
      "mob": [
@@ -2362,7 +2423,8 @@
       "r-urbanparty-pl-m2",
       "r-urbanparty-pl-m3"
      ],
-     "adres": "https://urbanparty.pl/"
+     "adres": "https://urbanparty.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -2383,15 +2445,15 @@
    "plik": "realizacja/sklep-internetowy-woodwik-pl/index.html",
    "slug": "/realizacja/sklep-internetowy-woodwik-pl/",
    "breadcrumb": "woodwik.pl",
-   "title": "Sklep internetowy woodwik.pl | MATEOREKLAMA",
-   "description": "Sklep internetowy z meblami ze sklejki WoodWik: meble dla dorosłych, dzieci i zwierząt, warianty produktów. Zobacz realizację na WooCommerce.",
+   "title": "Sklep z meblami ze sklejki WoodWik | MATEOREKLAMA",
+   "description": "Sklep na WooCommerce z meblami ze sklejki dla dorosłych, dzieci i zwierząt. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "woodwik.pl",
-     "h1": "Sklep internetowy woodwik.pl",
-     "lead": "Nowoczesne meble ze sklejki",
-     "h2": "Sklep internetowy z meblami ze sklejki",
+     "h1": "Sklep z meblami ze sklejki WoodWik",
+     "lead": "Sklep na WooCommerce z meblami ze sklejki dla dorosłych, dzieci i zwierząt.",
+     "h2": "Jak wygląda sklep?",
      "meta": [
       [
        "Branża",
@@ -2407,17 +2469,16 @@
       ]
      ],
      "opis": [
-      "Sklep internetowy z meblami ze sklejki WoodWik powstał na WordPressie (WooCommerce).",
-      "WoodWik tworzy nowoczesne meble ze sklejki: dla dorosłych, dla dzieci i dla zwierząt, a także na zamówienie. Stawia na naturalny materiał i minimalistyczny wygląd.",
-      "Potrzebny był sklep, który pokaże meble w ciepłym, naturalnym klimacie i pozwoli od razu je kupić, z wyborem wariantu."
+      "WoodWik robi meble ze sklejki dla dorosłych, dzieci i zwierząt, także na zamówienie.",
+      "Sklep pokazuje je na dużych zdjęciach we wnętrzach. Wariant mebla wybierasz na karcie produktu."
      ],
      "zakres": [
-      "Sklep internetowy z kategoriami produktów: dla dorosłych, dla dzieci, dla zwierząt i na zamówienie.",
+      "Kategorie: dla dorosłych, dla dzieci, dla zwierząt i na zamówienie.",
       "Karty produktów z wariantami i zakresem cen.",
-      "Bestsellery widoczne od razu na stronie głównej.",
-      "Ciepła, drewniana oprawa i duże zdjęcia mebli we wnętrzach.",
-      "Sekcja o tym, co wyróżnia markę: naturalna sklejka i bezpieczeństwo dla dzieci.",
-      "Podstrony o firmie i kontaktu."
+      "Bestsellery na stronie głównej.",
+      "Ciepła, drewniana kolorystyka.",
+      "Sekcja o naturalnej sklejce i bezpieczeństwie dzieci.",
+      "Podstrony o firmie i kontakt."
      ],
      "desk": "r-woodwik-pl-d",
      "mob": [
@@ -2425,7 +2486,8 @@
       "r-woodwik-pl-m2",
       "r-woodwik-pl-m3"
      ],
-     "adres": "https://woodwik.pl/"
+     "adres": "https://woodwik.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -2446,15 +2508,15 @@
    "plik": "realizacja/strona-internetowa-alkazar-pl/index.html",
    "slug": "/realizacja/strona-internetowa-alkazar-pl/",
    "breadcrumb": "alkazar.pl",
-   "title": "Strona internetowa alkazar.pl | MATEOREKLAMA",
-   "description": "Strona internetowa producenta okiennic aluminiowych Alkazar w czterech językach. Zobacz realizację MATEOREKLAMA na WordPressie i Elementorze.",
+   "title": "Strona producenta okiennic Alkazar | MATEOREKLAMA",
+   "description": "Strona producenta okiennic aluminiowych z Łyszkowic w czterech językach. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "alkazar.pl",
-     "h1": "Strona internetowa alkazar.pl",
-     "lead": "Producent okiennic aluminiowych, strona w czterech językach",
-     "h2": "Strona internetowa producenta okiennic",
+     "h1": "Strona producenta okiennic Alkazar",
+     "lead": "Strona producenta okiennic aluminiowych z Łyszkowic w czterech językach.",
+     "h2": "Co się zmieniło?",
      "meta": [
       [
        "Branża",
@@ -2470,17 +2532,16 @@
       ]
      ],
      "opis": [
-      "Strona internetowa producenta okiennic Alkazar powstała na WordPressie (Elementor Pro, WPML).",
-      "Alkazar od ponad 15 lat produkuje okiennice aluminiowe, a w ofercie ma też pergole, rolety, barierki, ogrodzenia i meble z aluminium. Firma sprzedaje swoje produkty w kilku krajach.",
-      "Dotychczasowa witryna działała w kilku językach, ale była rozproszona na różnych domenach, co utrudniało spójne zarządzanie treścią. Zadaniem było przygotowanie nowej, responsywnej strony z obsługą czterech wersji językowych i zachowaniem kolorystyki marki."
+      "Alkazar od ponad 15 lat produkuje okiennice aluminiowe. Ma też pergole, rolety, barierki, ogrodzenia i meble z aluminium i sprzedaje je w kilku krajach.",
+      "Stara witryna była rozrzucona po różnych domenach i trudno było pilnować treści. Zrobiliśmy nową, która działa na telefonie, ma cztery wersje językowe i zachowuje kolory marki."
      ],
      "zakres": [
-      "Nowa, responsywna strona z czterema wersjami językowymi pod czterema domenami.",
-      "Zachowana oryginalna kolorystyka marki, odświeżona i uporządkowana grafika.",
-      "Osobne podstrony dla każdego typu okiennic: ramowych, bezramowych, przesuwnych, składanych, łukowych i dekoracyjnych.",
-      "Podstrony pozostałych produktów: pergole, rolety, barierki, ogrodzenia i meble aluminiowe.",
-      "Galeria realizacji i dział plików do pobrania.",
-      "Formularz zapytania o projekt i wyraźne wezwania do kontaktu na każdej podstronie."
+      "Cztery wersje językowe pod czterema domenami.",
+      "Kolorystyka marki i uporządkowana grafika.",
+      "Podstrony okiennic: ramowych, bezramowych, przesuwnych, składanych, łukowych i dekoracyjnych.",
+      "Podstrony pozostałych produktów: pergole, rolety, barierki, ogrodzenia i meble.",
+      "Galeria realizacji i pliki do pobrania.",
+      "Formularz zapytania o projekt i kontakt na każdej podstronie."
      ],
      "adres": "https://alkazar.pl/",
      "zdjecia": [
@@ -2500,7 +2561,8 @@
        "r-alkazar-pl-f4",
        "Strona alkazar.pl, widok 4"
       ]
-     ]
+     ],
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -2521,15 +2583,15 @@
    "plik": "realizacja/strona-internetowa-autoszkolazolka-pl/index.html",
    "slug": "/realizacja/strona-internetowa-autoszkolazolka-pl/",
    "breadcrumb": "autoszkolazolka.pl",
-   "title": "Strona internetowa autoszkolazolka.pl | MATEOREKLAMA",
-   "description": "Strona internetowa dla szkoły jazdy Auto Szkoła Zolka: cała oferta kursu kat. B na jednej stronie onepage. Zobacz realizację MATEOREKLAMA.",
+   "title": "Strona szkoły jazdy Auto Szkoła Zolka | MATEOREKLAMA",
+   "description": "Jednostronicowa strona szkoły jazdy kategorii B. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA z Łodzi.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "autoszkolazolka.pl",
-     "h1": "Strona internetowa autoszkolazolka.pl",
-     "lead": "Nauka jazdy kategorii B",
-     "h2": "Strona internetowa dla szkoły jazdy",
+     "h1": "Strona szkoły jazdy Zolka",
+     "lead": "Jednostronicowa strona szkoły jazdy kategorii B.",
+     "h2": "Dlaczego jedna strona?",
      "meta": [
       [
        "Branża",
@@ -2545,9 +2607,8 @@
       ]
      ],
      "opis": [
-      "Strona internetowa dla szkoły jazdy Auto Szkoła Zolka powstała na WordPressie (BeTheme).",
-      "Auto Szkoła Zolka uczy jazdy samochodem w kategorii B. To mała szkoła, w której kursanci nie są anonimowi, a grafik jazd układa się pod ich dyspozycyjność.",
-      "Kursanci to głównie młodzi ludzie, którzy przeglądają stronę na telefonie. Wszystko, czego potrzebują przed zapisem, miało się zmieścić na jednej przewijanej stronie."
+      "Auto Szkoła Zolka uczy jazdy w kategorii B od 2015 roku. To mała szkoła, która układa grafik jazd pod kursantów.",
+      "Kursanci przeglądają stronę głównie na telefonie, dlatego ofertę, cennik, instruktorów i kontakt zmieściliśmy na jednej stronie. Do materiałów szkoły przygotowaliśmy też grafikę."
      ],
      "zakres": [
       "Strona onepage: oferta, cennik, instruktorzy, voucher i kontakt na jednej stronie.",
@@ -2563,7 +2624,8 @@
       "r-autoszkolazolka-pl-m2",
       "r-autoszkolazolka-pl-m3"
      ],
-     "adres": "https://autoszkolazolka.pl/"
+     "adres": "https://autoszkolazolka.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -2584,15 +2646,15 @@
    "plik": "realizacja/strona-internetowa-bireta-pl/index.html",
    "slug": "/realizacja/strona-internetowa-bireta-pl/",
    "breadcrumb": "bireta.pl",
-   "title": "Strona internetowa bireta.pl | MATEOREKLAMA",
-   "description": "Strona internetowa dla biura tłumaczeń Bireta z Warszawy: specjalizacje, wyceny i trzy wersje językowe. Zobacz realizację MATEOREKLAMA.",
+   "title": "Strona biura tłumaczeń Bireta | MATEOREKLAMA",
+   "description": "Strona warszawskiego biura tłumaczeń w trzech językach. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "bireta.pl",
-     "h1": "Strona internetowa bireta.pl",
-     "lead": "Biuro tłumaczeń z Warszawy, strona w trzech językach",
-     "h2": "Strona internetowa dla biura tłumaczeń",
+     "h1": "Strona biura tłumaczeń Bireta",
+     "lead": "Strona warszawskiego biura tłumaczeń w trzech językach.",
+     "h2": "Jak uporządkowaliśmy ofertę?",
      "meta": [
       [
        "Branża",
@@ -2608,9 +2670,8 @@
       ]
      ],
      "opis": [
-      "Strona internetowa dla biura tłumaczeń Bireta powstała na WordPressie (Elementor Pro, WPML).",
-      "Bireta to warszawskie biuro tłumaczeń. Robi tłumaczenia pisemne i ustne dla firm z branż technicznych: energetyki, gazownictwa i chemii, lotnictwa, budownictwa, IT oraz prawa i finansów.",
-      "Oferta jest szeroka, więc strona musiała ją uporządkować: usługi, osobne specjalizacje branżowe, projekty, certyfikaty, własne słowniki, a do tego miejsce dla tłumaczy szukających współpracy. Całość w trzech wersjach językowych, z jasną drogą do wyceny."
+      "Bireta tłumaczy pisemnie i ustnie dla firm z energetyki, gazownictwa i chemii, lotnictwa, budownictwa, IT oraz prawa i finansów.",
+      "Każda usługa i specjalizacja ma swoją podstronę. Wycenę tłumaczenia można zamówić z pierwszego ekranu, a tłumacze mają osobną zakładkę o współpracy."
      ],
      "zakres": [
       "Projekt w zieleni i turkusie z logo marki, czytelny i firmowy.",
@@ -2639,7 +2700,8 @@
        "r-bireta-pl-f4",
        "Strona bireta.pl, widok 4"
       ]
-     ]
+     ],
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -2660,15 +2722,15 @@
    "plik": "realizacja/strona-internetowa-damac-info-pl/index.html",
    "slug": "/realizacja/strona-internetowa-damac-info-pl/",
    "breadcrumb": "damac.info.pl",
-   "title": "Strona internetowa damac.info.pl | MATEOREKLAMA",
-   "description": "Realizacja: strona internetowa dla firmy budowlano-remontowej Damac. Budowa, remonty, instalacje, nadzory. Zobacz projekt MATEOREKLAMA.",
+   "title": "Strona firmy budowlanej Damac | MATEOREKLAMA",
+   "description": "Strona firmy budowlano-remontowej, która działa od 1991 roku. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "damac.info.pl",
-     "h1": "Strona internetowa damac.info.pl",
-     "lead": "Firma budowlano-remontowa działająca od 1991 roku",
-     "h2": "Strona internetowa dla firmy budowlanej",
+     "h1": "Strona firmy budowlanej Damac",
+     "lead": "Strona firmy budowlano-remontowej, która działa od 1991 roku.",
+     "h2": "Co znajduje się na stronie?",
      "meta": [
       [
        "Branża",
@@ -2684,17 +2746,16 @@
       ]
      ],
      "opis": [
-      "Strona internetowa dla firmy budowlanej Damac powstała na WordPressie (BeTheme).",
-      "Damac to firma remontowo-budowlana, która od 1991 roku realizuje inwestycje w całej Polsce. Buduje domy, remontuje biura, salony i magazyny, wykonuje instalacje i prowadzi nadzory techniczne.",
-      "Strona ma budzić zaufanie u inwestora, który szuka wykonawcy na lata. Stąd mocne hasło na starcie, rzeczowy opis zakresu prac, liczba zadowolonych klientów i lista dużych realizacji."
+      "Damac od 1991 roku buduje domy, remontuje biura, salony i magazyny, robi instalacje i prowadzi nadzory techniczne w całej Polsce.",
+      "Inwestor od razu widzi zakres prac, historię firmy i listę większych remontów."
      ],
      "zakres": [
-      "Projekt w czerwieni i bieli z dużym zdjęciem budynków na starcie.",
-      "Hasło Budujemy, Remontujemy, Wykańczamy z przyciskiem do oferty.",
-      "Podstrona Oferta z budową domów, remontami, instalacjami, nadzorami i meblami na zamówienie.",
-      "Podstrona O firmie z historią od 1991 roku i listą referencyjnych remontów.",
-      "Sekcja Nasze prace z przejściem do realizacji.",
-      "Strona Kontakt z danymi firmy."
+      "Czerwono-biały projekt ze zdjęciem budynków.",
+      "Hasło „Budujemy, Remontujemy, Wykańczamy” z przyciskiem do oferty.",
+      "Oferta: budowa domów, remonty, instalacje, nadzory i meble na zamówienie.",
+      "Podstrona o firmie z listą referencyjnych remontów.",
+      "Sekcja „Nasze prace” z przejściem do realizacji.",
+      "Strona z danymi kontaktowymi."
      ],
      "desk": "r-damac-info-pl-d",
      "mob": [
@@ -2702,7 +2763,8 @@
       "r-damac-info-pl-m2",
       "r-damac-info-pl-m3"
      ],
-     "adres": "https://damac.info.pl/"
+     "adres": "https://damac.info.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -2723,15 +2785,15 @@
    "plik": "realizacja/strona-internetowa-dobreopryski-pl/index.html",
    "slug": "/realizacja/strona-internetowa-dobreopryski-pl/",
    "breadcrumb": "dobreopryski.pl",
-   "title": "Strona internetowa dobreopryski.pl | MATEOREKLAMA",
-   "description": "Strona internetowa dla firmy dezynsekcyjnej Dobre Opryski z Łodzi: dezynsekcja, deratyzacja, cennik i telefon pod ręką. Zobacz realizację.",
+   "title": "Strona firmy dezynsekcyjnej Dobre Opryski | MATEOREKLAMA",
+   "description": "Strona łódzkiej firmy od dezynsekcji, deratyzacji i dezynfekcji. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. MATEOREKLAMA.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "dobreopryski.pl",
-     "h1": "Strona internetowa dobreopryski.pl",
-     "lead": "Dezynsekcja, deratyzacja i dezynfekcja w Łodzi",
-     "h2": "Strona internetowa dla firmy dezynsekcyjnej",
+     "h1": "Strona firmy Dobre Opryski",
+     "lead": "Strona łódzkiej firmy od dezynsekcji, deratyzacji i dezynfekcji.",
+     "h2": "Czego szuka klient takiej firmy?",
      "meta": [
       [
        "Branża",
@@ -2747,9 +2809,8 @@
       ]
      ],
      "opis": [
-      "Strona internetowa dla firmy dezynsekcyjnej Dobre Opryski powstała na WordPressie (BeTheme).",
-      "Dobre Opryski to łódzka firma, która zwalcza insekty i gryzonie w mieszkaniach, biurach i hotelach: pluskwy, karaluchy, deratyzacja i dezynfekcja. W ofercie jest też pranie tapicerki meblowej.",
-      "Takiej usługi szuka się pod presją, więc strona miała od razu pokazać ofertę, odpowiedzieć na pytanie, czy firma poradzi sobie z danym problemem, i dać numer telefonu pod ręką."
+      "Dobre Opryski zwalcza pluskwy, karaluchy i gryzonie w mieszkaniach, biurach i hotelach. Pierze też tapicerkę meblową.",
+      "Kto ma robaki w domu, chce szybko wiedzieć, czy firma sobie z nimi poradzi. Dlatego oferta, cennik i numer telefonu są widoczne od razu."
      ],
      "zakres": [
       "Jasny, czytelny projekt z czerwonymi akcentami i zdjęciami prac.",
@@ -2765,7 +2826,8 @@
       "r-dobreopryski-pl-m2",
       "r-dobreopryski-pl-m3"
      ],
-     "adres": "https://dobreopryski.pl/"
+     "adres": "https://dobreopryski.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -2786,15 +2848,15 @@
    "plik": "realizacja/strona-internetowa-drirenakopec-pl/index.html",
    "slug": "/realizacja/strona-internetowa-drirenakopec-pl/",
    "breadcrumb": "drirenakopec.pl",
-   "title": "Strona internetowa drirenakopec.pl | MATEOREKLAMA",
-   "description": "Strona internetowa dla gabinetu stomatologicznego dr Ireny Kopeć w Łodzi: licówki, bonding, cennik i galeria prac. Zobacz realizację.",
+   "title": "Strona gabinetu dr Ireny Kopeć, Łódź | MATEOREKLAMA",
+   "description": "Strona gabinetu stomatologii estetycznej w Łodzi. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA z Łodzi.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "drirenakopec.pl",
-     "h1": "Strona internetowa drirenakopec.pl",
-     "lead": "Gabinet stomatologii estetycznej w Łodzi",
-     "h2": "Strona internetowa dla gabinetu stomatologicznego",
+     "h1": "Strona gabinetu dr Ireny Kopeć",
+     "lead": "Strona gabinetu stomatologii estetycznej w Łodzi.",
+     "h2": "Co przekonuje pacjenta?",
      "meta": [
       [
        "Branża",
@@ -2810,9 +2872,8 @@
       ]
      ],
      "opis": [
-      "Strona internetowa dla gabinetu stomatologicznego dr Irena Kopeć powstała na WordPressie (Elementor Pro).",
-      "Dr Irena Kopeć prowadzi w Łodzi gabinet stomatologii estetycznej. Zajmuje się licówkami porcelanowymi, odbudową zębów metodą bondingu oraz konsultacjami i diagnostyką.",
-      "Pacjent wybiera takiego lekarza po efektach jego pracy, więc strona miała pokazać zdjęcia prac, ceny i opinie, a do tego bardzo prosto prowadzić do umówienia wizyty."
+      "Dr Irena Kopeć prowadzi w Łodzi gabinet stomatologii estetycznej. Robi licówki porcelanowe, bonding, konsultacje i diagnostykę.",
+      "Pacjent chce zobaczyć efekty pracy lekarza. Daliśmy więc zdjęcia prac, cennik i opinie, a przycisk umawiania wizyty jest w menu na każdej podstronie."
      ],
      "zakres": [
       "Jasny, elegancki projekt z szeryfowym krojem nagłówków i dużymi zdjęciami z gabinetu.",
@@ -2828,7 +2889,8 @@
       "r-drirenakopec-pl-m2",
       "r-drirenakopec-pl-m3"
      ],
-     "adres": "https://drirenakopec.pl/"
+     "adres": "https://drirenakopec.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -2849,15 +2911,15 @@
    "plik": "realizacja/strona-internetowa-fizjopelmedic-pl/index.html",
    "slug": "/realizacja/strona-internetowa-fizjopelmedic-pl/",
    "breadcrumb": "fizjopelmedic.pl",
-   "title": "Strona internetowa fizjopelmedic.pl | MATEOREKLAMA",
-   "description": "Strona internetowa dla gabinetu rehabilitacji Fizjopelmedic w Łodzi: zabiegi, cennik i umawianie wizyt. Zobacz realizację MATEOREKLAMA.",
+   "title": "Strona gabinetu rehabilitacji w Łodzi | MATEOREKLAMA",
+   "description": "Strona gabinetu rehabilitacji i fizjoterapii w Łodzi. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA z Łodzi.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "fizjopelmedic.pl",
-     "h1": "Strona internetowa fizjopelmedic.pl",
-     "lead": "Gabinet rehabilitacji i fizjoterapii w Łodzi",
-     "h2": "Strona internetowa dla gabinetu rehabilitacji",
+     "h1": "Strona gabinetu Fizjopelmedic",
+     "lead": "Strona gabinetu rehabilitacji i fizjoterapii w Łodzi.",
+     "h2": "Jak pacjent znajduje zabieg?",
      "meta": [
       [
        "Branża",
@@ -2873,9 +2935,8 @@
       ]
      ],
      "opis": [
-      "Strona internetowa dla gabinetu rehabilitacji Fizjopelmedic powstała na WordPressie (Elementor Pro).",
-      "Fizjopelmedic to gabinet rehabilitacji w Łodzi. Oferuje terapię manualną, zabiegi fizykalne, kinezyterapię, masaże, modelowanie sylwetki i uroginekologię.",
-      "Przy tak szerokiej ofercie strona musiała być uporządkowana tak, żeby pacjent szybko znalazł swój zabieg, sprawdził cenę i umówił wizytę."
+      "Fizjopelmedic prowadzi terapię manualną, zabiegi fizykalne, kinezyterapię, masaże, modelowanie sylwetki i uroginekologię.",
+      "Zabiegi pogrupowaliśmy w działy i każdemu daliśmy podstronę. Pacjent sprawdzi cenę i umówi wizytę z menu."
      ],
      "zakres": [
       "Jasny, spokojny projekt w medycznych kolorach, z realnymi zdjęciami terapii.",
@@ -2891,7 +2952,8 @@
       "r-fizjopelmedic-pl-m2",
       "r-fizjopelmedic-pl-m3"
      ],
-     "adres": "https://fizjopelmedic.pl/"
+     "adres": "https://fizjopelmedic.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -2912,15 +2974,15 @@
    "plik": "realizacja/strona-internetowa-greggarden-pl/index.html",
    "slug": "/realizacja/strona-internetowa-greggarden-pl/",
    "breadcrumb": "greggarden.pl",
-   "title": "Strona internetowa greggarden.pl | MATEOREKLAMA",
-   "description": "Strona internetowa dla firmy ogrodniczej Greg Garden z województwa łódzkiego: ogrody, pielęgnacja zieleni, szybki kontakt. Zobacz realizację.",
+   "title": "Strona firmy ogrodniczej Greg Garden | MATEOREKLAMA",
+   "description": "Strona firmy, która zakłada i pielęgnuje ogrody w województwie łódzkim. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "greggarden.pl",
-     "h1": "Strona internetowa greggarden.pl",
-     "lead": "Usługi ogrodnicze od A do Z",
-     "h2": "Strona internetowa dla firmy ogrodniczej",
+     "h1": "Strona firmy ogrodniczej Greg Garden",
+     "lead": "Strona firmy, która zakłada i pielęgnuje ogrody w województwie łódzkim.",
+     "h2": "Co jest na stronie najważniejsze?",
      "meta": [
       [
        "Branża",
@@ -2936,9 +2998,8 @@
       ]
      ],
      "opis": [
-      "Strona internetowa dla firmy ogrodniczej Greg Garden powstała na WordPressie (Elementor Pro).",
-      "Greg Garden projektuje, zakłada i pielęgnuje tereny zieleni, przy domach prywatnych i wokół firm. Działa na terenie województwa łódzkiego i ma za sobą ponad 20 lat pracy w zieleni.",
-      "Potrzebna była prosta, przejrzysta strona, na której najważniejsze są zdjęcia ogrodów i szybki telefon do firmy."
+      "Greg Garden projektuje, zakłada i pielęgnuje zieleń przy domach i firmach. Ma za sobą ponad 20 lat pracy.",
+      "Na pierwszym planie są zdjęcia prawdziwych ogrodów i telefon do firmy. Menu ma tylko trzy podstrony."
      ],
      "zakres": [
       "Zielony, naturalny projekt oparty na zdjęciach prawdziwych realizacji firmy.",
@@ -2953,7 +3014,8 @@
       "r-greggarden-pl-m2",
       "r-greggarden-pl-m3"
      ],
-     "adres": "https://greggarden.pl/"
+     "adres": "https://greggarden.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -2974,15 +3036,15 @@
    "plik": "realizacja/strona-internetowa-meblujnawymiar-pl/index.html",
    "slug": "/realizacja/strona-internetowa-meblujnawymiar-pl/",
    "breadcrumb": "meblujnawymiar.pl",
-   "title": "Strona internetowa meblujnawymiar.pl | MATEOREKLAMA",
-   "description": "Realizacja: strona internetowa dla producenta mebli na wymiar Studio Mebel. Oferta, galeria zabudów i kontakt. Zobacz projekt.",
+   "title": "Strona producenta mebli Studio Mebel | MATEOREKLAMA",
+   "description": "Strona producenta mebli na wymiar z galerią gotowych zabudów. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "meblujnawymiar.pl",
-     "h1": "Strona internetowa meblujnawymiar.pl",
-     "lead": "Meble na wymiar: kuchnie, łazienki, sypialnie, szafy i zabudowy",
-     "h2": "Strona internetowa dla producenta mebli na wymiar",
+     "h1": "Strona producenta mebli Studio Mebel",
+     "lead": "Strona producenta mebli na wymiar z galerią gotowych zabudów.",
+     "h2": "Co chce zobaczyć klient?",
      "meta": [
       [
        "Branża",
@@ -2998,17 +3060,16 @@
       ]
      ],
      "opis": [
-      "Strona internetowa dla producenta mebli na wymiar Studio Mebel powstała na WordPressie (BeTheme).",
-      "Studio Mebel robi meble na wymiar dla osób prywatnych i firm: kuchnie, łazienki, sypialnie, szafy do zabudowy, a także meble biurowe i sklepowe. Do tego pomaga przygotować pomieszczenie pod zabudowę.",
-      "Klient chce zobaczyć, jak gotowy mebel wygląda we wnętrzu, zanim zadzwoni. Strona stawia więc na duże zdjęcia, krótkie opisy rodzajów mebli i galerię realizacji."
+      "Studio Mebel robi na wymiar kuchnie, łazienki, sypialnie, szafy oraz meble do biur i sklepów. Pomaga też przygotować pomieszczenie pod zabudowę.",
+      "Zanim klient zadzwoni, chce zobaczyć gotowy mebel we wnętrzu. Stąd duże zdjęcia, krótkie opisy i galeria realizacji."
      ],
      "zakres": [
-      "Hero z fotografią stolarza przy pracy i hasłem Meble tworzone z pasją.",
-      "Strona główna z czterema atutami: materiały, narzędzia, klienci i trwałość.",
-      "Podstrona Oferta z kafelkami: kuchnie, łazienki, sypialnie, sklepy, biura i szafy.",
-      "Podstrona Realizacje ze zdjęciami gotowych zabudów.",
-      "Opis kompleksowego przygotowania pomieszczenia przed montażem mebli.",
-      "Telefon w nagłówku i przyciski Kontakt przy każdej usłudze."
+      "Zdjęcie stolarza przy pracy z hasłem „Meble tworzone z pasją”.",
+      "Cztery atuty na stronie głównej: materiały, narzędzia, klienci i trwałość.",
+      "Oferta w kafelkach: kuchnie, łazienki, sypialnie, sklepy, biura i szafy.",
+      "Galeria gotowych zabudów.",
+      "Opis przygotowania pomieszczenia przed montażem.",
+      "Telefon w nagłówku i przycisk kontaktu przy każdej usłudze."
      ],
      "desk": "r-meblujnawymiar-pl-d",
      "mob": [
@@ -3016,7 +3077,8 @@
       "r-meblujnawymiar-pl-m2",
       "r-meblujnawymiar-pl-m3"
      ],
-     "adres": "https://meblujnawymiar.pl/"
+     "adres": "https://meblujnawymiar.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -3037,15 +3099,15 @@
    "plik": "realizacja/strona-internetowa-mediprotect-pl/index.html",
    "slug": "/realizacja/strona-internetowa-mediprotect-pl/",
    "breadcrumb": "mediprotect.pl",
-   "title": "Strona internetowa mediprotect.pl | MATEOREKLAMA",
-   "description": "Realizacja: strona dla firmy ratownictwa medycznego Medi-Protect. Zabezpieczenia imprez, transport sanitarny, szkolenia. Zobacz projekt.",
+   "title": "Strona ratownictwa medycznego Medi-Protect | MATEOREKLAMA",
+   "description": "Strona firmy od zabezpieczeń medycznych imprez, transportu sanitarnego i szkoleń. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "mediprotect.pl",
-     "h1": "Strona internetowa mediprotect.pl",
-     "lead": "Zabezpieczenia medyczne imprez, transport sanitarny i szkolenia",
-     "h2": "Strona internetowa dla firmy ratownictwa medycznego",
+     "h1": "Strona firmy Medi-Protect",
+     "lead": "Strona firmy od zabezpieczeń medycznych imprez, transportu sanitarnego i szkoleń.",
+     "h2": "Jak pokazaliśmy doświadczenie firmy?",
      "meta": [
       [
        "Branża",
@@ -3061,9 +3123,8 @@
       ]
      ],
      "opis": [
-      "Strona internetowa dla firmy ratownictwa medycznego Medi-Protect powstała na WordPressie (Elementor).",
-      "Medi-Protect zabezpiecza medycznie imprezy masowe i firmowe, wozi pacjentów transportem sanitarnym i uczy pierwszej pomocy. Za firmą stoi kadra z wieloletnim doświadczeniem w Państwowym Ratownictwie Medycznym.",
-      "Organizator imprezy szuka przede wszystkim pewności, że w razie czego ktoś zareaguje. Dlatego strona stawia na liczby, logotypy dużych klientów i opinie, a oferta jest podzielona na cztery czytelne usługi."
+      "Medi-Protect zabezpiecza imprezy masowe i firmowe, wozi pacjentów i uczy pierwszej pomocy. Kadra przez lata pracowała w Państwowym Ratownictwie Medycznym.",
+      "Organizator imprezy chce mieć pewność, że ktoś zareaguje. Na stronie głównej są więc liczby, logotypy dużych klientów i opinie z Google, a ofertę podzieliliśmy na cztery usługi."
      ],
      "zakres": [
       "Ciemny, dynamiczny projekt ze zdjęciem z wydarzenia masowego i czerwonym akcentem.",
@@ -3079,7 +3140,8 @@
       "r-mediprotect-pl-m2",
       "r-mediprotect-pl-m3"
      ],
-     "adres": "https://mediprotect.pl/"
+     "adres": "https://mediprotect.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -3100,15 +3162,15 @@
    "plik": "realizacja/strona-internetowa-motorradcafediekurve-de/index.html",
    "slug": "/realizacja/strona-internetowa-motorradcafediekurve-de/",
    "breadcrumb": "motorradcafediekurve.de",
-   "title": "Strona internetowa motorradcafediekurve.de | MATEOREKLAMA",
-   "description": "Realizacja: niemieckojęzyczna strona kawiarni MotorradCafe Die Kurve. Karta dań, galeria, opinie i kontakt. Zobacz projekt.",
+   "title": "Niemiecka strona MotorradCafe Die Kurve | MATEOREKLAMA",
+   "description": "Strona po niemiecku dla kawiarni motocyklistów w Extertal. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "motorradcafediekurve.de",
-     "h1": "Strona internetowa motorradcafediekurve.de",
-     "lead": "Kawiarnia dla motocyklistów w Extertal w Niemczech, wersja niemiecka",
-     "h2": "Strona internetowa dla kawiarni po niemiecku",
+     "h1": "Niemiecka strona kawiarni Die Kurve",
+     "lead": "Strona po niemiecku dla kawiarni motocyklistów w Extertal.",
+     "h2": "Co sprawdza gość w trasie?",
      "meta": [
       [
        "Branża",
@@ -3124,9 +3186,8 @@
       ]
      ],
      "opis": [
-      "Strona internetowa dla kawiarni po niemiecku MotorradCafe Die Kurve powstała na WordPressie (BeTheme).",
-      "MotorradCafe Die Kurve to kawiarnia i bistro w Extertal, od 1995 roku miejsce spotkań motocyklistów. Goście przyjeżdżają na ciasta, domowe dania i na klimat całego miejsca.",
-      "Strona jest po niemiecku i robi to, czego oczekuje gość w trasie: pokazuje kartę, godziny otwarcia, galerię i opinie z Google. Całość utrzymano w ciepłych, brązowych barwach."
+      "MotorradCafe Die Kurve w Extertal to od 1995 roku miejsce spotkań motocyklistów, z ciastami i domowym jedzeniem.",
+      "Strona pokazuje kartę dań jako tekst, godziny otwarcia z zimową przerwą, galerię i opinie z Google."
      ],
      "zakres": [
       "Pełnoekranowe zdjęcie kawiarni z logo i przyciskiem Mehr lesen.",
@@ -3142,7 +3203,8 @@
       "r-motorradcafediekurve-de-m2",
       "r-motorradcafediekurve-de-m3"
      ],
-     "adres": "https://motorradcafediekurve.de/"
+     "adres": "https://motorradcafediekurve.de/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -3163,15 +3225,15 @@
    "plik": "realizacja/strona-internetowa-panratownik-pl/index.html",
    "slug": "/realizacja/strona-internetowa-panratownik-pl/",
    "breadcrumb": "panratownik.pl",
-   "title": "Strona internetowa panratownik.pl | MATEOREKLAMA",
-   "description": "Strona internetowa dla szkoleń z pierwszej pomocy Pan Ratownik z Łodzi: oferta dla firm, szkół i rodziców. Zobacz realizację MATEOREKLAMA.",
+   "title": "Strona szkoleń pierwszej pomocy, Łódź | MATEOREKLAMA",
+   "description": "Strona szkoleń z pierwszej pomocy dla firm, szkół i rodziców. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "panratownik.pl",
-     "h1": "Strona internetowa panratownik.pl",
-     "lead": "Szkolenia z pierwszej pomocy dla firm, szkół i rodziców",
-     "h2": "Strona internetowa dla szkoleń z pierwszej pomocy",
+     "h1": "Strona szkoleń Pan Ratownik",
+     "lead": "Strona szkoleń z pierwszej pomocy dla firm, szkół i rodziców.",
+     "h2": "Jak rozdzieliliśmy grupy odbiorców?",
      "meta": [
       [
        "Branża",
@@ -3187,9 +3249,8 @@
       ]
      ],
      "opis": [
-      "Strona internetowa dla szkoleń z pierwszej pomocy Pan Ratownik powstała na WordPressie (Elementor Pro).",
-      "Pan Ratownik prowadzi szkolenia z pierwszej pomocy. Uczą ratownicy medyczni, którzy na co dzień pracują w zespołach ratownictwa i na szpitalnych oddziałach ratunkowych. Szkolą pracowników firm, szkoły i przedszkola, rodziców oraz osoby prywatne.",
-      "Każda z tych grup szuka czegoś innego, więc strona musiała od pierwszego kliknięcia pokazać, że szkolenie jest dopasowane właśnie do niej, i ułatwić zamówienie."
+      "Pan Ratownik prowadzi szkolenia z pierwszej pomocy. Uczą ratownicy medyczni, którzy na co dzień pracują w zespołach ratownictwa i na SOR-ach.",
+      "Firmy, szkoły i przedszkola, rodzice oraz osoby prywatne mają osobne podstrony, bo każda z tych grup pyta o co innego."
      ],
      "zakres": [
       "Mocny, czerwony projekt kojarzący się z ratownictwem, ze zdjęciami ze szkoleń.",
@@ -3205,7 +3266,8 @@
       "r-panratownik-pl-m2",
       "r-panratownik-pl-m3"
      ],
-     "adres": "https://panratownik.pl/"
+     "adres": "https://panratownik.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -3226,15 +3288,15 @@
    "plik": "realizacja/strona-internetowa-polepodnamiotem-pl/index.html",
    "slug": "/realizacja/strona-internetowa-polepodnamiotem-pl/",
    "breadcrumb": "polepodnamiotem.pl",
-   "title": "Strona internetowa polepodnamiotem.pl | MATEOREKLAMA",
-   "description": "Strona internetowa dla miejsca na wesela i eventy w Łodzi: Pole pod Namiotem. Zobacz realizację MATEOREKLAMA na WordPressie.",
+   "title": "Strona miejsca na wesela w Łodzi | MATEOREKLAMA",
+   "description": "Strona miejsca na wesela i eventy w Łodzi. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA z Łodzi.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "polepodnamiotem.pl",
-     "h1": "Strona internetowa polepodnamiotem.pl",
-     "lead": "Namiot na wesela i eventy w Łodzi",
-     "h2": "Strona internetowa dla miejsca na wesela",
+     "h1": "Strona Pola pod Namiotem",
+     "lead": "Strona miejsca na wesela i eventy w Łodzi.",
+     "h2": "Czym to miejsce różni się od sali?",
      "meta": [
       [
        "Branża",
@@ -3250,9 +3312,8 @@
       ]
      ],
      "opis": [
-      "Strona internetowa dla miejsca na wesela Pole pod Namiotem powstała na WordPressie (Elementor Pro).",
-      "Pole pod Namiotem to miejsce na wesela, przyjęcia, komunie i eventy firmowe w Łodzi: elegancki namiot na około 250 gości, ponad hektar terenu i Plac pod Gwiazdami.",
-      "To nie jest klasyczna sala, więc strona musiała pokazać, czym to miejsce się wyróżnia, i to tak, żeby para młoda czy organizator eventu od razu poczuli klimat."
+      "Pole pod Namiotem to namiot na około 250 gości, ponad hektar terenu i Plac pod Gwiazdami. Odbywają się tam wesela, przyjęcia, komunie i imprezy firmowe.",
+      "Para młoda i organizator eventu widzą na zdjęciach namiot w dzień i po zmroku, a liczby podaliśmy wprost."
      ],
      "zakres": [
       "Spokojny, elegancki projekt z dużymi zdjęciami namiotu w dzień i po zmroku.",
@@ -3268,7 +3329,8 @@
       "r-polepodnamiotem-pl-m2",
       "r-polepodnamiotem-pl-m3"
      ],
-     "adres": "https://polepodnamiotem.pl/"
+     "adres": "https://polepodnamiotem.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -3289,15 +3351,15 @@
    "plik": "realizacja/strona-internetowa-puravida-com-pl/index.html",
    "slug": "/realizacja/strona-internetowa-puravida-com-pl/",
    "breadcrumb": "puravida.com.pl",
-   "title": "Strona internetowa puravida.com.pl | MATEOREKLAMA",
-   "description": "Strona internetowa dla biura podróży Pura Vida Social Club z Łodzi: wyjazdy grupowe, rejsy, podróże firmowe i blog.",
+   "title": "Strona biura podróży Pura Vida, Łódź | MATEOREKLAMA",
+   "description": "Strona łódzkiego biura z wyjazdami grupowymi, rejsami i podróżami firmowymi. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "puravida.com.pl",
-     "h1": "Strona internetowa puravida.com.pl",
-     "lead": "Biuro podróży z Łodzi: wyjazdy grupowe, rejsy i podróże firmowe",
-     "h2": "Strona internetowa dla biura podróży",
+     "h1": "Strona biura podróży Pura Vida",
+     "lead": "Strona łódzkiego biura z wyjazdami grupowymi, rejsami i podróżami firmowymi.",
+     "h2": "Jak dodaje się nowe wyjazdy?",
      "meta": [
       [
        "Branża",
@@ -3313,18 +3375,17 @@
       ]
      ],
      "opis": [
-      "Strona internetowa dla biura podróży Pura Vida Social Club powstała na WordPressie (Elementor Pro, WooCommerce).",
-      "Pura Vida Social Club organizuje wyjazdy grupowe z polskojęzycznym pilotem: wycieczki objazdowe, rejsy, podróże akademickie i wyjazdy firmowe typu incentive. W ofercie są też autorskie projekty.",
-      "Wyjazdów jest dużo i ciągle pojawiają się nowe terminy, więc strona musiała dać się łatwo uzupełniać. Przy tym miała wyglądać radośnie i zachęcać do podróży."
+      "Pura Vida Social Club organizuje wycieczki objazdowe, rejsy, podróże akademickie i wyjazdy firmowe z polskojęzycznym pilotem.",
+      "Terminów ciągle przybywa, więc każdy wyjazd ma swoją kartę z ceną, terminem, poziomem trudności i programem, którą biuro może dodać samo."
      ],
      "zakres": [
-      "Kolorowy, energiczny projekt: duże zdjęcia z podróży, żółte akcenty i barwne kafelki kategorii.",
-      "Lista najbliższych wyjazdów z cenami, terminami i krótkim opisem.",
-      "Karta wyjazdu z czasem trwania, poziomem trudności, terminem i programem.",
-      "Podstrony kategorii: wyjazdy premium, incentive, podróże akademickie i rejsy.",
-      "Formularz zapytania o wyjazd z terminem i liczbą osób.",
-      "Blog z opowieściami z podróży i poradnikiem o eSIM za granicą.",
-      "Liczby, opinie z Google i logotypy partnerów na stronie głównej."
+      "Duże zdjęcia z podróży i kolorowe kafelki kategorii.",
+      "Lista najbliższych wyjazdów z cenami i terminami.",
+      "Karta wyjazdu z czasem trwania, trudnością i programem.",
+      "Kategorie: wyjazdy premium, incentive, akademickie i rejsy.",
+      "Formularz zapytania z terminem i liczbą osób.",
+      "Blog, w tym poradnik o eSIM za granicą.",
+      "Opinie z Google i logotypy partnerów."
      ],
      "desk": "r-puravida-com-pl-d",
      "mob": [
@@ -3332,7 +3393,8 @@
       "r-puravida-com-pl-m2",
       "r-puravida-com-pl-m3"
      ],
-     "adres": "https://puravida.com.pl/"
+     "adres": "https://puravida.com.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -3353,15 +3415,15 @@
    "plik": "realizacja/strona-internetowa-rajskie-com-pl/index.html",
    "slug": "/realizacja/strona-internetowa-rajskie-com-pl/",
    "breadcrumb": "rajskie.com.pl",
-   "title": "Strona internetowa rajskie.com.pl | MATEOREKLAMA",
-   "description": "Strona internetowa dla restauracji Rajskie Manu w Łodzi: menu, lunche i oferta dla grup. Zobacz realizację MATEOREKLAMA na WordPressie.",
+   "title": "Strona restauracji Rajskie Manu, Łódź | MATEOREKLAMA",
+   "description": "Strona restauracji z kuchnią łódzką w Manufakturze. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA z Łodzi.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "rajskie.com.pl",
-     "h1": "Strona internetowa rajskie.com.pl",
-     "lead": "Restauracja z kuchnią łódzką w sercu Manufaktury",
-     "h2": "Strona internetowa dla restauracji",
+     "h1": "Strona restauracji Rajskie Manu",
+     "lead": "Strona restauracji z kuchnią łódzką w Manufakturze.",
+     "h2": "Co poprawiła nowa strona?",
      "meta": [
       [
        "Branża",
@@ -3381,17 +3443,16 @@
       ]
      ],
      "opis": [
-      "Strona internetowa dla restauracji Rajskie Manu powstała na WordPressie (Elementor Pro).",
-      "Rajskie Manu karmi bardzo różnych gości. Rano śniadania, w tygodniu lunche dla ludzi z okolicznych biur, w weekendy rodziny i turyści, a do tego zorganizowane grupy i przyjęcia okolicznościowe. Stara strona nie nadążała za tym wszystkim, a menu trudno było przeczytać na telefonie.",
-      "Klient chciał zostać przy domenie rajskie.com.pl , a przeprowadzka na nowy serwer miała przebiec tak, żeby goście nie trafili na wyłączoną stronę."
+      "Do Rajskie Manu przychodzą goście na śniadania, pracownicy okolicznych biur na lunch, rodziny, turyści i grupy. Na starej stronie trudno było przeczytać menu na telefonie.",
+      "Menu wpisaliśmy jako tekst, a ofertę dla grup zebraliśmy na jednej podstronie. Domena rajskie.com.pl została, a przeniesienie na nowy serwer przeszło bez wyłączania strony."
      ],
      "zakres": [
-      "Projekt w ciemnej, ciepłej tonacji: butelkowa zieleń, musztardowe akcenty i duże zdjęcia dań.",
-      "Osobne podstrony pod to, czego ludzie szukają: śniadania, lunche, menu, przyjęcia i obiady dla wycieczek.",
-      "Całą ofertę dla grup zebraliśmy na jednej podstronie, bez klikania po zakładkach.",
-      "Menu jako tekst, a nie zdjęcie karty. Czyta je Google, a na telefonie przewija się wygodnie.",
-      "Teksty pod wyszukiwarkę i najczęstsze pytania gości na stronie głównej.",
-      "Połączenie z innymi miejscami klienta: Polem pod Namiotem i food truckami Urban Party.",
+      "Ciemna, ciepła kolorystyka: butelkowa zieleń i musztardowe akcenty.",
+      "Podstrony: śniadania, lunche, menu, przyjęcia i obiady dla wycieczek.",
+      "Oferta dla grup na jednej podstronie.",
+      "Menu jako tekst, czytelny na telefonie i dla Google.",
+      "Teksty pod wyszukiwarkę i pytania gości na stronie głównej.",
+      "Linki do Pola pod Namiotem i Urban Party.",
       "Przeniesienie na nowy hosting z zachowaniem domeny."
      ],
      "desk": "r-rajskie-com-pl-d",
@@ -3400,7 +3461,8 @@
       "r-rajskie-com-pl-m2",
       "r-rajskie-com-pl-m3"
      ],
-     "adres": "https://rajskie.com.pl/"
+     "adres": "https://rajskie.com.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -3421,15 +3483,15 @@
    "plik": "realizacja/strona-internetowa-shubi-pl/index.html",
    "slug": "/realizacja/strona-internetowa-shubi-pl/",
    "breadcrumb": "shubi.pl",
-   "title": "Strona internetowa shubi.pl | MATEOREKLAMA",
-   "description": "Strona internetowa z kolumnami głośnikowymi SHUBI Custom Audio: ręczna robota, produkty i akcesoria. Zobacz realizację.",
+   "title": "Sklep z kolumnami SHUBI Custom Audio | MATEOREKLAMA",
+   "description": "Sklep z ręcznie robionymi kolumnami i meblami audio. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA z Łodzi.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "shubi.pl",
-     "h1": "Strona internetowa shubi.pl",
-     "lead": "Ręcznie robione kolumny i meble audio",
-     "h2": "Sklep internetowy z kolumnami głośnikowymi",
+     "h1": "Sklep z kolumnami SHUBI Custom Audio",
+     "lead": "Sklep z ręcznie robionymi kolumnami i meblami audio.",
+     "h2": "Co pokazuje sklep?",
      "meta": [
       [
        "Branża",
@@ -3445,9 +3507,8 @@
       ]
      ],
      "opis": [
-      "Sklep internetowy z kolumnami głośnikowymi SHUBI Custom Audio powstał na WordPressie (WooCommerce, BeTheme).",
-      "SHUBI robi ręcznie kolumny głośnikowe, obudowy sprzętu audio, standy i drobne meble audio/RTV, zarówno autorskie, jak i na zamówienie. Ma też własne obudowy do urządzeń marki McIntosh.",
-      "Strona miała pokazać rzemiosło i jakość wykonania, a przy tym sprzedawać gotowe produkty i akcesoria przez internet, także klientom z zagranicy."
+      "SHUBI z Rąbienia robi ręcznie kolumny, obudowy sprzętu audio, standy i małe meble RTV, w tym obudowy do urządzeń McIntosh.",
+      "Na stronie widać drewno i fornir z bliska, a gotowe produkty i akcesoria można kupić online, również z zagranicy."
      ],
      "zakres": [
       "Ciemny, elegancki projekt w klimacie retro, który podkreśla drewno i fornir.",
@@ -3463,7 +3524,8 @@
       "r-shubi-pl-m2",
       "r-shubi-pl-m3"
      ],
-     "adres": "https://shubi.pl/"
+     "adres": "https://shubi.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -3484,15 +3546,15 @@
    "plik": "realizacja/strona-internetowa-stacja-skoszewy-pl/index.html",
    "slug": "/realizacja/strona-internetowa-stacja-skoszewy-pl/",
    "breadcrumb": "stacja-skoszewy.pl",
-   "title": "Strona internetowa stacja-skoszewy.pl | MATEOREKLAMA",
-   "description": "Realizacja: strona onepage dla restauracji Stacja Skoszewy w Łodzi. Klimat miejsca, dojazd i kontakt na jednej stronie. Zobacz projekt.",
+   "title": "Strona restauracji Stacja Skoszewy | MATEOREKLAMA",
+   "description": "Jednostronicowa strona restauracji nad stawem w Starych Skoszewach. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "stacja-skoszewy.pl",
-     "h1": "Strona internetowa stacja-skoszewy.pl",
-     "lead": "Restauracja i siedlisko nad stawem w Parku Krajobrazowym Wzniesień Łódzkich",
-     "h2": "Strona onepage dla restauracji",
+     "h1": "Strona restauracji Stacja Skoszewy",
+     "lead": "Jednostronicowa strona restauracji nad stawem w Starych Skoszewach.",
+     "h2": "Jak trafić do restauracji?",
      "meta": [
       [
        "Branża",
@@ -3508,9 +3570,8 @@
       ]
      ],
      "opis": [
-      "Strona onepage dla restauracji Stacja Skoszewy powstała na WordPressie (BeTheme).",
-      "Stacja Skoszewy to restauracja, bar i siedlisko w Starych Skoszewach, w otoczeniu lasu i stawu. Goście przychodzą na obiad, odpoczynek nad wodą i z dziećmi na plac zabaw.",
-      "Strona ma pokazać atmosferę miejsca i szybko odpowiedzieć na pytanie, jak tu dojechać. Wszystko mieści się na jednej stronie, z kontaktem pod ręką."
+      "Stacja Skoszewy to restauracja, bar i siedlisko przy lesie i stawie. Goście przyjeżdżają na obiad, nad wodę i z dziećmi na plac zabaw.",
+      "Na jednej stronie są zdjęcia miejsca, dojazd pieszo, rowerem, autem i autobusem oraz kontakt."
      ],
      "zakres": [
       "Pełnoekranowe zdjęcie stawu i restauracji o zmroku na starcie.",
@@ -3524,7 +3585,8 @@
       "r-stacja-skoszewy-pl-m1",
       "r-stacja-skoszewy-pl-m2"
      ],
-     "adres": "https://stacja-skoszewy.pl/"
+     "adres": "https://stacja-skoszewy.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -3545,15 +3607,15 @@
    "plik": "realizacja/strona-internetowa-vdm-automation-com/index.html",
    "slug": "/realizacja/strona-internetowa-vdm-automation-com/",
    "breadcrumb": "vdm-automation.com",
-   "title": "Strona internetowa vdm-automation.com | MATEOREKLAMA",
-   "description": "Strona internetowa dla firmy automatyki przemysłowej VDM Automation z Bolesławca: rebranding, maszyny, usługi, wersje EN i DE.",
+   "title": "Strona automatyki przemysłowej VDM | MATEOREKLAMA",
+   "description": "Strona firmy automatyki przemysłowej z Bolesławca w dwóch językach. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "vdm-automation.com",
-     "h1": "Strona internetowa vdm-automation.com",
-     "lead": "Automatyka przemysłowa z Bolesławca, strona w dwóch językach",
-     "h2": "Strona internetowa dla firmy automatyki przemysłowej",
+     "h1": "Strona VDM Automation",
+     "lead": "Strona firmy automatyki przemysłowej z Bolesławca w dwóch językach.",
+     "h2": "Co przebudowaliśmy?",
      "meta": [
       [
        "Branża",
@@ -3569,13 +3631,12 @@
       ]
      ],
      "opis": [
-      "Strona internetowa dla firmy automatyki przemysłowej VDM Automation powstała na WordPressie (Elementor, Polylang).",
-      "VDM Automation z Bolesławca buduje i modernizuje maszyny do obsługi płytek PCB, a do tego robi modyfikacje oprogramowania, szafy sterownicze, części zamienne i serwis. Klient miał starą stronę, którą trzeba było odświeżyć i rozbudować o nowe podstrony.",
-      "Ważne było zachowanie kolorystyki marki oraz dotychczasowego pozycjonowania. Dlatego stare adresy przekierowaliśmy na nową stronę, a całość przygotowaliśmy w wersji angielskiej i niemieckiej."
+      "VDM Automation buduje i modernizuje maszyny do obsługi płytek PCB, zmienia oprogramowanie, robi szafy sterownicze i serwis.",
+      "Klient miał starą stronę. Odświeżyliśmy ją w kolorach marki i dodaliśmy nowe podstrony."
      ],
      "zakres": [
       "Rebranding strony z zachowaniem oryginalnej, niebieskiej kolorystyki marki.",
-      "Projekt graficzny w czystym, technicznym stylu, z dużymi zdjęciami maszyn.",
+      "Duże zdjęcia maszyn i prosty układ.",
       "Nowe podstrony: maszyny z opisem każdego typu, usługi, modyfikacje, kontrakty serwisowe, części zamienne i szafy sterownicze.",
       "Na stronie głównej pięć kroków współpracy, od analizy wymagań do uruchomienia i wsparcia.",
       "Dwie wersje językowe: angielska i niemiecka.",
@@ -3601,7 +3662,8 @@
        "r-vdm-automation-com-f4",
        "Strona vdm-automation.com, widok 4"
       ]
-     ]
+     ],
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -3622,15 +3684,15 @@
    "plik": "realizacja/strona-internetowa-vorster-pl/index.html",
    "slug": "/realizacja/strona-internetowa-vorster-pl/",
    "breadcrumb": "vorster.pl",
-   "title": "Strona internetowa vorster.pl | MATEOREKLAMA",
-   "description": "Strona internetowa dla producenta maszyn Vorster ze Zduńskiej Woli: budowa maszyn, obróbka CNC, wersja PL i EN. Zobacz realizację.",
+   "title": "Strona producenta maszyn Vorster | MATEOREKLAMA",
+   "description": "Strona producenta maszyn w wersji polskiej i angielskiej. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA.",
    "sekcje": [
     {
      "typ": "pd-case",
      "nazwa": "vorster.pl",
-     "h1": "Strona internetowa vorster.pl",
-     "lead": "Budowa maszyn, obróbka CNC i automatyka przemysłowa",
-     "h2": "Strona internetowa dla producenta maszyn",
+     "h1": "Strona producenta maszyn Vorster",
+     "lead": "Strona producenta maszyn w wersji polskiej i angielskiej.",
+     "h2": "Jak wygląda strona?",
      "meta": [
       [
        "Branża",
@@ -3646,12 +3708,11 @@
       ]
      ],
      "opis": [
-      "Strona internetowa dla producenta maszyn Vorster powstała na WordPressie (BeTheme).",
-      "Vorster projektuje i buduje maszyny na zamówienie oraz całe linie montażowe, a do tego zajmuje się obróbką CNC, automatyką i anodowaniem aluminium. Pracuje między innymi dla branży automotive.",
-      "Firma potrzebowała strony, która pokaże jej możliwości klientom z przemysłu, a jednocześnie pomoże w rekrutacji. Wszystko w dwóch językach: polskim i angielskim."
+      "Vorster projektuje i buduje maszyny na zamówienie i całe linie montażowe, robi obróbkę CNC, automatykę i anodowanie aluminium, m.in. dla branży automotive.",
+      "Strona pokazuje te możliwości klientom z przemysłu po polsku i angielsku, a w zakładce kariery pomaga w rekrutacji."
      ],
      "zakres": [
-      "Ciemny, techniczny projekt z żółtymi akcentami, dopasowany do charakteru firmy.",
+      "Ciemny projekt z żółtymi akcentami.",
       "Osobne podstrony usług: budowa maszyn, obróbka CNC, automatyka i anodowanie aluminium.",
       "Park maszynowy z opisem urządzeń, którymi dysponuje firma.",
       "Zakładka kariery z ofertą pracy dla nowych pracowników.",
@@ -3664,7 +3725,8 @@
       "r-vorster-pl-m2",
       "r-vorster-pl-m3"
      ],
-     "adres": "https://vorster.pl/"
+     "adres": "https://vorster.pl/",
+     "jasna": "dalsze"
     },
     {
      "typ": "wl-kontakt",
@@ -3685,13 +3747,13 @@
    "plik": "realizacje/index.html",
    "slug": "/realizacje/",
    "breadcrumb": "Realizacje",
-   "title": "Realizacje: strony, sklepy i reklamy z Łodzi | MATEOREKLAMA",
-   "description": "Zobacz wybrane realizacje MATEOREKLAMA: strony i sklepy internetowe oraz oklejenie witryny z szyldem. Każda z opisem prac i zdjęciami.",
+   "title": "Realizacje: strony i reklamy, Łódź | MATEOREKLAMA",
+   "description": "Realizacje MATEOREKLAMA z Łodzi: strony i sklepy internetowe oraz oklejona witryna z szyldem. Każdy projekt z opisem prac. Zobacz przykłady.",
    "sekcje": [
     {
      "typ": "pd-glowa",
      "h1": "Realizacje",
-     "lead": "Strony, sklepy i reklama na budynku. Kliknij projekt, żeby zobaczyć zakres prac i zrzuty."
+     "lead": "Strony i sklepy internetowe oraz reklama na budynku. Przy każdym projekcie opisaliśmy, co zrobiliśmy."
     },
     {
      "typ": "pd-portfolio",
@@ -3708,32 +3770,33 @@
       [
        "r-kliklab-pl-t",
        "kliklab.pl",
-       "Sklep internetowy kliklab.pl",
+       "Sklep internetowy dla Klik & Lab",
        "/realizacja/sklep-internetowy-kliklab-pl/",
        "Sklep internetowy · Usługi fotograficzne"
       ],
       [
        "r-urbanparty-pl-t",
        "urbanparty.pl",
-       "Sklep internetowy urbanparty.pl",
+       "Sklep z party boxami Urban Party",
        "/realizacja/sklep-internetowy-urbanparty-pl/",
        "Sklep internetowy · Catering i eventy"
       ],
       [
        "r-woodwik-pl-t",
        "woodwik.pl",
-       "Sklep internetowy woodwik.pl",
+       "Sklep z meblami ze sklejki WoodWik",
        "/realizacja/sklep-internetowy-woodwik-pl/",
        "Sklep internetowy · Meble ze sklejki"
       ],
       [
        "r-shubi-pl-t",
        "shubi.pl",
-       "Strona internetowa shubi.pl",
+       "Sklep z kolumnami SHUBI Custom Audio",
        "/realizacja/strona-internetowa-shubi-pl/",
        "Strona internetowa · Sprzęt audio"
       ]
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "pd-portfolio",
@@ -3743,70 +3806,70 @@
       [
        "r-alkazar-pl-t",
        "alkazar.pl",
-       "Strona internetowa alkazar.pl",
+       "Strona producenta okiennic Alkazar",
        "/realizacja/strona-internetowa-alkazar-pl/",
        "Strona internetowa · Okiennice aluminiowe"
       ],
       [
        "r-bireta-pl-t",
        "bireta.pl",
-       "Strona internetowa bireta.pl",
+       "Strona biura tłumaczeń Bireta",
        "/realizacja/strona-internetowa-bireta-pl/",
        "Strona internetowa · Tłumaczenia"
       ],
       [
        "r-damac-info-pl-t",
        "damac.info.pl",
-       "Strona internetowa damac.info.pl",
+       "Strona firmy budowlanej Damac",
        "/realizacja/strona-internetowa-damac-info-pl/",
        "Strona internetowa · Budownictwo i remonty"
       ],
       [
        "r-dobreopryski-pl-t",
        "dobreopryski.pl",
-       "Strona internetowa dobreopryski.pl",
+       "Strona firmy Dobre Opryski",
        "/realizacja/strona-internetowa-dobreopryski-pl/",
        "Strona internetowa · Dezynsekcja i deratyzacja"
       ],
       [
        "r-greggarden-pl-t",
        "greggarden.pl",
-       "Strona internetowa greggarden.pl",
+       "Strona firmy ogrodniczej Greg Garden",
        "/realizacja/strona-internetowa-greggarden-pl/",
        "Strona internetowa · Usługi ogrodnicze"
       ],
       [
        "r-meblujnawymiar-pl-t",
        "meblujnawymiar.pl",
-       "Strona internetowa meblujnawymiar.pl",
+       "Strona producenta mebli Studio Mebel",
        "/realizacja/strona-internetowa-meblujnawymiar-pl/",
        "Strona internetowa · Meble na wymiar"
       ],
       [
        "r-mediprotect-pl-t",
        "mediprotect.pl",
-       "Strona internetowa mediprotect.pl",
+       "Strona firmy Medi-Protect",
        "/realizacja/strona-internetowa-mediprotect-pl/",
        "Strona internetowa · Ratownictwo medyczne"
       ],
       [
        "r-panratownik-pl-t",
        "panratownik.pl",
-       "Strona internetowa panratownik.pl",
+       "Strona szkoleń Pan Ratownik",
        "/realizacja/strona-internetowa-panratownik-pl/",
        "Strona internetowa · Szkolenia z pierwszej pomocy"
       ],
       [
        "r-vdm-automation-com-t",
        "vdm-automation.com",
-       "Strona internetowa vdm-automation.com",
+       "Strona VDM Automation",
        "/realizacja/strona-internetowa-vdm-automation-com/",
        "Strona internetowa · Automatyka przemysłowa"
       ],
       [
        "r-vorster-pl-t",
        "vorster.pl",
-       "Strona internetowa vorster.pl",
+       "Strona producenta maszyn Vorster",
        "/realizacja/strona-internetowa-vorster-pl/",
        "Strona internetowa · Budowa maszyn"
       ]
@@ -3820,60 +3883,61 @@
       [
        "r-autoszkolazolka-pl-t",
        "autoszkolazolka.pl",
-       "Strona internetowa autoszkolazolka.pl",
+       "Strona szkoły jazdy Zolka",
        "/realizacja/strona-internetowa-autoszkolazolka-pl/",
        "Strona internetowa · Szkoła jazdy"
       ],
       [
        "r-drirenakopec-pl-t",
        "drirenakopec.pl",
-       "Strona internetowa drirenakopec.pl",
+       "Strona gabinetu dr Ireny Kopeć",
        "/realizacja/strona-internetowa-drirenakopec-pl/",
        "Strona internetowa · Stomatologia estetyczna"
       ],
       [
        "r-fizjopelmedic-pl-t",
        "fizjopelmedic.pl",
-       "Strona internetowa fizjopelmedic.pl",
+       "Strona gabinetu Fizjopelmedic",
        "/realizacja/strona-internetowa-fizjopelmedic-pl/",
        "Strona internetowa · Rehabilitacja"
       ],
       [
        "r-motorradcafediekurve-de-t",
        "motorradcafediekurve.de",
-       "Strona internetowa motorradcafediekurve.de",
+       "Niemiecka strona kawiarni Die Kurve",
        "/realizacja/strona-internetowa-motorradcafediekurve-de/",
        "Strona internetowa · Gastronomia"
       ],
       [
        "r-polepodnamiotem-pl-t",
        "polepodnamiotem.pl",
-       "Strona internetowa polepodnamiotem.pl",
+       "Strona Pola pod Namiotem",
        "/realizacja/strona-internetowa-polepodnamiotem-pl/",
        "Strona internetowa · Wesela i eventy"
       ],
       [
        "r-puravida-com-pl-t",
        "puravida.com.pl",
-       "Strona internetowa puravida.com.pl",
+       "Strona biura podróży Pura Vida",
        "/realizacja/strona-internetowa-puravida-com-pl/",
        "Strona internetowa · Turystyka"
       ],
       [
        "r-rajskie-com-pl-t",
        "rajskie.com.pl",
-       "Strona internetowa rajskie.com.pl",
+       "Strona restauracji Rajskie Manu",
        "/realizacja/strona-internetowa-rajskie-com-pl/",
        "Strona internetowa · Gastronomia"
       ],
       [
        "r-stacja-skoszewy-pl-t",
        "stacja-skoszewy.pl",
-       "Strona internetowa stacja-skoszewy.pl",
+       "Strona restauracji Stacja Skoszewy",
        "/realizacja/strona-internetowa-stacja-skoszewy-pl/",
        "Strona internetowa · Gastronomia"
       ]
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "wl-kontakt",

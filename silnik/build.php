@@ -72,7 +72,12 @@ foreach ($S['strony'] as $key => $p) {
     $pre = $preFonts;
     foreach ($p['sekcje'] as $i => $sk) {
         $fn = 's_' . str_replace('-', '_', $sk['typ']);
-        $body .= $fn($sk, $p) . "\n";
+        $h = $fn($sk, $p);
+        if (!empty($sk['jasna'])) {
+            // "dalsze": pierwsza <section> zostaje ciemna (leży pod nagłówkiem strony)
+            $n = 0; $h = preg_replace_callback('/<section class="/', function ($m) use (&$n, $sk) { return ($n++ === 0 && $sk['jasna'] === 'dalsze') ? $m[0] : '<section class="jasna '; }, $h);
+        }
+        $body .= $h . "\n";
         if ($i === 0 && !empty($sk['foto']) && in_array($sk['typ'], ['hero-foto', 'naglowek-pod', 'hero-przelacznik', 'wcz-hero', 'wcz-glowa', 'wl-hero'], true)) {
             $pre .= preload_hero($sk['foto'], ['wl-hero' => '(max-width: 960px) 165vw, 124vw', 'hero-foto' => '100vw', 'hero-przelacznik' => '(min-width: 900px) 700px, 100vw', 'wcz-hero' => '(min-width: 900px) 40vw, 100vw', 'wcz-glowa' => '(min-width: 900px) 52vw, 100vw'][$sk['typ']] ?? '(min-width: 900px) 760px, 100vw') . "\n  ";
         }

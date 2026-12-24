@@ -53,3 +53,14 @@ h1,h2,h3{font-stretch:125%}h3{font-size:1.375rem}ul{list-style:none;padding:0}
 .nav__tel{display:block}
 .stopka .sto{grid-template-columns:1fr 1fr}.stopka .sto>div:first-child,.stopka address{grid-column:1/-1}}
 @media(min-width:56.3125rem){.nav__tel{display:none}}
+
+/* Sekcje jasne na przemian z ciemnymi (flaga "jasna" w strona.json) */
+@layer tokens{.jasna{--scheme:light;--noc:oklch(97.2% .008 93);--sciana:oklch(93.6% .012 93);--panel:oklch(99.2% .004 93);--tekst-1:oklch(22% .012 264);--cichy:oklch(40% .018 264);--zgaszony:oklch(56% .018 264);--c-bg:var(--noc);--c-ink:var(--tekst-1);--c-ink-soft:var(--cichy);--c-dark:var(--sciana);--c-dark-ink:var(--tekst-1);--c-surface:var(--sciana);--c-line:oklch(83% .015 93);--c-focus:oklch(45% .1 75);--z-tusz:oklch(48% .1 72)}}
+section.jasna{color:var(--tekst-1);color-scheme:light}
+section.jasna{background-color:var(--noc)}
+section.jasna:is(.tb,.bl--sciana){background-color:var(--sciana)}
+.jasna :is(.fi-c td,.fo-t tbody th,.pf h3,.ce-c b,.cs-meta dt,.pk-t,.pf-st,.pf-bok .ik,.gw,.tabela thead th,.lk,.bl-l--n li::before,.fq summary:hover,.fq summary::after){color:var(--z-tusz)}
+.jasna .kolo{background:var(--tekst-1);color:var(--z)}
+.jasna :is(.szyba,.okno,.cs-ekr){box-shadow:0 0 0 2px var(--c-line),0 1.5rem 3rem oklch(40% .05 80/.16)}
+.jasna :is(.fi-c,.fq details[open]){box-shadow:inset 0 0 0 2px var(--z),0 1rem 2.5rem oklch(40% .05 80/.14)}
+.jasna .pk-s>.pk-on{box-shadow:inset 0 0 0 3px var(--z),0 1rem 2.5rem oklch(40% .05 80/.16)}
