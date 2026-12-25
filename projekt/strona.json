@@ -3821,23 +3821,9 @@
    "description": "Zobacz realizacje MATEOREKLAMA z Łodzi: podświetlane szyldy, kasetony, oklejone witryny, karty menu, strony i sklepy internetowe. 24 opisane projekty.",
    "sekcje": [
     {
-     "typ": "pd-slup",
+     "typ": "pd-folia",
      "h1": "Realizacje",
-     "lead": "Szyldy, druk i strony naszych klientów. Przewijaj dalej.",
-     "grupy": [
-      [
-       "ulica",
-       "Na ulicy"
-      ],
-      [
-       "papier",
-       "Na papierze"
-      ],
-      [
-       "www",
-       "W internecie"
-      ]
-     ],
+     "lead": "Szyldy, druk i strony naszych klientów. Przewijaj i odklejaj.",
      "lista": [
       {
        "foto": "s-food-art",
@@ -3845,7 +3831,8 @@
        "opis": "Podświetlane logo w restauracji",
        "kolor": "#7a4a2e",
        "grupa": "ulica",
-       "alt": "Podświetlane logo restauracji Food Art w miedzianej ramie"
+       "alt": "Podświetlane logo restauracji Food Art w miedzianej ramie",
+       "folia": ".5"
       },
       {
        "foto": "s-studio-figura",
@@ -3853,7 +3840,8 @@
        "opis": "Logo ze złotej pleksi",
        "kolor": "#d3a545",
        "grupa": "ulica",
-       "alt": "Złote logo Studio Figura z lustrzanej pleksi na ciemnej ścianie"
+       "alt": "Złote logo Studio Figura z lustrzanej pleksi na ciemnej ścianie",
+       "folia": ".48"
       },
       {
        "foto": "s-da-vella",
@@ -3869,7 +3857,9 @@
        "opis": "Projekt, wydruk i oklejenie witryny",
        "kolor": "#58b4dc",
        "grupa": "ulica",
-       "alt": "Witryna salonu Łódka Optyk Kids z kolorowymi zdjęciami dzieci w okularach"
+       "alt": "Witryna salonu Łódka Optyk Kids z kolorowymi zdjęciami dzieci w okularach",
+       "folia": ".72",
+       "tekst": "Witryna nowego salonu optycznego dla dzieci. Zrobiliśmy projekt, wydruk i oklejenie szyb."
       },
       {
        "foto": "s-kopec-kaseton",
@@ -3878,7 +3868,8 @@
        "kolor": "#56695a",
        "grupa": "ulica",
        "alt": "Świecący kaseton gabinetu dr Irena Kopeć po zmroku",
-       "link": "/realizacja/strona-internetowa-drirenakopec-pl/"
+       "link": "/realizacja/strona-internetowa-drirenakopec-pl/",
+       "tekst": "Kaseton na budynku gabinetu stomatologii estetycznej, świeci z obu stron. Zrobiliśmy też stronę internetową gabinetu."
       },
       {
        "foto": "s-multipartner",
@@ -3886,7 +3877,8 @@
        "opis": "Biały dibond, frezowane litery, LED",
        "kolor": "#2f4f94",
        "grupa": "ulica",
-       "alt": "Podświetlony kaseton Multipartner PZU nad oknem biura wieczorem"
+       "alt": "Podświetlony kaseton Multipartner PZU nad oknem biura wieczorem",
+       "tekst": "Kaseton z białego dibondu. Litery są frezowane, podklejone pleksi i podświetlone LED-ami, więc napis świeci po zmroku."
       },
       {
        "foto": "s-hair-studio",
@@ -3895,7 +3887,8 @@
        "kolor": "#d8d3cb",
        "grupa": "ulica",
        "alt": "Wejście do Hair Studio Anna Pawlak z czarnym szyldem i napisami na szybach",
-       "link": "/realizacja/szyld-i-witryna-hair-studio-anna-pawlak/"
+       "link": "/realizacja/szyld-i-witryna-hair-studio-anna-pawlak/",
+       "pelna": true
       },
       {
        "foto": "s-drugie-dno",
@@ -3912,7 +3905,8 @@
        "kolor": "#c8402f",
        "grupa": "ulica",
        "alt": "Oklejona witryna i szyld biura Taniej Auto",
-       "link": "/realizacja/oklejenie-witryny-biura-szyld-litery-3d/"
+       "link": "/realizacja/oklejenie-witryny-biura-szyld-litery-3d/",
+       "pelna": true
       },
       {
        "foto": "s-rajskie-menu",
@@ -3921,7 +3915,8 @@
        "kolor": "#2c5a3a",
        "grupa": "papier",
        "alt": "Karta menu Rajskie Manu na drewnianym stole",
-       "link": "/realizacja/strona-internetowa-rajskie-com-pl/"
+       "link": "/realizacja/strona-internetowa-rajskie-com-pl/",
+       "tekst": "Karta dań restauracji w Manufakturze: trzy kolumny, ikony przy działach i kod QR do wersji angielskiej."
       },
       {
        "foto": "s-zolka-voucher",
@@ -4129,7 +4124,8 @@
        "alt": "Strona główna Dobre Opryski",
        "link": "/realizacja/strona-internetowa-dobreopryski-pl/"
       }
-     ]
+     ],
+     "stol": "Przesuwaj i stuknij w pracę"
     },
     {
      "typ": "wl-kontakt",
@@ -4224,89 +4220,6 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
-     ]
-    }
-   ]
-  },
-  "propozycja-1": {
-   "plik": "propozycja-1/index.html",
-   "slug": "/propozycja-1/",
-   "breadcrumb": "Propozycja 1",
-   "title": "Propozycja 1: lista realizacji | MATEOREKLAMA",
-   "description": "Robocza propozycja numer 1 listy realizacji MATEOREKLAMA z Łodzi: szyldy, oklejone witryny, druk oraz strony i sklepy internetowe klientów.",
-   "sekcje": [
-    {
-     "typ": "pd-rwz",
-     "wariant": 1,
-     "lead": "Szyldy, druk i strony naszych klientów. Przewijaj dalej."
-    },
-    {
-     "typ": "wl-kontakt",
-     "h2": "Twoja firma może być następna",
-     "tekst": "Opisz, czego potrzebujesz, a przygotujemy wycenę.",
-     "link": [
-      "Kontakt",
-      "/kontakt/"
-     ]
-    }
-   ]
-  },
-  "propozycja-2": {
-   "plik": "propozycja-2/index.html",
-   "slug": "/propozycja-2/",
-   "breadcrumb": "Propozycja 2",
-   "title": "Propozycja 2: lista realizacji | MATEOREKLAMA",
-   "description": "Robocza propozycja numer 2 listy realizacji MATEOREKLAMA z Łodzi: szyldy, oklejone witryny, druk oraz strony i sklepy internetowe klientów.",
-   "sekcje": [
-    {
-     "typ": "pd-rwz",
-     "wariant": 2,
-     "lead": "Szyldy, druk i strony naszych klientów. Przewijaj i odklejaj.",
-     "wybor": [
-      "food-art",
-      "studio-figura",
-      "da-vella",
-      "lodka-kids",
-      "kopec-kaseton",
-      "multipartner",
-      "hair-studio",
-      "taniej-auto",
-      "rajskie-menu",
-      "rajskie-com-pl",
-      "woodwik-pl",
-      "drirenakopec-pl"
-     ]
-    },
-    {
-     "typ": "wl-kontakt",
-     "h2": "Twoja firma może być następna",
-     "tekst": "Opisz, czego potrzebujesz, a przygotujemy wycenę.",
-     "link": [
-      "Kontakt",
-      "/kontakt/"
-     ]
-    }
-   ]
-  },
-  "propozycja-3": {
-   "plik": "propozycja-3/index.html",
-   "slug": "/propozycja-3/",
-   "breadcrumb": "Propozycja 3",
-   "title": "Propozycja 3: lista realizacji | MATEOREKLAMA",
-   "description": "Robocza propozycja numer 3 listy realizacji MATEOREKLAMA z Łodzi: szyldy, oklejone witryny, druk oraz strony i sklepy internetowe klientów.",
-   "sekcje": [
-    {
-     "typ": "pd-rwz",
-     "wariant": 3,
-     "lead": "Przesuwaj palcem lub myszą."
-    },
-    {
-     "typ": "wl-kontakt",
-     "h2": "Twoja firma może być następna",
-     "tekst": "Opisz, czego potrzebujesz, a przygotujemy wycenę.",
-     "link": [
-      "Kontakt",
-      "/kontakt/"
      ]
     }
    ]
