@@ -136,7 +136,7 @@ Dodaj pola ze starego briefu: „Strony, które Ci się podobają” oraz „Kto
 
 **Siatki**: 5 kart w cenniku ułóż 3+2 na pełną szerokość (dwie ostatnie szersze) albo 5 w rzędzie, gdy tekst się mieści; 5 kroków w jednym rzędzie na komputerze; portfolio 3+3; paczki godzin na pełną szerokość.
 **Cennik**: pod hero pasek skrótów (Logo, Druk, Duży format i internet), na telefonie przewijany.
-**Zdjęcia** z `projekt/zdjecia/`: grafika: `g-rajskie-menu`, `g-rajskie-sniadania`, `g-zolka-voucher`; druk: obejrzyj `g-*` i użyj tylko tych, na których widać wydruk. Wolno użyć wyłącznie prac już potwierdzonych (lista w dzienniku `PROJEKT.md`). Gdy brakuje zdjęcia, grafika CSS/SVG, nie stock.
+**Zdjęcia** z `projekt/zdjecia/`: grafika: `g-studio-figura` (znak), `g-rajskie-menu`; druk: `g-zolka-voucher`, `g-rajskie-menu` (wydruki); montaż: `g-kopec-kaseton`, `g-food-art`, `g-lodka-kids`. `g-rajskie-sniadania` i `g-*-www` to zrzuty stron, nie druk. Wolno użyć wyłącznie prac już potwierdzonych (lista w dzienniku `PROJEKT.md`). Gdy brakuje zdjęcia, grafika CSS/SVG, nie stock.
 **Na dole każdej strony usługi**: „Zobacz też” z 2 pasującymi usługami.
 
 ## Etap 6. Treści ze starej strony, których brakuje
