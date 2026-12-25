@@ -2262,11 +2262,13 @@
    "description": "Okleiliśmy witrynę biura, zamontowaliśmy szyld z dibondu i logo 3D z pleksi. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
-     "typ": "pd-case",
+     "typ": "pd-strona",
      "nazwa": "Taniej Auto",
-     "h1": "Witryna i szyld dla Taniej Auto",
+     "h1": [
+      "Taniej Auto",
+      "oklejona witryna, szyld i logo 3D"
+     ],
      "lead": "Okleiliśmy witrynę biura, zamontowaliśmy szyld z dibondu i logo 3D z pleksi.",
-     "h2": "Co zrobiliśmy?",
      "meta": [
       [
        "Klient",
@@ -2298,7 +2300,14 @@
        "Logo i oklejenie biura Taniej Auto"
       ]
      ],
-     "jasna": "dalsze"
+     "uklad": "foto",
+     "kolor": "#c8402f",
+     "nastepny": "r-woodwik-pl",
+     "logo": {
+      "h2": "Logo 3D w biurze",
+      "tekst": "Przestrzenne logo z liter z pleksi dopełnia oklejoną witrynę i szyld."
+     },
+     "szer": 8
     },
     {
      "typ": "wl-kontakt",
@@ -2323,11 +2332,13 @@
    "description": "Sklep na WooCommerce z fotoksiążkami, kubkami z nadrukiem i zdjęciami do dokumentów. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "kliklab.pl",
-     "h1": "Sklep internetowy dla Klik & Lab",
+     "typ": "pd-strona",
+     "nazwa": "Klik & Lab",
+     "h1": [
+      "Klik & Lab",
+      "sklep fotograficzny"
+     ],
      "lead": "Sklep na WooCommerce z fotoksiążkami, kubkami z nadrukiem i zdjęciami do dokumentów.",
-     "h2": "Co potrafi sklep?",
      "meta": [
       [
        "Branża",
@@ -2361,7 +2372,22 @@
       "r-kliklab-pl-m3"
      ],
      "adres": "https://kliklab.pl/",
-     "jasna": "dalsze"
+     "uklad": "dol",
+     "kolor": "#e6cf4f",
+     "nastepny": "r-panratownik-pl",
+     "kadry": [
+      {
+       "y": 75,
+       "h2": "Kubki z własnym nadrukiem",
+       "tekst": "Gotowe wzory pokazują, co da się zamówić w sklepie."
+      },
+      {
+       "y": 100,
+       "h2": "Zdjęcia do dokumentów",
+       "tekst": "Usługi do dowodu i paszportu mają własną sekcję i podstrony."
+      }
+     ],
+     "szer": 5
     },
     {
      "typ": "wl-kontakt",
@@ -2386,11 +2412,13 @@
    "description": "Strona cateringu z Łodzi ze sklepem, w którym można zamówić party boxy z dostawą. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "urbanparty.pl",
-     "h1": "Sklep z party boxami Urban Party",
+     "typ": "pd-strona",
+     "nazwa": "Urban Party",
+     "h1": [
+      "Urban Party",
+      "sklep z cateringiem"
+     ],
      "lead": "Strona cateringu z Łodzi ze sklepem, w którym można zamówić party boxy z dostawą.",
-     "h2": "Co miała załatwić strona?",
      "meta": [
       [
        "Branża",
@@ -2424,7 +2452,22 @@
       "r-urbanparty-pl-m3"
      ],
      "adres": "https://urbanparty.pl/",
-     "jasna": "dalsze"
+     "uklad": "telefony",
+     "kolor": "#a9ddd3",
+     "nastepny": "r-shubi-pl",
+     "kadry": [
+      {
+       "y": 45,
+       "h2": "Jak działa catering",
+       "tekst": "Obok zdjęcia gotowych przekąsek opisaliśmy, jak wygląda współpraca."
+      },
+      {
+       "y": 75,
+       "h2": "Dlaczego warto zaufać",
+       "tekst": "W dalszej części strony są jasne kolory i dużo zdjęć jedzenia."
+      }
+     ],
+     "szer": 8
     },
     {
      "typ": "wl-kontakt",
@@ -2449,11 +2492,13 @@
    "description": "Sklep na WooCommerce z meblami ze sklejki dla dorosłych, dzieci i zwierząt. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "woodwik.pl",
-     "h1": "Sklep z meblami ze sklejki WoodWik",
+     "typ": "pd-strona",
+     "nazwa": "WoodWik",
+     "h1": [
+      "WoodWik",
+      "sklep z meblami ze sklejki"
+     ],
      "lead": "Sklep na WooCommerce z meblami ze sklejki dla dorosłych, dzieci i zwierząt.",
-     "h2": "Jak wygląda sklep?",
      "meta": [
       [
        "Branża",
@@ -2487,7 +2532,24 @@
       "r-woodwik-pl-m3"
      ],
      "adres": "https://woodwik.pl/",
-     "jasna": "dalsze"
+     "uklad": "dol",
+     "kolor": "#b98a5e",
+     "nastepny": "r-polepodnamiotem-pl",
+     "kadry": [
+      {
+       "y": 46,
+       "h2": "Bestsellery na stronie głównej",
+       "tekst": "Meble z cenami i przyciskiem koszyka są zaraz pod pierwszym zdjęciem.",
+       "s": true
+      },
+      {
+       "y": 81,
+       "h2": "Sklejka i bezpieczeństwo dzieci",
+       "tekst": "Osobna sekcja opowiada o naturalnej sklejce, z której powstają meble.",
+       "s": true
+      }
+     ],
+     "szer": 12
     },
     {
      "typ": "wl-kontakt",
@@ -2512,11 +2574,13 @@
    "description": "Strona producenta okiennic aluminiowych z Łyszkowic w czterech językach. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "alkazar.pl",
-     "h1": "Strona producenta okiennic Alkazar",
+     "typ": "pd-strona",
+     "nazwa": "Alkazar",
+     "h1": [
+      "Alkazar",
+      "strona producenta okiennic"
+     ],
      "lead": "Strona producenta okiennic aluminiowych z Łyszkowic w czterech językach.",
-     "h2": "Co się zmieniło?",
      "meta": [
       [
        "Branża",
@@ -2544,25 +2608,23 @@
       "Formularz zapytania o projekt i kontakt na każdej podstronie."
      ],
      "adres": "https://alkazar.pl/",
-     "zdjecia": [
-      [
-       "r-alkazar-pl-f1",
-       "Strona alkazar.pl, widok 1"
-      ],
-      [
-       "r-alkazar-pl-f2",
-       "Strona alkazar.pl, widok 2"
-      ],
-      [
-       "r-alkazar-pl-f3",
-       "Strona alkazar.pl, widok 3"
-      ],
-      [
-       "r-alkazar-pl-f4",
-       "Strona alkazar.pl, widok 4"
-      ]
+     "uklad": "telefony",
+     "kolor": "#df7c3c",
+     "nastepny": "r-bireta-pl",
+     "kadry": [
+      {
+       "y": 100,
+       "h2": "Skróty pod pierwszym ekranem",
+       "tekst": "Cztery karty prowadzą między innymi do konsultacji, wyceny i realizacji."
+      }
      ],
-     "jasna": "dalsze"
+     "desk": "r-alkazar-pl-f1",
+     "mob": [
+      "r-alkazar-pl-f2",
+      "r-alkazar-pl-f3",
+      "r-alkazar-pl-f4"
+     ],
+     "szer": 10
     },
     {
      "typ": "wl-kontakt",
@@ -2587,11 +2649,13 @@
    "description": "Jednostronicowa strona szkoły jazdy kategorii B. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA z Łodzi.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "autoszkolazolka.pl",
-     "h1": "Strona szkoły jazdy Zolka",
+     "typ": "pd-strona",
+     "nazwa": "Auto Szkoła Zolka",
+     "h1": [
+      "Auto Szkoła Zolka",
+      "strona szkoły jazdy"
+     ],
      "lead": "Jednostronicowa strona szkoły jazdy kategorii B.",
-     "h2": "Dlaczego jedna strona?",
      "meta": [
       [
        "Branża",
@@ -2625,7 +2689,22 @@
       "r-autoszkolazolka-pl-m3"
      ],
      "adres": "https://autoszkolazolka.pl/",
-     "jasna": "dalsze"
+     "uklad": "telefony",
+     "kolor": "#8fbbe6",
+     "nastepny": "r-damac-info-pl",
+     "kadry": [
+      {
+       "y": 45,
+       "h2": "Dlaczego warto zaufać",
+       "tekst": "Obok ilustracji widać opis szkoły i rok 2015."
+      },
+      {
+       "y": 100,
+       "h2": "Czytelny cennik kursów",
+       "tekst": "Trzy kolumny pokazują kursy i jazdy doszkalające z cenami."
+      }
+     ],
+     "szer": 8
     },
     {
      "typ": "wl-kontakt",
@@ -2650,11 +2729,13 @@
    "description": "Strona warszawskiego biura tłumaczeń w trzech językach. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "bireta.pl",
-     "h1": "Strona biura tłumaczeń Bireta",
+     "typ": "pd-strona",
+     "nazwa": "Bireta",
+     "h1": [
+      "Bireta",
+      "strona biura tłumaczeń"
+     ],
      "lead": "Strona warszawskiego biura tłumaczeń w trzech językach.",
-     "h2": "Jak uporządkowaliśmy ofertę?",
      "meta": [
       [
        "Branża",
@@ -2683,25 +2764,23 @@
       "Wersje językowe: polska, angielska i niemiecka."
      ],
      "adres": "https://bireta.pl/",
-     "zdjecia": [
-      [
-       "r-bireta-pl-f1",
-       "Strona bireta.pl, widok 1"
-      ],
-      [
-       "r-bireta-pl-f2",
-       "Strona bireta.pl, widok 2"
-      ],
-      [
-       "r-bireta-pl-f3",
-       "Strona bireta.pl, widok 3"
-      ],
-      [
-       "r-bireta-pl-f4",
-       "Strona bireta.pl, widok 4"
-      ]
+     "uklad": "bok",
+     "kolor": "#1c6a66",
+     "nastepny": "r-puravida-com-pl",
+     "kadry": [
+      {
+       "y": 100,
+       "h2": "Klienci i opis biura",
+       "tekst": "Pod pierwszym ekranem są logotypy klientów i informacja, czym zajmuje się biuro."
+      }
      ],
-     "jasna": "dalsze"
+     "desk": "r-bireta-pl-f1",
+     "mob": [
+      "r-bireta-pl-f2",
+      "r-bireta-pl-f3",
+      "r-bireta-pl-f4"
+     ],
+     "szer": 8
     },
     {
      "typ": "wl-kontakt",
@@ -2726,11 +2805,13 @@
    "description": "Strona firmy budowlano-remontowej, która działa od 1991 roku. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "damac.info.pl",
-     "h1": "Strona firmy budowlanej Damac",
+     "typ": "pd-strona",
+     "nazwa": "Damac",
+     "h1": [
+      "Damac",
+      "strona firmy budowlanej"
+     ],
      "lead": "Strona firmy budowlano-remontowej, która działa od 1991 roku.",
-     "h2": "Co znajduje się na stronie?",
      "meta": [
       [
        "Branża",
@@ -2760,11 +2841,25 @@
      "desk": "r-damac-info-pl-d",
      "mob": [
       "r-damac-info-pl-m1",
-      "r-damac-info-pl-m2",
-      "r-damac-info-pl-m3"
+      "r-damac-info-pl-m2"
      ],
      "adres": "https://damac.info.pl/",
-     "jasna": "dalsze"
+     "uklad": "bok",
+     "kolor": "#c4453a",
+     "nastepny": "r-dobreopryski-pl",
+     "kadry": [
+      {
+       "y": 50,
+       "h2": "Zakres prac na kaflach",
+       "tekst": "Budowa domów, remonty i instalacje mają własne pola z ikonami."
+      },
+      {
+       "y": 100,
+       "h2": "Nadzory i meble",
+       "tekst": "Dalsze usługi prowadzą do opisu firmy i jej zespołu."
+      }
+     ],
+     "szer": 9
     },
     {
      "typ": "wl-kontakt",
@@ -2789,11 +2884,13 @@
    "description": "Strona łódzkiej firmy od dezynsekcji, deratyzacji i dezynfekcji. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. MATEOREKLAMA.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "dobreopryski.pl",
-     "h1": "Strona firmy Dobre Opryski",
+     "typ": "pd-strona",
+     "nazwa": "Dobre Opryski",
+     "h1": [
+      "Dobre Opryski",
+      "strona firmy dezynsekcyjnej"
+     ],
      "lead": "Strona łódzkiej firmy od dezynsekcji, deratyzacji i dezynfekcji.",
-     "h2": "Czego szuka klient takiej firmy?",
      "meta": [
       [
        "Branża",
@@ -2827,7 +2924,22 @@
       "r-dobreopryski-pl-m3"
      ],
      "adres": "https://dobreopryski.pl/",
-     "jasna": "dalsze"
+     "uklad": "telefony",
+     "kolor": "#8d9db0",
+     "nastepny": "r-taniej-auto",
+     "kadry": [
+      {
+       "y": 45,
+       "h2": "Doświadczenie w skrócie",
+       "tekst": "W jednym miejscu są: ponad 10 lat pracy, używane środki i bezpieczeństwo."
+      },
+      {
+       "y": 85,
+       "h2": "Zdjęcia z pracy",
+       "tekst": "Na zdjęciach widać, jak wyglądają zabiegi."
+      }
+     ],
+     "szer": 10
     },
     {
      "typ": "wl-kontakt",
@@ -2944,11 +3056,13 @@
    "description": "Strona gabinetu rehabilitacji i fizjoterapii w Łodzi. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA z Łodzi.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "fizjopelmedic.pl",
-     "h1": "Strona gabinetu Fizjopelmedic",
-     "lead": "Strona gabinetu rehabilitacji i fizjoterapii w Łodzi.",
-     "h2": "Jak pacjent znajduje zabieg?",
+     "typ": "pd-strona",
+     "nazwa": "Fizjopelmedic",
+     "h1": [
+      "Fizjopelmedic",
+      "strona gabinetu rehabilitacji"
+     ],
+     "lead": "Zabiegi w działach z własnymi podstronami, cennik i przycisk wizyty w menu.",
      "meta": [
       [
        "Branża",
@@ -2982,7 +3096,17 @@
       "r-fizjopelmedic-pl-m3"
      ],
      "adres": "https://fizjopelmedic.pl/",
-     "jasna": "dalsze"
+     "uklad": "bok",
+     "kolor": "#4f93a0",
+     "nastepny": "r-meblujnawymiar-pl",
+     "kadry": [
+      {
+       "y": 55,
+       "h2": "Gabinet w kilku zdaniach",
+       "tekst": "Opis gabinetu, misja i przycisk umówienia wizyty są w jednym miejscu."
+      }
+     ],
+     "szer": 17
     },
     {
      "typ": "wl-kontakt",
@@ -3007,11 +3131,13 @@
    "description": "Strona firmy, która zakłada i pielęgnuje ogrody w województwie łódzkim. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "greggarden.pl",
-     "h1": "Strona firmy ogrodniczej Greg Garden",
+     "typ": "pd-strona",
+     "nazwa": "Greg Garden",
+     "h1": [
+      "Greg Garden",
+      "strona firmy ogrodniczej"
+     ],
      "lead": "Strona firmy, która zakłada i pielęgnuje ogrody w województwie łódzkim.",
-     "h2": "Co jest na stronie najważniejsze?",
      "meta": [
       [
        "Branża",
@@ -3044,7 +3170,22 @@
       "r-greggarden-pl-m3"
      ],
      "adres": "https://greggarden.pl/",
-     "jasna": "dalsze"
+     "uklad": "dol",
+     "kolor": "#6f9b45",
+     "nastepny": "r-vorster-pl",
+     "kadry": [
+      {
+       "y": 50,
+       "h2": "Od projektu po pielęgnację",
+       "tekst": "Przy krótkim opisie firmy są zdjęcia prawdziwych ogrodów."
+      },
+      {
+       "y": 100,
+       "h2": "Oferta na zdjęciach",
+       "tekst": "Pielęgnacja ogrodów, porządkowanie zieleni, kwiaty i krzewy mają osobne kafle."
+      }
+     ],
+     "szer": 9
     },
     {
      "typ": "wl-kontakt",
@@ -3069,11 +3210,13 @@
    "description": "Strona producenta mebli na wymiar z galerią gotowych zabudów. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "meblujnawymiar.pl",
-     "h1": "Strona producenta mebli Studio Mebel",
-     "lead": "Strona producenta mebli na wymiar z galerią gotowych zabudów.",
-     "h2": "Co chce zobaczyć klient?",
+     "typ": "pd-strona",
+     "nazwa": "Studio Mebel",
+     "h1": [
+      "Studio Mebel",
+      "strona producenta mebli na wymiar"
+     ],
+     "lead": "Galeria gotowych zabudów i oferta w kafelkach, od kuchni po szafy.",
      "meta": [
       [
        "Branża",
@@ -3107,7 +3250,22 @@
       "r-meblujnawymiar-pl-m3"
      ],
      "adres": "https://meblujnawymiar.pl/",
-     "jasna": "dalsze"
+     "uklad": "dol",
+     "kolor": "#9a5f3d",
+     "nastepny": "r-vdm-automation-com",
+     "kadry": [
+      {
+       "y": 45,
+       "h2": "Hasło i pierwsze zdjęcia",
+       "tekst": "Pod pierwszym ekranem zaczyna się opowieść o meblach na wymiar."
+      },
+      {
+       "y": 90,
+       "h2": "Atuty w kafelkach",
+       "tekst": "Zdjęcia z warsztatu i gotowych wnętrz tworzą prostą mozaikę."
+      }
+     ],
+     "szer": 8
     },
     {
      "typ": "wl-kontakt",
@@ -3132,11 +3290,13 @@
    "description": "Strona firmy od zabezpieczeń medycznych imprez, transportu sanitarnego i szkoleń. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "mediprotect.pl",
-     "h1": "Strona firmy Medi-Protect",
+     "typ": "pd-strona",
+     "nazwa": "Medi-Protect",
+     "h1": [
+      "Medi-Protect",
+      "strona firmy ratownictwa medycznego"
+     ],
      "lead": "Strona firmy od zabezpieczeń medycznych imprez, transportu sanitarnego i szkoleń.",
-     "h2": "Jak pokazaliśmy doświadczenie firmy?",
      "meta": [
       [
        "Branża",
@@ -3170,7 +3330,23 @@
       "r-mediprotect-pl-m3"
      ],
      "adres": "https://mediprotect.pl/",
-     "jasna": "dalsze"
+     "uklad": "telefony",
+     "kolor": "#a3262b",
+     "nastepny": "r-greggarden-pl",
+     "kadry": [
+      {
+       "y": 51,
+       "h2": "Klienci na stronie głównej",
+       "tekst": "Pasek z logotypami dużych klientów jest tuż pod pierwszym ekranem.",
+       "s": true
+      },
+      {
+       "y": 95,
+       "h2": "Usługi w osobnych kafelkach",
+       "tekst": "Zabezpieczenia, transport i szkolenia mają własne kafelki ze zdjęciami."
+      }
+     ],
+     "szer": 10
     },
     {
      "typ": "wl-kontakt",
@@ -3195,11 +3371,13 @@
    "description": "Strona po niemiecku dla kawiarni motocyklistów w Extertal. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "motorradcafediekurve.de",
-     "h1": "Niemiecka strona kawiarni Die Kurve",
+     "typ": "pd-strona",
+     "nazwa": "MotorradCafe Die Kurve",
+     "h1": [
+      "MotorradCafe Die Kurve",
+      "niemiecka strona kawiarni"
+     ],
      "lead": "Strona po niemiecku dla kawiarni motocyklistów w Extertal.",
-     "h2": "Co sprawdza gość w trasie?",
      "meta": [
       [
        "Branża",
@@ -3233,7 +3411,22 @@
       "r-motorradcafediekurve-de-m3"
      ],
      "adres": "https://motorradcafediekurve.de/",
-     "jasna": "dalsze"
+     "uklad": "dol",
+     "kolor": "#b98c3e",
+     "nastepny": "r-autoszkolazolka-pl",
+     "kadry": [
+      {
+       "y": 45,
+       "h2": "Willkommen i historia",
+       "tekst": "Zdjęcie budynku i historia miejsca od 1995 roku stoją obok siebie."
+      },
+      {
+       "y": 80,
+       "h2": "Karta dań i ciast",
+       "tekst": "Dwa zdjęcia prowadzą do dań głównych i domowych ciast."
+      }
+     ],
+     "szer": 17
     },
     {
      "typ": "wl-kontakt",
@@ -3258,11 +3451,13 @@
    "description": "Strona szkoleń z pierwszej pomocy dla firm, szkół i rodziców. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "panratownik.pl",
-     "h1": "Strona szkoleń Pan Ratownik",
+     "typ": "pd-strona",
+     "nazwa": "Pan Ratownik",
+     "h1": [
+      "Pan Ratownik",
+      "strona szkoleń pierwszej pomocy"
+     ],
      "lead": "Strona szkoleń z pierwszej pomocy dla firm, szkół i rodziców.",
-     "h2": "Jak rozdzieliliśmy grupy odbiorców?",
      "meta": [
       [
        "Branża",
@@ -3296,7 +3491,22 @@
       "r-panratownik-pl-m3"
      ],
      "adres": "https://panratownik.pl/",
-     "jasna": "dalsze"
+     "uklad": "telefony",
+     "kolor": "#c93a34",
+     "nastepny": "r-fizjopelmedic-pl",
+     "kadry": [
+      {
+       "y": 50,
+       "h2": "Oferta dla firm",
+       "tekst": "O szkoleniach piszemy krótko, obok zdjęcia ratowników."
+      },
+      {
+       "y": 100,
+       "h2": "Osobno dla każdej grupy",
+       "tekst": "Firmy i szkoły mają własne karty prowadzące do szczegółów."
+      }
+     ],
+     "szer": 12
     },
     {
      "typ": "wl-kontakt",
@@ -3321,11 +3531,13 @@
    "description": "Strona miejsca na wesela i eventy w Łodzi. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA z Łodzi.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "polepodnamiotem.pl",
-     "h1": "Strona Pola pod Namiotem",
-     "lead": "Strona miejsca na wesela i eventy w Łodzi.",
-     "h2": "Czym to miejsce różni się od sali?",
+     "typ": "pd-strona",
+     "nazwa": "Pole pod Namiotem",
+     "h1": [
+      "Pole pod Namiotem",
+      "strona miejsca na wesela i eventy"
+     ],
+     "lead": "Osobne podstrony dla wesel, przyjęć, komunii i eventów firmowych, do tego galeria i pytania.",
      "meta": [
       [
        "Branża",
@@ -3359,7 +3571,23 @@
       "r-polepodnamiotem-pl-m3"
      ],
      "adres": "https://polepodnamiotem.pl/",
-     "jasna": "dalsze"
+     "uklad": "bok",
+     "kolor": "#d9c8ac",
+     "nastepny": "r-mediprotect-pl",
+     "kadry": [
+      {
+       "y": 47,
+       "h2": "Namiot w dzień",
+       "tekst": "Krótkiemu opisowi miejsca towarzyszą duże zdjęcia nakrytych stołów.",
+       "s": true
+      },
+      {
+       "y": 95,
+       "h2": "Najważniejsze liczby",
+       "tekst": "Powierzchnia namiotu, teren i liczba gości są podane wprost."
+      }
+     ],
+     "szer": 13
     },
     {
      "typ": "wl-kontakt",
@@ -3384,11 +3612,13 @@
    "description": "Strona łódzkiego biura z wyjazdami grupowymi, rejsami i podróżami firmowymi. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "puravida.com.pl",
-     "h1": "Strona biura podróży Pura Vida",
+     "typ": "pd-strona",
+     "nazwa": "Pura Vida",
+     "h1": [
+      "Pura Vida",
+      "strona biura podróży"
+     ],
      "lead": "Strona łódzkiego biura z wyjazdami grupowymi, rejsami i podróżami firmowymi.",
-     "h2": "Jak dodaje się nowe wyjazdy?",
      "meta": [
       [
        "Branża",
@@ -3423,7 +3653,22 @@
       "r-puravida-com-pl-m3"
      ],
      "adres": "https://puravida.com.pl/",
-     "jasna": "dalsze"
+     "uklad": "dol",
+     "kolor": "#d58a5a",
+     "nastepny": "r-urbanparty-pl",
+     "kadry": [
+      {
+       "y": 55,
+       "h2": "Zaproszenie do wyjazdu",
+       "tekst": "Biuro przedstawia się obok zdjęcia z podróży."
+      },
+      {
+       "y": 100,
+       "h2": "Najbliższe wyjazdy",
+       "tekst": "Każdy wyjazd ma kartę ze zdjęciem, terminem i ceną."
+      }
+     ],
+     "szer": 6
     },
     {
      "typ": "wl-kontakt",
@@ -3557,11 +3802,13 @@
    "description": "Sklep z ręcznie robionymi kolumnami i meblami audio. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA z Łodzi.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "shubi.pl",
-     "h1": "Sklep z kolumnami SHUBI Custom Audio",
+     "typ": "pd-strona",
+     "nazwa": "SHUBI Custom Audio",
+     "h1": [
+      "SHUBI Custom Audio",
+      "sklep z kolumnami"
+     ],
      "lead": "Sklep z ręcznie robionymi kolumnami i meblami audio.",
-     "h2": "Co pokazuje sklep?",
      "meta": [
       [
        "Branża",
@@ -3595,7 +3842,17 @@
       "r-shubi-pl-m3"
      ],
      "adres": "https://shubi.pl/",
-     "jasna": "dalsze"
+     "uklad": "bok",
+     "kolor": "#c8a03c",
+     "nastepny": "r-kliklab-pl",
+     "kadry": [
+      {
+       "y": 60,
+       "h2": "Ręczna robota z bliska",
+       "tekst": "Na ciemnym tle dobrze widać drewno i pracę w warsztacie."
+      }
+     ],
+     "szer": 10
     },
     {
      "typ": "wl-kontakt",
@@ -3620,11 +3877,13 @@
    "description": "Jednostronicowa strona restauracji nad stawem w Starych Skoszewach. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "stacja-skoszewy.pl",
-     "h1": "Strona restauracji Stacja Skoszewy",
+     "typ": "pd-strona",
+     "nazwa": "Stacja Skoszewy",
+     "h1": [
+      "Stacja Skoszewy",
+      "strona restauracji nad stawem"
+     ],
      "lead": "Jednostronicowa strona restauracji nad stawem w Starych Skoszewach.",
-     "h2": "Jak trafić do restauracji?",
      "meta": [
       [
        "Branża",
@@ -3656,7 +3915,22 @@
       "r-stacja-skoszewy-pl-m2"
      ],
      "adres": "https://stacja-skoszewy.pl/",
-     "jasna": "dalsze"
+     "uklad": "bok",
+     "kolor": "#3f6b4a",
+     "nastepny": "r-motorradcafediekurve-de",
+     "kadry": [
+      {
+       "y": 55,
+       "h2": "O miejscu w kilku zdaniach",
+       "tekst": "Krótki opis i przycisk kontaktu są zaraz pod zdjęciem stawu."
+      },
+      {
+       "y": 80,
+       "h2": "Jak do nas trafić",
+       "tekst": "Obok zdjęć okolicy opisaliśmy dojazd pieszo, rowerem, autem i autobusem."
+      }
+     ],
+     "szer": 13
     },
     {
      "typ": "wl-kontakt",
@@ -3681,11 +3955,13 @@
    "description": "Strona firmy automatyki przemysłowej z Bolesławca w dwóch językach. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "vdm-automation.com",
-     "h1": "Strona VDM Automation",
+     "typ": "pd-strona",
+     "nazwa": "VDM Automation",
+     "h1": [
+      "VDM Automation",
+      "strona firmy z automatyką przemysłową"
+     ],
      "lead": "Strona firmy automatyki przemysłowej z Bolesławca w dwóch językach.",
-     "h2": "Co przebudowaliśmy?",
      "meta": [
       [
        "Branża",
@@ -3715,25 +3991,23 @@
       "Opieka nad stroną po wdrożeniu."
      ],
      "adres": "https://vdm-automation.com/",
-     "zdjecia": [
-      [
-       "r-vdm-automation-com-f1",
-       "Strona vdm-automation.com, widok 1"
-      ],
-      [
-       "r-vdm-automation-com-f2",
-       "Strona vdm-automation.com, widok 2"
-      ],
-      [
-       "r-vdm-automation-com-f3",
-       "Strona vdm-automation.com, widok 3"
-      ],
-      [
-       "r-vdm-automation-com-f4",
-       "Strona vdm-automation.com, widok 4"
-      ]
+     "uklad": "telefony",
+     "kolor": "#2f62a0",
+     "nastepny": "r-stacja-skoszewy-pl",
+     "kadry": [
+      {
+       "y": 100,
+       "h2": "Kim jest firma",
+       "tekst": "Obok zdjęcia maszyny firma przedstawia się po angielsku."
+      }
      ],
-     "jasna": "dalsze"
+     "desk": "r-vdm-automation-com-f1",
+     "mob": [
+      "r-vdm-automation-com-f2",
+      "r-vdm-automation-com-f3",
+      "r-vdm-automation-com-f4"
+     ],
+     "szer": 15
     },
     {
      "typ": "wl-kontakt",
@@ -3758,11 +4032,13 @@
    "description": "Strona producenta maszyn w wersji polskiej i angielskiej. Zobacz zdjęcia i zakres prac. Agencja MATEOREKLAMA z Łodzi, od 2009 roku. Realizacja MATEOREKLAMA.",
    "sekcje": [
     {
-     "typ": "pd-case",
-     "nazwa": "vorster.pl",
-     "h1": "Strona producenta maszyn Vorster",
-     "lead": "Strona producenta maszyn w wersji polskiej i angielskiej.",
-     "h2": "Jak wygląda strona?",
+     "typ": "pd-strona",
+     "nazwa": "Vorster",
+     "h1": [
+      "Vorster",
+      "strona producenta maszyn"
+     ],
+     "lead": "Usługi, park maszynowy i zakładka kariery, po polsku i angielsku.",
      "meta": [
       [
        "Branża",
@@ -3796,7 +4072,22 @@
       "r-vorster-pl-m3"
      ],
      "adres": "https://vorster.pl/",
-     "jasna": "dalsze"
+     "uklad": "bok",
+     "kolor": "#e0bd33",
+     "nastepny": "r-alkazar-pl",
+     "kadry": [
+      {
+       "y": 55,
+       "h2": "Czym zajmuje się firma",
+       "tekst": "Przy zdjęciu urządzenia opisane jest projektowanie i budowa maszyn."
+      },
+      {
+       "y": 100,
+       "h2": "Oferta ze zdjęciami maszyn",
+       "tekst": "Z tego miejsca klient przechodzi do budowy maszyn i obróbki CNC."
+      }
+     ],
+     "szer": 9
     },
     {
      "typ": "wl-kontakt",

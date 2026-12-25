@@ -24,6 +24,11 @@ function ikona(string $nazwa, string $cls = 'ik', ?string $styl = null): string 
     if (!isset($zb[$styl][$nazwa])) throw new RuntimeException("Brak ikony Phosphor „{$nazwa}” w stylu $styl");
     return '<svg class="' . $cls . '" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false">' . $zb[$styl][$nazwa] . '</svg>';
 }
+// Jasny (j) czy ciemny (c) tekst na kolorze klienta.
+function fol_tusz(string $hex): string {
+    $l = 0; foreach ([[1, .2126], [3, .7152], [5, .0722]] as [$o, $w]) { $c = hexdec(substr($hex, $o, 2)) / 255; $l += $w * ($c <= .03928 ? $c / 12.92 : (($c + .055) / 1.055) ** 2.4); }
+    return ($l + .05) / .055 > 1.03 / ($l + .05) ? 'c' : 'j';
+}
 function ik(?string $nazwa, string $cls = 'ik'): string { return $nazwa ? ikona($nazwa, $cls) : ''; }
 function nowrap(string $s): string { return '<span class="nowrap">' . str_replace(' ', "\u{00A0}", e($s)) . '</span>'; }
 function cena(int|string $n): string { return is_int($n) ? 'od ' . $n . ' zł' : e($n); }

@@ -2,10 +2,6 @@
 // Realizacje: folia zrywana przewijaniem (WebGL, 3 prace), pod nią stół ze wszystkimi pracami i karta pracy (25.12.2026).
 // Bez JS i przy ograniczonym ruchu: siatka plakatów. Dane karty biorą się ze stron projektów w strona.json.
 function fol_url(string $n): string { global $IMG; return '/assets/img/' . $n . '-' . max($IMG[$n]['ws']) . '.webp'; }
-function fol_tusz(string $hex): string {
-    $l = 0; foreach ([[1, .2126], [3, .7152], [5, .0722]] as [$o, $w]) { $c = hexdec(substr($hex, $o, 2)) / 255; $l += $w * ($c <= .03928 ? $c / 12.92 : (($c + .055) / 1.055) ** 2.4); }
-    return ($l + .05) / .055 > 1.03 / ($l + .05) ? 'c' : 'j';
-}
 function s_pd_folia(array $d, array $p): string {
     global $S, $IMG; $wg = []; foreach ($S['strony'] as $x) $wg[$x['slug']] = $x['sekcje'][0];
     $l = '';
@@ -19,7 +15,10 @@ function s_pd_folia(array $d, array $p): string {
             if (!empty($c['adres'])) $karta['adres'] = $c['adres'];
         }
         if (!empty($f['tekst'])) $karta['opis'] = $f['tekst'];
-        if ($f['grupa'] === 'www' && isset($IMG["r-$k-d"])) { $karta['strona'] = fol_url("r-$k-d"); if (isset($IMG["r-$k-m1"])) $karta['tel'] = fol_url("r-$k-m1"); }
+        // Zrzuty karty: z sekcji projektu (desk, mob), a dla prac bez takich pól po nazwach plików.
+        $proj = empty($f['link']) ? [] : ($wg[$f['link']] ?? []);
+        $desk = $proj['desk'] ?? "r-$k-d"; $mob = $proj['mob'][0] ?? "r-$k-m1";
+        if ($f['grupa'] === 'www' && isset($IMG[$desk])) { $karta['strona'] = fol_url($desk); if (isset($IMG[$mob])) $karta['tel'] = fol_url($mob); }
         $in = pic($f['foto'], $f['alt'], '(max-width: 50rem) 60vw, 24rem') . '<span class="fl-p"><b>' . e($f['nazwa']) . '</b> <span>' . e($f['opis']) . '</span></span>';
         $l .= '<li data-kolor="' . $f['kolor'] . '" data-tusz="' . fol_tusz($f['kolor']) . '"' . (isset($f['folia']) ? ' data-folia="' . $f['folia'] . '"' : '') . ' data-karta="' . e(json_encode($karta, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)) . '">' . (empty($f['link']) ? '<div class="fl-k">' . $in . '</div>' : '<a class="fl-k" href="' . $f['link'] . '">' . $in . '</a>') . '</li>';
     }

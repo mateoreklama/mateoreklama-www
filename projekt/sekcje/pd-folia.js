@@ -130,10 +130,11 @@ void main(){
     const o = el('div', 'kp-o', dlg), alt = d.e.querySelector('img').alt; let ob;
     if (d.strona) {
       ob = el('div', 'kp-m', o); ob.tabIndex = 0; ob.setAttribute('role', 'region'); ob.setAttribute('aria-label', 'Podgląd strony ' + d.n + ', można przewijać'); const im = el('img', '', ob); im.alt = alt; im.src = d.strona;
+      im.onload = () => { if (im.offsetHeight < ob.clientHeight - 4) ob.style.top = `calc(100% - ${im.offsetHeight}px)`; };
       // strona sama pokazuje się od góry do dołu, dopóki ktoś jej nie dotknie
       let stop = false, t1 = 0, poz = 0; for (const z of ['wheel', 'pointerdown', 'keydown']) ob.addEventListener(z, () => { stop = true; }, { passive: true });
       const jedz = q => { if (stop || !dlg.open || !ob.isConnected) return; if (t1) { poz += (q - t1) * .045; ob.scrollTop = poz; } t1 = q; if (poz < ob.scrollHeight - ob.clientHeight) requestAnimationFrame(jedz); }; setTimeout(() => requestAnimationFrame(jedz), 1300);
-      if (d.tel) { const e = el('div', 'kp-e', o), i = el('img', '', e); i.alt = ''; i.onload = () => { const r = i.offsetHeight - e.clientHeight; if (r > 10) pan.push(i.animate([{ transform: 'none' }, { transform: `translateY(${-r}px)` }], { duration: r * 26, delay: 1600, fill: 'both', easing: 'linear', direction: 'alternate', iterations: Infinity })); }; i.src = d.tel; e.animate([{ transform: 'translateY(60%)', opacity: 0 }, {}], { duration: 700, delay: 260, easing: EZ, fill: 'backwards' }); }
+      if (d.tel) { const e = el('div', 'kp-e', o), i = el('img', '', e); i.alt = ''; i.onload = () => { if (i.naturalWidth / i.naturalHeight > .55) e.style.aspectRatio = `${i.naturalWidth} / ${i.naturalHeight}`; const r = i.offsetHeight - e.clientHeight; if (r > 10) pan.push(i.animate([{ transform: 'none' }, { transform: `translateY(${-r}px)` }], { duration: r * 26, delay: 1600, fill: 'both', easing: 'linear', direction: 'alternate', iterations: Infinity })); }; i.src = d.tel; e.animate([{ transform: 'translateY(60%)', opacity: 0 }, {}], { duration: 700, delay: 260, easing: EZ, fill: 'backwards' }); }
     } else { ob = el('img', 'kp-f', o); ob.alt = alt; ob.src = d.foto; }
     const c = el('div', 'kp-c' + (d.meta ? '' : ' kp-c--k'), dlg); el('h2', '', c, d.n); el('p', 'kp-d', c, d.o); if (d.opis) el('p', 'kp-op', c, d.opis);
     if (d.meta) { const l = el('dl', '', c); for (const [a, b] of d.meta) { const q = el('div', '', l); el('dt', '', q, a); el('dd', '', q, b); } }
