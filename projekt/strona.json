@@ -4227,6 +4227,89 @@
      ]
     }
    ]
+  },
+  "propozycja-1": {
+   "plik": "propozycja-1/index.html",
+   "slug": "/propozycja-1/",
+   "breadcrumb": "Propozycja 1",
+   "title": "Propozycja 1: lista realizacji | MATEOREKLAMA",
+   "description": "Robocza propozycja numer 1 listy realizacji MATEOREKLAMA z Łodzi: szyldy, oklejone witryny, druk oraz strony i sklepy internetowe klientów.",
+   "sekcje": [
+    {
+     "typ": "pd-rwz",
+     "wariant": 1,
+     "lead": "Szyldy, druk i strony naszych klientów. Przewijaj dalej."
+    },
+    {
+     "typ": "wl-kontakt",
+     "h2": "Twoja firma może być następna",
+     "tekst": "Opisz, czego potrzebujesz, a przygotujemy wycenę.",
+     "link": [
+      "Kontakt",
+      "/kontakt/"
+     ]
+    }
+   ]
+  },
+  "propozycja-2": {
+   "plik": "propozycja-2/index.html",
+   "slug": "/propozycja-2/",
+   "breadcrumb": "Propozycja 2",
+   "title": "Propozycja 2: lista realizacji | MATEOREKLAMA",
+   "description": "Robocza propozycja numer 2 listy realizacji MATEOREKLAMA z Łodzi: szyldy, oklejone witryny, druk oraz strony i sklepy internetowe klientów.",
+   "sekcje": [
+    {
+     "typ": "pd-rwz",
+     "wariant": 2,
+     "lead": "Szyldy, druk i strony naszych klientów. Przewijaj i odklejaj.",
+     "wybor": [
+      "food-art",
+      "studio-figura",
+      "da-vella",
+      "lodka-kids",
+      "kopec-kaseton",
+      "multipartner",
+      "hair-studio",
+      "taniej-auto",
+      "rajskie-menu",
+      "rajskie-com-pl",
+      "woodwik-pl",
+      "drirenakopec-pl"
+     ]
+    },
+    {
+     "typ": "wl-kontakt",
+     "h2": "Twoja firma może być następna",
+     "tekst": "Opisz, czego potrzebujesz, a przygotujemy wycenę.",
+     "link": [
+      "Kontakt",
+      "/kontakt/"
+     ]
+    }
+   ]
+  },
+  "propozycja-3": {
+   "plik": "propozycja-3/index.html",
+   "slug": "/propozycja-3/",
+   "breadcrumb": "Propozycja 3",
+   "title": "Propozycja 3: lista realizacji | MATEOREKLAMA",
+   "description": "Robocza propozycja numer 3 listy realizacji MATEOREKLAMA z Łodzi: szyldy, oklejone witryny, druk oraz strony i sklepy internetowe klientów.",
+   "sekcje": [
+    {
+     "typ": "pd-rwz",
+     "wariant": 3,
+     "lead": "Przesuwaj palcem lub myszą."
+    },
+    {
+     "typ": "wl-kontakt",
+     "h2": "Twoja firma może być następna",
+     "tekst": "Opisz, czego potrzebujesz, a przygotujemy wycenę.",
+     "link": [
+      "Kontakt",
+      "/kontakt/"
+     ]
+    }
+   ]
   }
  }
 }
