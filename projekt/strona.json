@@ -3821,235 +3821,314 @@
    "description": "Zobacz realizacje MATEOREKLAMA z Łodzi: podświetlane szyldy, kasetony, oklejone witryny, karty menu, strony i sklepy internetowe. 24 opisane projekty.",
    "sekcje": [
     {
-     "typ": "pd-galeria",
+     "typ": "pd-slup",
      "h1": "Realizacje",
-     "mur": [
+     "lead": "Szyldy, druk i strony naszych klientów. Przewijaj dalej.",
+     "grupy": [
+      [
+       "ulica",
+       "Na ulicy"
+      ],
+      [
+       "papier",
+       "Na papierze"
+      ],
+      [
+       "www",
+       "W internecie"
+      ]
+     ],
+     "lista": [
       {
-       "foto": "g-studio-figura",
-       "nazwa": "Studio Figura",
-       "opis": "Logo ze złotej pleksi",
-       "alt": "Złote logo Studio Figura z lustrzanej pleksi na ciemnej ścianie",
-       "w": "x"
-      },
-      {
-       "foto": "g-food-art",
+       "foto": "s-food-art",
        "nazwa": "Food Art",
        "opis": "Podświetlane logo w restauracji",
-       "alt": "Podświetlane logo restauracji Food Art w miedzianej ramie",
-       "w": "x"
+       "kolor": "#7a4a2e",
+       "grupa": "ulica",
+       "alt": "Podświetlane logo restauracji Food Art w miedzianej ramie"
       },
       {
-       "foto": "g-da-vella",
+       "foto": "s-studio-figura",
+       "nazwa": "Studio Figura",
+       "opis": "Logo ze złotej pleksi",
+       "kolor": "#d3a545",
+       "grupa": "ulica",
+       "alt": "Złote logo Studio Figura z lustrzanej pleksi na ciemnej ścianie"
+      },
+      {
+       "foto": "s-da-vella",
        "nazwa": "da Vella",
        "opis": "Kaseton z frezowanym napisem",
-       "alt": "Czarny kaseton z frezowanym napisem da Vella",
-       "w": "x"
-      }
-     ],
-     "grupy": [
-      {
-       "h2": "Na ulicy",
-       "tekst": "Szyldy, kasetony i witryny. Projektujemy, drukujemy i montujemy.",
-       "lista": [
-        {
-         "foto": "g-lodka-kids",
-         "nazwa": "Łódka Optyk Kids",
-         "opis": "Projekt, wydruk i oklejenie witryny",
-         "alt": "Witryna salonu Łódka Optyk Kids z kolorowymi zdjęciami dzieci w okularach",
-         "w": "duzy"
-        },
-        {
-         "foto": "g-kopec-kaseton",
-         "nazwa": "dr Irena Kopeć",
-         "opis": "Dwustronny kaseton LED",
-         "alt": "Świecący kaseton gabinetu dr Irena Kopeć po zmroku",
-         "w": "sredni",
-         "link": "/realizacja/strona-internetowa-drirenakopec-pl/"
-        },
-        {
-         "foto": "g-multipartner",
-         "nazwa": "Multipartner PZU",
-         "opis": "Kaseton z białego dibondu, frezowane litery i LED",
-         "alt": "Podświetlony kaseton Multipartner PZU nad oknem biura wieczorem",
-         "w": "maly"
-        },
-        {
-         "foto": "g-hair-studio",
-         "nazwa": "Hair Studio Anna Pawlak",
-         "opis": "Logo, szyld i oklejone szyby",
-         "alt": "Wejście do Hair Studio Anna Pawlak z czarnym szyldem i napisami na szybach",
-         "w": "maly",
-         "link": "/realizacja/szyld-i-witryna-hair-studio-anna-pawlak/"
-        },
-        {
-         "foto": "g-drugie-dno",
-         "nazwa": "Drugie Dno",
-         "opis": "Dwustronny kaseton z pleksi",
-         "alt": "Czarny kaseton Drugie Dno z uchwytami do montażu na ścianie",
-         "w": "maly"
-        }
-       ]
+       "kolor": "#8c2a22",
+       "grupa": "ulica",
+       "alt": "Czarny kaseton z frezowanym napisem da Vella"
       },
       {
-       "h2": "Na papierze",
-       "tekst": "Karty menu, vouchery, ulotki i wizytówki, od projektu do druku.",
-       "lista": [
-        {
-         "foto": "g-rajskie-menu",
-         "nazwa": "Rajskie Manu",
-         "opis": "Projekt i druk karty menu",
-         "alt": "Karta menu Rajskie Manu na drewnianym stole",
-         "w": "duzy",
-         "link": "/realizacja/strona-internetowa-rajskie-com-pl/"
-        },
-        {
-         "foto": "g-zolka-voucher",
-         "nazwa": "Auto Szkoła Zolka",
-         "opis": "Voucher na kurs prawa jazdy",
-         "alt": "Niebieskie vouchery Auto Szkoły Zolka",
-         "w": "sredni"
-        }
-       ]
+       "foto": "s-lodka-kids",
+       "nazwa": "Łódka Optyk Kids",
+       "opis": "Projekt, wydruk i oklejenie witryny",
+       "kolor": "#58b4dc",
+       "grupa": "ulica",
+       "alt": "Witryna salonu Łódka Optyk Kids z kolorowymi zdjęciami dzieci w okularach"
+      },
+      {
+       "foto": "s-kopec-kaseton",
+       "nazwa": "dr Irena Kopeć",
+       "opis": "Dwustronny kaseton LED",
+       "kolor": "#56695a",
+       "grupa": "ulica",
+       "alt": "Świecący kaseton gabinetu dr Irena Kopeć po zmroku",
+       "link": "/realizacja/strona-internetowa-drirenakopec-pl/"
+      },
+      {
+       "foto": "s-multipartner",
+       "nazwa": "Multipartner PZU",
+       "opis": "Biały dibond, frezowane litery, LED",
+       "kolor": "#2f4f94",
+       "grupa": "ulica",
+       "alt": "Podświetlony kaseton Multipartner PZU nad oknem biura wieczorem"
+      },
+      {
+       "foto": "s-hair-studio",
+       "nazwa": "Hair Studio Anna Pawlak",
+       "opis": "Logo, szyld i oklejone szyby",
+       "kolor": "#d8d3cb",
+       "grupa": "ulica",
+       "alt": "Wejście do Hair Studio Anna Pawlak z czarnym szyldem i napisami na szybach",
+       "link": "/realizacja/szyld-i-witryna-hair-studio-anna-pawlak/"
+      },
+      {
+       "foto": "s-drugie-dno",
+       "nazwa": "Drugie Dno",
+       "opis": "Dwustronny kaseton z pleksi",
+       "kolor": "#a8765a",
+       "grupa": "ulica",
+       "alt": "Czarny kaseton Drugie Dno z uchwytami do montażu na ścianie"
+      },
+      {
+       "foto": "s-taniej-auto",
+       "nazwa": "Taniej Auto",
+       "opis": "Oklejona witryna, szyld i logo 3D",
+       "kolor": "#c8402f",
+       "grupa": "ulica",
+       "alt": "Oklejona witryna i szyld biura Taniej Auto",
+       "link": "/realizacja/oklejenie-witryny-biura-szyld-litery-3d/"
+      },
+      {
+       "foto": "s-rajskie-menu",
+       "nazwa": "Rajskie Manu",
+       "opis": "Projekt i druk karty menu",
+       "kolor": "#2c5a3a",
+       "grupa": "papier",
+       "alt": "Karta menu Rajskie Manu na drewnianym stole",
+       "link": "/realizacja/strona-internetowa-rajskie-com-pl/"
+      },
+      {
+       "foto": "s-zolka-voucher",
+       "nazwa": "Auto Szkoła Zolka",
+       "opis": "Voucher na kurs prawa jazdy",
+       "kolor": "#1f6fa8",
+       "grupa": "papier",
+       "alt": "Niebieskie vouchery Auto Szkoły Zolka"
+      },
+      {
+       "foto": "s-rajskie-com-pl",
+       "nazwa": "Rajskie Manu",
+       "opis": "Strona restauracji",
+       "kolor": "#c99a45",
+       "grupa": "www",
+       "alt": "Strona główna Rajskie Manu",
+       "link": "/realizacja/strona-internetowa-rajskie-com-pl/"
+      },
+      {
+       "foto": "s-woodwik-pl",
+       "nazwa": "WoodWik",
+       "opis": "Sklep z meblami ze sklejki",
+       "kolor": "#b98a5e",
+       "grupa": "www",
+       "alt": "Strona główna WoodWik",
+       "link": "/realizacja/sklep-internetowy-woodwik-pl/"
+      },
+      {
+       "foto": "s-drirenakopec-pl",
+       "nazwa": "dr Irena Kopeć",
+       "opis": "Strona gabinetu",
+       "kolor": "#a9b8a8",
+       "grupa": "www",
+       "alt": "Strona główna dr Irena Kopeć",
+       "link": "/realizacja/strona-internetowa-drirenakopec-pl/"
+      },
+      {
+       "foto": "s-polepodnamiotem-pl",
+       "nazwa": "Pole pod Namiotem",
+       "opis": "Strona miejsca na wesela",
+       "kolor": "#d9c8ac",
+       "grupa": "www",
+       "alt": "Strona główna Pole pod Namiotem",
+       "link": "/realizacja/strona-internetowa-polepodnamiotem-pl/"
+      },
+      {
+       "foto": "s-mediprotect-pl",
+       "nazwa": "Medi-Protect",
+       "opis": "Strona ratownictwa medycznego",
+       "kolor": "#a3262b",
+       "grupa": "www",
+       "alt": "Strona główna Medi-Protect",
+       "link": "/realizacja/strona-internetowa-mediprotect-pl/"
+      },
+      {
+       "foto": "s-greggarden-pl",
+       "nazwa": "Greg Garden",
+       "opis": "Strona firmy ogrodniczej",
+       "kolor": "#6f9b45",
+       "grupa": "www",
+       "alt": "Strona główna Greg Garden",
+       "link": "/realizacja/strona-internetowa-greggarden-pl/"
+      },
+      {
+       "foto": "s-vorster-pl",
+       "nazwa": "Vorster",
+       "opis": "Strona producenta maszyn",
+       "kolor": "#e0bd33",
+       "grupa": "www",
+       "alt": "Strona główna Vorster",
+       "link": "/realizacja/strona-internetowa-vorster-pl/"
+      },
+      {
+       "foto": "s-alkazar-pl",
+       "nazwa": "Alkazar",
+       "opis": "Strona producenta okiennic",
+       "kolor": "#df7c3c",
+       "grupa": "www",
+       "alt": "Strona główna Alkazar",
+       "link": "/realizacja/strona-internetowa-alkazar-pl/"
+      },
+      {
+       "foto": "s-bireta-pl",
+       "nazwa": "Bireta",
+       "opis": "Strona biura tłumaczeń",
+       "kolor": "#1c6a66",
+       "grupa": "www",
+       "alt": "Strona główna Bireta",
+       "link": "/realizacja/strona-internetowa-bireta-pl/"
+      },
+      {
+       "foto": "s-puravida-com-pl",
+       "nazwa": "Pura Vida",
+       "opis": "Strona biura podróży",
+       "kolor": "#d58a5a",
+       "grupa": "www",
+       "alt": "Strona główna Pura Vida",
+       "link": "/realizacja/strona-internetowa-puravida-com-pl/"
+      },
+      {
+       "foto": "s-urbanparty-pl",
+       "nazwa": "Urban Party",
+       "opis": "Sklep z cateringiem",
+       "kolor": "#a9ddd3",
+       "grupa": "www",
+       "alt": "Strona główna Urban Party",
+       "link": "/realizacja/sklep-internetowy-urbanparty-pl/"
+      },
+      {
+       "foto": "s-shubi-pl",
+       "nazwa": "SHUBI Custom Audio",
+       "opis": "Sklep z kolumnami",
+       "kolor": "#c8a03c",
+       "grupa": "www",
+       "alt": "Strona główna SHUBI Custom Audio",
+       "link": "/realizacja/strona-internetowa-shubi-pl/"
+      },
+      {
+       "foto": "s-kliklab-pl",
+       "nazwa": "Klik & Lab",
+       "opis": "Sklep fotograficzny",
+       "kolor": "#e6cf4f",
+       "grupa": "www",
+       "alt": "Strona główna Klik & Lab",
+       "link": "/realizacja/sklep-internetowy-kliklab-pl/"
+      },
+      {
+       "foto": "s-panratownik-pl",
+       "nazwa": "Pan Ratownik",
+       "opis": "Strona szkoleń pierwszej pomocy",
+       "kolor": "#c93a34",
+       "grupa": "www",
+       "alt": "Strona główna Pan Ratownik",
+       "link": "/realizacja/strona-internetowa-panratownik-pl/"
+      },
+      {
+       "foto": "s-fizjopelmedic-pl",
+       "nazwa": "Fizjopelmedic",
+       "opis": "Strona gabinetu rehabilitacji",
+       "kolor": "#4f93a0",
+       "grupa": "www",
+       "alt": "Strona główna Fizjopelmedic",
+       "link": "/realizacja/strona-internetowa-fizjopelmedic-pl/"
+      },
+      {
+       "foto": "s-meblujnawymiar-pl",
+       "nazwa": "Studio Mebel",
+       "opis": "Strona producenta mebli",
+       "kolor": "#9a5f3d",
+       "grupa": "www",
+       "alt": "Strona główna Studio Mebel",
+       "link": "/realizacja/strona-internetowa-meblujnawymiar-pl/"
+      },
+      {
+       "foto": "s-vdm-automation-com",
+       "nazwa": "VDM Automation",
+       "opis": "Strona automatyki przemysłowej",
+       "kolor": "#2f62a0",
+       "grupa": "www",
+       "alt": "Strona główna VDM Automation",
+       "link": "/realizacja/strona-internetowa-vdm-automation-com/"
+      },
+      {
+       "foto": "s-stacja-skoszewy-pl",
+       "nazwa": "Stacja Skoszewy",
+       "opis": "Strona restauracji nad stawem",
+       "kolor": "#3f6b4a",
+       "grupa": "www",
+       "alt": "Strona główna Stacja Skoszewy",
+       "link": "/realizacja/strona-internetowa-stacja-skoszewy-pl/"
+      },
+      {
+       "foto": "s-motorradcafediekurve-de",
+       "nazwa": "MotorradCafe Die Kurve",
+       "opis": "Strona kawiarni po niemiecku",
+       "kolor": "#b98c3e",
+       "grupa": "www",
+       "alt": "Strona główna MotorradCafe Die Kurve",
+       "link": "/realizacja/strona-internetowa-motorradcafediekurve-de/"
+      },
+      {
+       "foto": "s-autoszkolazolka-pl",
+       "nazwa": "Auto Szkoła Zolka",
+       "opis": "Strona szkoły jazdy",
+       "kolor": "#8fbbe6",
+       "grupa": "www",
+       "alt": "Strona główna Auto Szkoła Zolka",
+       "link": "/realizacja/strona-internetowa-autoszkolazolka-pl/"
+      },
+      {
+       "foto": "s-damac-info-pl",
+       "nazwa": "Damac",
+       "opis": "Strona firmy budowlanej",
+       "kolor": "#c4453a",
+       "grupa": "www",
+       "alt": "Strona główna Damac",
+       "link": "/realizacja/strona-internetowa-damac-info-pl/"
+      },
+      {
+       "foto": "s-dobreopryski-pl",
+       "nazwa": "Dobre Opryski",
+       "opis": "Strona firmy dezynsekcyjnej",
+       "kolor": "#8d9db0",
+       "grupa": "www",
+       "alt": "Strona główna Dobre Opryski",
+       "link": "/realizacja/strona-internetowa-dobreopryski-pl/"
       }
-     ],
-     "sciana": {
-      "h2": "W internecie",
-      "tekst": "Strony i sklepy, które działają. Każdą możesz otworzyć i sprawdzić.",
-      "zrzuty": [
-       "r-woodwik-pl-d",
-       "r-greggarden-pl-d",
-       "g-rajskie-dlugi",
-       "r-puravida-com-pl-d",
-       "r-drirenakopec-pl-d",
-       "r-urbanparty-pl-d",
-       "r-polepodnamiotem-pl-d",
-       "r-vorster-pl-d",
-       "r-mediprotect-pl-d",
-       "r-motorradcafediekurve-de-d"
-      ]
-     },
-     "spis_h2": "Wszystkie projekty z opisem",
-     "spis": [
-      [
-       "Rajskie Manu",
-       "Strona restauracji",
-       "/realizacja/strona-internetowa-rajskie-com-pl/"
-      ],
-      [
-       "dr Irena Kopeć",
-       "Strona i kaseton",
-       "/realizacja/strona-internetowa-drirenakopec-pl/"
-      ],
-      [
-       "Hair Studio Anna Pawlak",
-       "Logo, szyld i witryna",
-       "/realizacja/szyld-i-witryna-hair-studio-anna-pawlak/"
-      ],
-      [
-       "Taniej Auto",
-       "Witryna i szyld",
-       "/realizacja/oklejenie-witryny-biura-szyld-litery-3d/"
-      ],
-      [
-       "WoodWik",
-       "Sklep z meblami",
-       "/realizacja/sklep-internetowy-woodwik-pl/"
-      ],
-      [
-       "Pole pod Namiotem",
-       "Strona, wesela i eventy",
-       "/realizacja/strona-internetowa-polepodnamiotem-pl/"
-      ],
-      [
-       "Medi-Protect",
-       "Strona, ratownictwo",
-       "/realizacja/strona-internetowa-mediprotect-pl/"
-      ],
-      [
-       "Greg Garden",
-       "Strona, ogrody",
-       "/realizacja/strona-internetowa-greggarden-pl/"
-      ],
-      [
-       "Vorster",
-       "Strona, budowa maszyn",
-       "/realizacja/strona-internetowa-vorster-pl/"
-      ],
-      [
-       "Alkazar",
-       "Strona, okiennice",
-       "/realizacja/strona-internetowa-alkazar-pl/"
-      ],
-      [
-       "Bireta",
-       "Strona, tłumaczenia",
-       "/realizacja/strona-internetowa-bireta-pl/"
-      ],
-      [
-       "Pura Vida",
-       "Strona biura podróży",
-       "/realizacja/strona-internetowa-puravida-com-pl/"
-      ],
-      [
-       "Urban Party",
-       "Sklep z cateringiem",
-       "/realizacja/sklep-internetowy-urbanparty-pl/"
-      ],
-      [
-       "SHUBI Custom Audio",
-       "Sklep audio",
-       "/realizacja/strona-internetowa-shubi-pl/"
-      ],
-      [
-       "Klik & Lab",
-       "Sklep fotograficzny",
-       "/realizacja/sklep-internetowy-kliklab-pl/"
-      ],
-      [
-       "Pan Ratownik",
-       "Strona szkoleń",
-       "/realizacja/strona-internetowa-panratownik-pl/"
-      ],
-      [
-       "Fizjopelmedic",
-       "Strona gabinetu",
-       "/realizacja/strona-internetowa-fizjopelmedic-pl/"
-      ],
-      [
-       "Studio Mebel",
-       "Strona, meble na wymiar",
-       "/realizacja/strona-internetowa-meblujnawymiar-pl/"
-      ],
-      [
-       "VDM Automation",
-       "Strona, automatyka",
-       "/realizacja/strona-internetowa-vdm-automation-com/"
-      ],
-      [
-       "Stacja Skoszewy",
-       "Strona restauracji",
-       "/realizacja/strona-internetowa-stacja-skoszewy-pl/"
-      ],
-      [
-       "MotorradCafe Die Kurve",
-       "Strona po niemiecku",
-       "/realizacja/strona-internetowa-motorradcafediekurve-de/"
-      ],
-      [
-       "Auto Szkoła Zolka",
-       "Strona szkoły jazdy",
-       "/realizacja/strona-internetowa-autoszkolazolka-pl/"
-      ],
-      [
-       "Damac",
-       "Strona firmy budowlanej",
-       "/realizacja/strona-internetowa-damac-info-pl/"
-      ],
-      [
-       "Dobre Opryski",
-       "Strona, dezynsekcja",
-       "/realizacja/strona-internetowa-dobreopryski-pl/"
-      ]
      ]
     },
     {

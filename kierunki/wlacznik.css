@@ -55,7 +55,7 @@ h1,h2,h3{font-stretch:125%}h3{font-size:1.375rem}ul{list-style:none;padding:0}
 @media(min-width:56.3125rem){.nav__tel{display:none}}
 
 /* Sekcje jasne na przemian z ciemnymi (flaga "jasna" w strona.json) */
-@layer tokens{.jasna,.gal,body:has(.gal) .nag{--scheme:light;--noc:oklch(97.2% .008 93);--sciana:oklch(93.6% .012 93);--panel:oklch(99.2% .004 93);--tekst-1:oklch(22% .012 264);--cichy:oklch(40% .018 264);--zgaszony:oklch(56% .018 264);--c-bg:var(--noc);--c-ink:var(--tekst-1);--c-ink-soft:var(--cichy);--c-dark:var(--sciana);--c-dark-ink:var(--tekst-1);--c-surface:var(--sciana);--c-line:oklch(83% .015 93);--c-focus:oklch(45% .1 75);--z-tusz:oklch(48% .1 72)}}
+@layer tokens{.jasna{--scheme:light;--noc:oklch(97.2% .008 93);--sciana:oklch(93.6% .012 93);--panel:oklch(99.2% .004 93);--tekst-1:oklch(22% .012 264);--cichy:oklch(40% .018 264);--zgaszony:oklch(56% .018 264);--c-bg:var(--noc);--c-ink:var(--tekst-1);--c-ink-soft:var(--cichy);--c-dark:var(--sciana);--c-dark-ink:var(--tekst-1);--c-surface:var(--sciana);--c-line:oklch(83% .015 93);--c-focus:oklch(45% .1 75);--z-tusz:oklch(48% .1 72)}}
 section.jasna{color:var(--tekst-1);color-scheme:light}
 section.jasna{background-color:var(--noc)}
 section.jasna:is(.tb,.bl--sciana){background-color:var(--sciana)}
@@ -67,4 +67,4 @@ section.jasna:is(.tb,.bl--sciana){background-color:var(--sciana)}
 
 /* Barwy klientów na stronach projektów: --t/--i tło i tekst, --t2/--i2 drugi ton */
 @layer tokens{.kl-rajskie{--t:oklch(20% .012 80);--i:oklch(93% .035 85);--t2:oklch(38% .085 148);--i2:oklch(97% .02 95);--t3:oklch(93% .03 88);--i3:oklch(22% .02 80)}.kl-kopec{--t:oklch(41% .025 150);--i:oklch(98% .006 95);--t2:oklch(94% .012 95);--i2:oklch(27% .025 150);--t3:oklch(98% .006 95);--i3:oklch(27% .025 150)}.kl-hair{--t:oklch(19% .004 264);--i:oklch(96% .004 264);--t2:oklch(87% .008 80);--i2:oklch(20% .004 264);--t3:oklch(96% .005 80);--i3:oklch(20% .004 264)}}
-body:has(.gal) .nag .nav__list a[aria-current=page]{color:var(--z-tusz)}
+body:has(.slup) .nag .nav__list a[aria-current=page]{color:inherit}

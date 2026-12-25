@@ -69,7 +69,7 @@ foreach ($fonts as $fn) { if (!str_contains($fn, '-ext-')) $preFonts .= '<link r
 $f = $S['firma']; $base = $S['url'];
 foreach ($S['strony'] as $key => $p) {
     $body = '';
-    $pre = $preFonts;
+    $pre = $preFonts; $skrTag = '';
     foreach ($p['sekcje'] as $i => $sk) {
         $fn = 's_' . str_replace('-', '_', $sk['typ']);
         $h = $fn($sk, $p);
@@ -78,6 +78,9 @@ foreach ($S['strony'] as $key => $p) {
             $n = 0; $h = preg_replace_callback('/<section class="/', function ($m) use (&$n, $sk) { return ($n++ === 0 && $sk['jasna'] === 'dalsze') ? $m[0] : '<section class="jasna '; }, $h);
         }
         $body .= $h . "\n";
+        // własny skrypt sekcji: projekt/sekcje/<typ>.js, ładowany tylko na stronach z tą sekcją
+        $js = "$PROJ/sekcje/{$sk['typ']}.js";
+        if (file_exists($js)) { copy($js, "$out/assets/js/{$sk['typ']}.js"); $skrTag .= '<script src="/assets/js/' . $sk['typ'] . '.js?v=' . substr(md5_file($js), 0, 8) . '" defer></script>' . "\n  "; }
         if ($i === 0 && !empty($sk['foto']) && in_array($sk['typ'], ['hero-foto', 'naglowek-pod', 'hero-przelacznik', 'wcz-hero', 'wcz-glowa', 'wl-hero'], true)) {
             $pre .= preload_hero($sk['foto'], ['wl-hero' => '(max-width: 960px) 165vw, 124vw', 'hero-foto' => '100vw', 'hero-przelacznik' => '(min-width: 900px) 700px, 100vw', 'wcz-hero' => '(min-width: 900px) 40vw, 100vw', 'wcz-glowa' => '(min-width: 900px) 52vw, 100vw'][$sk['typ']] ?? '(min-width: 900px) 760px, 100vw') . "\n  ";
         }
@@ -111,7 +114,7 @@ foreach ($S['strony'] as $key => $p) {
   ' . $pre . '<style>' . $style . '</style>
   <script>document.documentElement.classList.add("js")</script>
   <script src="/assets/js/main.js?v=' . $jsv . '" defer></script>
-  ' . $premiumTag . '<script type="application/ld+json">
+  ' . $premiumTag . $skrTag . '<script type="application/ld+json">
 ' . ld_graph($key, $p) . '
   </script>
 </head>
