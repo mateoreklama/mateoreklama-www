@@ -522,6 +522,21 @@
        "g-lodka-kids",
        "Oklejona witryna salonu optycznego dla dzieci",
        "Łódka Optyk Kids, witryna"
+      ],
+      [
+       "g-sakura-szyld",
+       "Biały szyld Sakura Sushi z bramą torii na elewacji",
+       "Sakura Sushi, szyld"
+      ],
+      [
+       "g-gronowalski-kaseton",
+       "Czarny kaseton z herbem nad wejściem do pubu Gronowalski",
+       "Gronowalski, kaseton"
+      ],
+      [
+       "g-mapatravel-drzwi",
+       "Napisy z folii na szklanych drzwiach biura Mapa Travel",
+       "Mapa Travel, napisy na drzwiach"
       ]
      ]
     },
@@ -724,6 +739,12 @@
          "Zapytaj o wycenę",
          "/kontakt/"
         ]
+       ],
+       "foto": [
+        "g-lodka-ulotka"
+       ],
+       "alt": [
+        "Ulotka A6 salonu Łódka Optyk Kids"
        ]
       },
       {
@@ -1201,6 +1222,11 @@
        "g-rajskie-menu",
        "Wydrukowane menu restauracji",
        "Rajskie Manu, menu"
+      ],
+      [
+       "g-lodka-ulotka-tlo",
+       "Ulotka A6 salonu Łódka Optyk Kids",
+       "Łódka Optyk Kids, ulotka"
       ]
      ]
     },

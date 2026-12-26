@@ -1,8 +1,5 @@
 .ps{background:var(--t);color:var(--i);overflow:clip;--c-focus:var(--i)}.ps .lead{color:inherit}.ps .crumbs,.ps .crumbs :is(ol,li,a,li::before,li::after){color:inherit}
 .ps-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-body:has(.ps-h.ps--j) .nag{color:oklch(98% .006 90);--c-focus:currentColor}body:has(.ps-h.ps--c) .nag{color:oklch(18% .006 260);--c-focus:currentColor}
-@media(min-width:56.3125rem){body:has(.ps-h) .nag .nav__list a[aria-current=page]{color:inherit}}
-@media(max-width:56.25rem){.js body:has(.ps-h) .nag .nav{color:var(--tekst-1)}}
 .ps-h{display:grid;height:100svh;min-height:40rem;padding-top:6rem}
 .ps-h--bok,.ps-h--telefony{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:minmax(0,1fr)}
 .ps-t{align-self:center;padding:0 0 3rem var(--bok);min-width:0}

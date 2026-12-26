@@ -12,7 +12,7 @@ function s_pd_usluga(array $d): string {
         elseif ($v === 'telefon') $f = '<figure class="uf uf-tel">' . pic($x['foto'][0], $x['alt'][0], '18rem') . '</figure>';
         elseif ($v === 'biurko') $f = '<figure class="uf uf-biurko">' . pic($x['foto'][0], $x['alt'][0], '(max-width: 960px) 80vw, 34vw') . pic($x['foto'][1], $x['alt'][1], '(max-width: 960px) 60vw, 24vw') . '</figure>';
         elseif ($v === 'pelne') $f = '<figure class="uf uf-pelne">' . pic($x['foto'][0], $x['alt'][0], '100vw') . '</figure>';
-        elseif ($v === 'druk') $f = '<div class="uf uf-ark" aria-hidden="true"><div><span>A6</span><span>A5</span><span>DL</span><b>100 × 200 cm</b></div><p><i></i><i></i><i></i><i></i></p></div>';
+        elseif ($v === 'druk') $f = '<figure class="uf uf-ark">' . pic($x['foto'][0], $x['alt'][0], '(max-width: 960px) 80vw, 24rem') . '<p aria-hidden="true"><i></i><i></i><i></i><i></i></p></figure>';
         else { $s = ''; foreach ($x['pakiety'] as $i => $n) $s .= '<li class="uj-' . $i . '"><span>' . e($n) . '</span><i></i></li>'; $f = '<div class="uf uf-tab" aria-hidden="true"><ul>' . $s . '</ul></div>'; }
         $out .= '<section class="sek us us--' . $v . (empty($x['jasna']) ? '' : ' jasna') . '" id="' . $id . '" aria-labelledby="' . $id . '-h"><div class="wew us-g"><div class="us-t"><h2 id="' . $id . '-h">' . e($x['h2']) . '</h2><p class="lead">' . e($x['tekst']) . '</p><ul class="us-k">' . $li . '</ul><p class="us-a">' . $lk . '</p></div>' . $f . '</div></section>';
     }
