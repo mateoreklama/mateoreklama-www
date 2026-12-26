@@ -10,7 +10,7 @@
 --f-body:Fam,sans-serif;--f-head:Arc,sans-serif;--w-head:800;--ls-head:-.035em;
 --c-bg:var(--noc);--c-ink:var(--tekst-1);--c-ink-soft:var(--cichy);--c-brand:var(--z);--c-brand-ink:var(--ciemny);--c-accent:var(--z);--c-accent-ink:var(--ciemny);
 --c-dark:var(--sciana);--c-dark-ink:var(--tekst-1);--c-surface:var(--sciana);--c-line:oklch(40% .02 264);--c-focus:var(--z);
---przel:oklch(27% .015 264);--sprzet:oklch(20% .011 264);--sprzet-kant:oklch(43% .02 264);--metal-1:oklch(80% .013 264);--metal-2:oklch(55% .018 264);--metal-3:oklch(65% .016 264);
+--przel:oklch(27% .015 264);--sprzet:oklch(20% .011 264);--okno:oklch(95% .002 264);--okno-kropka:oklch(83% .006 264);--okno-pole:oklch(100% 0 0);--okno-tekst:oklch(48% .015 264);
 --bok:clamp(1.25rem,4vw,4rem);--t-h2:clamp(2.1rem,4.4vw,4.6rem)}}
 @layer components{
 h1,h2,h3{font-stretch:125%}h3{font-size:1.375rem}ul{list-style:none;padding:0}

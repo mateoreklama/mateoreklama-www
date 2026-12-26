@@ -13,9 +13,9 @@ function wl_sprzet(string $n, string $cls, string $sizes, string $alt): string {
 function s_wl_hero(array $d): string {
     $p = 'M403 437L915 475 920 760 403 743Z';
     $sp = '';
-    foreach ($d['strony'] as [$n, $podpis, $href]) {
-        $sp .= '<div class="sp-k" inert><div class="lap"><div class="lap-e">' . wl_sprzet("r-$n-d", '', '(max-width: 960px) 75vw, 40vw', "Strona $podpis na laptopie") . '</div><i></i></div>'
-            . '<div class="tel">' . wl_sprzet("r-$n-m1", '', '(max-width: 960px) 20vw, 10vw', "Strona $podpis na telefonie") . '</div>'
+    foreach ($d['strony'] as [$desk, $mob, $adres, $podpis, $href]) {
+        $sp .= '<div class="sp-k" inert><div class="okno"><div class="okno-b" aria-hidden="true"><i></i><i></i><i></i><span>' . e($adres) . '</span></div>' . wl_sprzet($desk, '', '(max-width: 960px) 84vw, 42vw', "Strona $adres na komputerze") . '</div>'
+            . '<div class="tel">' . wl_sprzet($mob, '', '(max-width: 960px) 22vw, 11vw', "Strona $adres na telefonie") . '</div>'
             . '<p class="sp-p"><a class="sp-l" href="' . $href . '">' . e($podpis) . ' ' . ikona('arrow-right') . '</a></p></div>';
     }
     return '<section class="hero" id="hero" data-s="szyld" aria-labelledby="hero-h"><div class="noc">' . wl_warstwa('k-noc', '', 'Kaseton reklamowy na ścianie kamienicy nocą')

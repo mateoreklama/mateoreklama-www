@@ -148,23 +148,7 @@
      "foto": "k-noc",
      "h1": "Włączamy firmy w Łodzi",
      "lead": "Na ulicy i w internecie. Szyldy, strony www, druk i oklejanie robimy od 2009 roku.",
-     "strony": [
-      [
-       "polepodnamiotem-pl",
-       "Pole pod Namiotem, strona internetowa",
-       "/realizacja/strona-internetowa-polepodnamiotem-pl/"
-      ],
-      [
-       "woodwik-pl",
-       "WoodWik, sklep internetowy",
-       "/realizacja/sklep-internetowy-woodwik-pl/"
-      ],
-      [
-       "rajskie-com-pl",
-       "Rajskie Manu, strona restauracji",
-       "/realizacja/strona-internetowa-rajskie-com-pl/"
-      ]
-     ]
+     "strony": [["r-rajskie-com-pl-d", "r-rajskie-com-pl-m1", "rajskie.com.pl", "Rajskie Manu, restauracja", "/realizacja/strona-internetowa-rajskie-com-pl/"], ["r-woodwik-pl-d", "r-woodwik-pl-m1", "woodwik.pl", "WoodWik, sklep internetowy", "/realizacja/sklep-internetowy-woodwik-pl/"], ["h-fizjopelmedic", "r-fizjopelmedic-pl-m1", "fizjopelmedic.pl", "Fizjopelmedic, fizjoterapia", "/realizacja/strona-internetowa-fizjopelmedic-pl/"]]
     },
     {
      "typ": "wl-uslugi",
