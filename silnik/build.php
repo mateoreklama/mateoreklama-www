@@ -167,6 +167,32 @@ file_put_contents("$out/.vercelignore", "kontakt.php\n_form\n");
 $ht = file_get_contents("$ROOT/statyczne/.htaccess");
 $ht = preg_replace("~script-src 'self'[^;]*; style-src [^;]*;~", "script-src 'self' '$scriptHash'; style-src 'self' '$styleHash';", $ht);
 file_put_contents("$out/.htaccess", $ht);
+// Podgląd na Vercel tylko przez link ?podglad=TOKEN (w repo jest sam skrót SHA-256 tokenu).
+$skrot = trim(file_get_contents(__DIR__ . '/../projekt/podglad.sha256'));
+file_put_contents("$out/middleware.js", str_replace('__SKROT__', $skrot, <<<'JS'
+const SKROT = '__SKROT__';
+const skrot = async (t) => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))].map((b) => b.toString(16).padStart(2, '0')).join('');
+
+export default async function middleware(req) {
+  const url = new URL(req.url);
+  const q = url.searchParams.get('podglad');
+  if (q && (await skrot(q)) === SKROT) {
+    url.searchParams.delete('podglad');
+    return new Response(null, { status: 302, headers: {
+      Location: url.pathname.replace(/^\/+/, '/') + url.search,
+      'Set-Cookie': `podglad=${q}; Path=/; Max-Age=2592000; Secure; HttpOnly; SameSite=Lax`,
+      'Cache-Control': 'no-store',
+    } });
+  }
+  const c = (req.headers.get('cookie') || '').match(/(?:^|;\s*)podglad=([\w-]+)/);
+  if (c && (await skrot(c[1])) === SKROT) return;
+  return new Response('<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Podgląd zamknięty</title><p>Ta strona jest w przygotowaniu.</p></html>', {
+    status: 403,
+    headers: { 'Content-Type': 'text/html; charset=utf-8', 'X-Robots-Tag': 'noindex, nofollow', 'Cache-Control': 'no-store' },
+  });
+}
+
+JS));
 // Podgląd na Vercel (bez .htaccess): te same nagłówki w vercel.json obok src/
 $csp = "default-src 'self'; script-src 'self' '$scriptHash'; style-src 'self' '$styleHash'; img-src 'self' data:; font-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'";
 file_put_contents("$out/vercel.json", json_encode(['cleanUrls' => true, 'trailingSlash' => true, 'redirects' => [['source' => '/wycena', 'destination' => '/wycena-strony-internetowej/', 'permanent' => true], ['source' => '/wycena/', 'destination' => '/wycena-strony-internetowej/', 'permanent' => true]], 'headers' => [['source' => '/(.*)', 'headers' => array_merge([['key' => 'Content-Security-Policy', 'value' => $csp], ['key' => 'X-Content-Type-Options', 'value' => 'nosniff'], ['key' => 'Referrer-Policy', 'value' => 'strict-origin-when-cross-origin']], !empty($S['noindex']) ? [['key' => 'X-Robots-Tag', 'value' => 'noindex, nofollow']] : [])]]], JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT));

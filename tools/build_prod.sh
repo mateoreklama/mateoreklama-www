@@ -11,6 +11,7 @@ TOKEN="${1:-}"
 rm -rf "$OUT" && mkdir -p "$OUT"
 tar -C "$ROOT" --exclude=node_modules --exclude=.git -cf - . | tar -C "$OUT" -xf -
 cd "$OUT"
+rm -f src/middleware.js  # bramka tylko dla podglądu na Vercel
 DOMAIN="$(grep -o 'rel="canonical" href="https://[^/"]*' src/index.html | sed 's#.*https://##' | head -1)"
 if [ -n "$TOKEN" ]; then
 python3 -I - "$TOKEN" "$DOMAIN" <<'PY'
