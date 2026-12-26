@@ -1,0 +1,14 @@
+/* tło ze ściany zostaje, gaśnie i się rozmywa; sprzęt stoi w miejscu szyldu */
+.sp{position:absolute;z-index:1;left:var(--bok);bottom:clamp(4rem,13vh,8.5rem);width:min(45vw,78svh);opacity:0}
+.hero[data-s=www] .sp{opacity:1}
+.hero[data-s=www] .noc{filter:brightness(.42) blur(10px)}
+.hero[data-s=www] .ww{opacity:0!important;animation:none!important}
+.lap{filter:drop-shadow(0 0 5rem oklch(85% .12 88/.35))}
+.lap-e{aspect-ratio:16/10;overflow:hidden;border:.55rem solid #15171c;border-bottom-width:.8rem;border-radius:.9rem .9rem 0 0;box-shadow:0 0 0 1px #4a4f5b;margin-inline:6%}
+.lap-e img,.tel img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.lap i{display:block;height:.95rem;border-radius:.15rem .15rem 1rem 1rem;background:linear-gradient(#b9bdc6,#6d727d);position:relative}
+.lap i::after{content:"";position:absolute;left:42%;right:42%;top:0;height:.35rem;border-radius:0 0 .4rem .4rem;background:#8a8f9a}
+.tel{position:absolute;right:-3%;bottom:-1.6rem;width:21%;aspect-ratio:9/19;overflow:hidden;border:.35rem solid #15171c;border-radius:1.5rem;box-shadow:0 0 0 1px #5a606d,0 1.5rem 3rem -.5rem #000}
+@media(max-width:60rem){.sp{left:50%;translate:-50% 0;bottom:auto;top:7.2rem;width:min(88vw,46svh)}.tel{bottom:-1rem;border-width:.25rem;border-radius:1rem}.lap-e{border-width:.35rem}}
+.px-s{display:inline-flex;padding:.3rem;border-radius:99px;background:oklch(27% .015 264)}.px-s span{padding:.65rem 1.1rem;border-radius:99px;font-weight:700}.px-s .on{background:var(--tekst-1);color:#101113}
+@media(max-width:60rem){.tx .r{gap:.8rem}.px-s span{padding:.6rem .8rem;font-size:.95rem}}
