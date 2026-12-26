@@ -26,5 +26,5 @@ function s_wl_hero(array $d): string {
     . '<div class="tx"><h1 id="hero-h">' . e($d['h1']) . '</h1><p>' . e($d['lead']) . '</p><div class="r"><a class="b" href="#kontakt">Wyceń projekt</a>'
     . '<div class="px"><div class="px-s" role="group" aria-label="Co pokazać"><button type="button" data-p="szyld" aria-pressed="true">Na ulicy</button><button type="button" data-p="www" aria-pressed="false">W internecie</button></div>'
     . '<button class="px-z" type="button" aria-label="Zatrzymaj zmianę">' . ikona('pause', 'ik i-pauza', 'fill') . ikona('play', 'ik i-graj', 'fill') . '</button></div></div></div>'
-    . '<div class="sp">' . $sp . '</div></section>';
+    . '<div class="sp"><div class="lu" aria-hidden="true"><i></i><i></i><b></b></div>' . $sp . '</div></section>';
 }
