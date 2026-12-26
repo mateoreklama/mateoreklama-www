@@ -1,0 +1,7 @@
+@layer x{.wl .warstwa h2{color:rgb(1,2,3);font-size:77px}}
+.wl .bezw h2.elementor-heading-title{color:rgb(4,5,6);font-size:66px}
+.wl .re{view-timeline:--r block;height:240vh;background:#223}
+.wl .re-st{position:sticky;top:0;height:100svh}
+.wl .re-rzad{width:max-content;animation:jedz linear both;animation-timeline:--r;animation-range:contain 4% contain 96%}
+.wl .re-rzad>*{width:400px;height:300px;background:#fc3;flex:none}
+@keyframes jedz{to{translate:calc(-100% + 100vw) 0}}
