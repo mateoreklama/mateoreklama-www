@@ -1021,7 +1021,8 @@
      "h2": "Co dzieje się po uruchomieniu?",
      "akapity": [
       "WordPress i wtyczki trzeba regularnie aktualizować. Możesz robić to sam albo wybrać pakiet opieki, najtańszy kosztuje 60 zł netto miesięcznie. W pakietach Opiekun i Konsjerż masz też kopie zapasowe.",
-      "Jednorazowe zmiany rozliczamy godzinowo, po 130 zł netto za godzinę."
+      "Jednorazowe zmiany rozliczamy godzinowo, po 130 zł netto za godzinę.",
+      "Nie wiesz, jaki hosting, domenę i pocztę wybrać? Pomożemy je dobrać i ustawić."
      ],
      "ton": "sciana",
      "jasna": true
@@ -1169,7 +1170,7 @@
      "h2": "Na czym drukujemy?",
      "akapity": [
       "Na papierach o różnych gramaturach i fakturach, na foliach samoprzylepnych, banerach, siatkach mesh, pleksi i PCV.",
-      "Materiał dobieramy do miejsca. Ulotka do ręki, baner na ogrodzeniu i folia na witrynie mają inne wymagania, więc zapytamy, gdzie wydruk będzie wisiał i jak długo."
+      "Materiał dobieramy do miejsca. Ulotka do ręki, baner na ogrodzeniu i folia na witrynie mają inne wymagania, więc zapytamy, gdzie wydruk będzie wisiał i jak długo. Doradzimy też, która technologia wyjdzie najtaniej przy Twoim nakładzie."
      ],
      "ton": "sciana"
     },
@@ -1178,7 +1179,8 @@
      "h2": "Jak sprawdzamy plik przed drukiem?",
      "akapity": [
       "Patrzymy na rozdzielczość, kolory, spady i pasowanie. Do offsetu plik przygotowujemy w CMYK. Przy dużym formacie dobieramy profil pod druk UV lub lateksowy, a gdy trzeba, robimy próbę.",
-      "Gotowe zamówienie możemy spakować i dostarczyć. Przy większych akcjach także je przechowamy."
+      "Gotowe zamówienie możemy spakować i dostarczyć. Przy większych akcjach także je przechowamy.",
+      "Masz pilne zlecenie? Napisz, na kiedy ma być gotowe, a odpowiemy, czy zdążymy."
      ],
      "link": [
       "Potrzebujesz najpierw projektu? Zobacz cennik",
@@ -1330,8 +1332,9 @@
     },
     {
      "typ": "pd-blok",
-     "h2": "Jakie pliki dostajesz?",
+     "h2": "Kiedy się przydaje i co dostajesz?",
      "akapity": [
+      "Projekt przydaje się przed kampanią sezonową, przy wprowadzaniu nowego produktu i przy rebrandingu. Ulotkę, baner i posty możemy przygotować jako jeden komplet.",
       "Do druku PDF ze spadami, do internetu PNG lub JPG. Przy logo dostajesz też SVG oraz wersję kolorową i jednobarwną.",
       "Znaki i ilustracje rysujemy w wektorze. Dzięki temu to samo logo wydrukujesz na wizytówce i na banerze bez utraty jakości."
      ],
@@ -1632,7 +1635,8 @@
         "2 godziny pracy: treści, podstrony, grafiki, SEO",
         "Kontakt w 8 godzin roboczych",
         "Kopie zapasowe i raport miesięczny",
-        "30 minut konsultacji w miesiącu"
+        "30 minut konsultacji w miesiącu",
+        "Usuwanie awarii w ramach godzin pakietu"
        ]
       ],
       [
@@ -1645,7 +1649,8 @@
         "Kontakt w 4 godziny robocze",
         "Kopie zapasowe i raport miesięczny",
         "60 minut konsultacji w miesiącu",
-        "Aktualizacja motywu co 3 miesiące przy umowie rocznej"
+        "Aktualizacja motywu co 3 miesiące przy umowie rocznej",
+        "Usuwanie awarii poza kolejką, w godzinach pakietu"
        ]
       ]
      ],
@@ -1707,6 +1712,13 @@
        "–",
        "tak",
        "tak"
+      ],
+      [
+       "Usuwanie awarii",
+       "–",
+       "–",
+       "w godzinach pakietu",
+       "poza kolejką, w godzinach pakietu"
       ]
      ]
     },
