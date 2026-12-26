@@ -1,0 +1,15 @@
+.wy.sek{padding-block:clamp(3.5rem,8vh,6rem);background:var(--sciana);text-align:center}
+.wy h2{font-size:clamp(1.9rem,3.6vw,3.6rem);margin-bottom:2rem}
+.wy-por{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;text-align:left;max-width:60rem;margin:auto}.wy-por>div{background:var(--panel);border-radius:1.2rem;padding:1.6rem}.wy-por h3{margin-bottom:1rem}.wy-por li{padding-block:.3rem}
+.wy-por[hidden],.wy-q[hidden],.wy-k[hidden],.wy-r[hidden],.wy-od[hidden]{display:none}
+.wy-q{max-width:52rem;margin:auto;padding:clamp(1.5rem,4vw,3rem);border-radius:1.6rem;background:var(--panel);box-shadow:0 2rem 4rem -2.5rem oklch(0% 0 0/.4)}
+.wy-sw{display:flex;justify-content:center;align-items:center;gap:1rem;font-weight:700;margin-bottom:2rem}
+.wy-sw i{width:6rem;height:2.8rem;border-radius:3rem;background:var(--ciemny);position:relative}.wy-sw i::after{content:"";position:absolute;top:.3rem;left:1.9rem;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--zgaszony);transition:translate .35s cubic-bezier(.3,1.4,.5,1),background .35s}
+.wy[data-poz=H] .wy-sw i::after{translate:-1.6rem 0;background:var(--z)}.wy[data-poz=W] .wy-sw i::after{translate:1.6rem 0;background:var(--z)}
+.wy-sw span{width:6.5rem;text-align:right;opacity:.75}.wy-sw span:last-child{text-align:left}.wy[data-poz=H] .wy-sw span:first-child,.wy[data-poz=W] .wy-sw span:last-child{opacity:1;text-decoration:underline solid var(--z) .3em;text-underline-offset:.25em}
+.wy-n{color:var(--cichy);margin-bottom:.4rem}.wy-q h3{font-size:clamp(1.35rem,2.6vw,2.2rem);line-height:1.2;text-wrap:balance}.wy-q h3:focus{outline:none}
+.wy-o{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:2rem}
+.wy-o button{min-height:5rem;padding:1rem;border-radius:1.1rem;border:2px solid var(--tekst-1);background:transparent;color:inherit;font:700 1.125rem/1.3 inherit;font-family:inherit;cursor:pointer}.wy-o button:hover{background:var(--z);border-color:var(--z);color:var(--ciemny)}
+.wy-a{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1rem 1.8rem;margin-top:2rem}
+.wy-od{margin-top:1.8rem;min-height:2.75rem;background:none;border:0;color:inherit;font:inherit;font-weight:600;cursor:pointer;text-decoration:underline}
+@media(max-width:40rem){.wy-por,.wy-o{grid-template-columns:minmax(0,1fr)}.wy-sw{gap:.6rem}.wy-sw span{width:5.5rem}}

@@ -12,6 +12,7 @@ ErrorDocument 404 /404.html
   # Katalog formularza (PHPMailer, config, liczniki) niedostępny z przeglądarki
   RewriteRule ^_form(/|$) - [F,L]
 
+  RewriteRule ^wycena/?$ /wycena-strony-internetowej/ [R=301,L]
   # [ZASLEPKA-MARKER] tu build_prod.sh wstawia zaślepkę (tryb z tokenem)
 
   # HTTPS
@@ -34,7 +35,7 @@ ErrorDocument 404 /404.html
 
 <IfModule mod_headers.c>
   Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
-  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'sha256-qOhFsq0QMV2REqNwk5hGH5bZE9SkX6gt6yeyKdYPv+U='; style-src 'self' 'sha256-w9o6/ELn//H3ELg3pq9IK9sB4ry1a+t6F7bn8kNIGYI='; img-src 'self' data:; font-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'sha256-qOhFsq0QMV2REqNwk5hGH5bZE9SkX6gt6yeyKdYPv+U='; style-src 'self' 'sha256-y4KBfYLwawg4oIfw7DyhPRU6Op8IK+F7NwH4EPckGF4='; img-src 'self' data:; font-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"

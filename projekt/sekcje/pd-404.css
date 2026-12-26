@@ -1,0 +1,6 @@
+.e4.sek{padding-top:8rem;text-align:center;min-height:80svh;display:grid;align-content:center}
+.e4-k{max-width:34rem;margin:0 auto 2.5rem;padding:1.5rem;border-radius:1.4rem;background:var(--sciana);box-shadow:inset 0 0 0 .4rem var(--panel);position:relative}
+.e4-k::before{content:"";position:absolute;inset:-3rem 25% 100%;border:solid var(--c-line);border-width:0 .3rem}
+.e4-k p::before{content:"404"}.e4-k p{font:800 clamp(5rem,18vw,10rem)/1 Arc,sans-serif;font-stretch:125%;letter-spacing:-.05em;color:var(--panel);-webkit-text-stroke:2px var(--zgaszony)}
+.e4 h1{font-size:clamp(2.2rem,5vw,4.4rem);line-height:1.05}.e4 .lead{margin:1rem auto 0}
+.e4-a{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem 1.8rem;align-items:center;margin-top:2rem}

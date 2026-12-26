@@ -2,5 +2,5 @@
 .fi h2{font-size:clamp(2.1rem,3.8vw,4rem);letter-spacing:-.045em;margin-bottom:1.5rem}.fi h3{margin:2rem 0 .8rem}
 .fi .lead{font-size:1.125rem}.fi .lk{margin-top:1rem}
 .fi-c{background:var(--sciana);border-radius:1.2rem;padding:2rem;box-shadow:inset 0 0 0 2px var(--z),0 0 3rem color-mix(in oklch,var(--z) 20%,transparent)}.fi-c h3{margin-top:0}.fi-c p{color:var(--cichy);margin-bottom:1rem}
-.tabela th{font-weight:500}.fi-c td{text-align:right;color:var(--z);font-weight:700}
+.tabela th{font-weight:500}.fi-c td{text-align:right;font-weight:700;--dziura:var(--sciana);padding-block:.55rem}
 @media(max-width:60rem){.fi-g{grid-template-columns:minmax(0,1fr);gap:3rem}.fi-c{padding:1.4rem}}

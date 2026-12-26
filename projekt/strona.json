@@ -26,7 +26,8 @@
   "vat": "PL7262505785",
   "same_as": [
    "https://www.facebook.com/mateoreklama",
-   "https://www.instagram.com/mateoreklama"
+   "https://www.instagram.com/mateoreklama",
+   "https://www.tiktok.com/@mateoreklama"
   ],
   "opis_krotki": "agencja reklamowa w Łodzi",
   "opis_llms": "Agencja reklamowa z Łodzi, działa od 2009 roku: strony www, projekty graficzne, druk, oklejanie i montaż reklam."
@@ -61,27 +62,50 @@
   {
    "id": "www",
    "nazwa": "Tworzenie stron internetowych",
-   "slug": "/tworzenie-stron-internetowych/"
+   "menu": "Strony WordPress",
+   "ikona": "browser",
+   "slug": "/tworzenie-stron-internetowych/",
+   "opis": "Strony i sklepy, które sam zaktualizujesz."
   },
   {
-   "id": "montaz",
-   "nazwa": "Montaż reklam i oklejanie",
-   "slug": "/montaz-reklam-i-oklejanie/"
+   "id": "html",
+   "nazwa": "Strony HTML",
+   "menu": "Strony HTML",
+   "ikona": "code",
+   "slug": "/strony-html/",
+   "opis": "Strona bez wtyczek i aktualizacji."
   },
   {
    "id": "grafika",
    "nazwa": "Projekty graficzne",
-   "slug": "/projekty-graficzne-materialow-reklamowych/"
+   "menu": "Projekty graficzne",
+   "ikona": "pen-nib",
+   "slug": "/projekty-graficzne-materialow-reklamowych/",
+   "opis": "Logo, wizytówki, ulotki i menu."
   },
   {
    "id": "druk",
    "nazwa": "Druk reklamowy",
-   "slug": "/druk-materialow-reklamowych/"
+   "menu": "Druk reklam",
+   "ikona": "printer",
+   "slug": "/druk-materialow-reklamowych/",
+   "opis": "Od wizytówki po baner i folię na szybę."
+  },
+  {
+   "id": "montaz",
+   "nazwa": "Montaż reklam i oklejanie",
+   "menu": "Szyldy i oklejanie",
+   "ikona": "storefront",
+   "slug": "/montaz-reklam-i-oklejanie/",
+   "opis": "Kasetony, witryny i samochody."
   },
   {
    "id": "opieka",
    "nazwa": "Opieka nad WordPressem",
-   "slug": "/pakiety-obsluga-wordpress/"
+   "menu": "Opieka WordPress",
+   "ikona": "wrench",
+   "slug": "/pakiety-obsluga-wordpress/",
+   "opis": "Aktualizacje i zmiany w pakiecie."
   }
  ],
  "faq": [
@@ -523,41 +547,180 @@
      "lead": "MATEOREKLAMA robi w Łodzi strony internetowe, projekty graficzne, druk i montaż reklam dla małych i średnich firm. Działamy od 2009 roku."
     },
     {
-     "typ": "pd-rzedy",
-     "h2": "Co możesz u nas zamówić?",
+     "typ": "pd-usluga",
      "lista": [
-      [
-       "globe",
-       "Strony i sklepy internetowe",
-       "WordPress i WooCommerce. Gotowe od 14 dni.",
-       "/tworzenie-stron-internetowych/"
-      ],
-      [
-       "pen-nib",
-       "Projekty graficzne",
-       "Logo, wizytówki, ulotki i grafiki. Pliki gotowe do druku.",
-       "/projekty-graficzne-materialow-reklamowych/"
-      ],
-      [
-       "printer",
-       "Druk reklam",
-       "Od wizytówki po baner i folię na szybę.",
-       "/druk-materialow-reklamowych/"
-      ],
-      [
-       "storefront",
-       "Montaż reklam i oklejanie",
-       "Kasetony, szyldy, witryny i samochody.",
-       "/montaz-reklam-i-oklejanie/"
-      ],
-      [
-       "wrench",
-       "Obsługa stron WordPress",
-       "Aktualizacje, kopie zapasowe i zmiany na stronie.",
-       "/obsluga-stron-internetowych-wordpress/"
-      ]
-     ],
-     "jasna": true
+      {
+       "id": "strony-wordpress",
+       "skrot": "Strony WordPress",
+       "typ": "okno",
+       "h2": "Strony i sklepy na WordPressie",
+       "tekst": "Dla firm, które chcą same zmieniać treści albo sprzedawać w internecie. Budujemy na WordPressie, Elementorze PRO i WooCommerce.",
+       "konkrety": [
+        "Panel do samodzielnej edycji",
+        "Sklep z płatnościami",
+        "Gotowe od 14 dni"
+       ],
+       "linki": [
+        [
+         "Tworzenie stron",
+         "/tworzenie-stron-internetowych/"
+        ],
+        [
+         "Brief",
+         "/wycena-strony-internetowej/"
+        ]
+       ],
+       "jasna": true,
+       "foto": [
+        "woodwik-desk"
+       ],
+       "alt": [
+        "Sklep z meblami ze sklejki WoodWik w oknie przeglądarki"
+       ]
+      },
+      {
+       "id": "strony-html",
+       "skrot": "Strony HTML",
+       "typ": "telefon",
+       "h2": "Strony HTML bez obsługi",
+       "tekst": "Dla firm, które nie mają czasu zajmować się stroną. Nie ma w niej wtyczek ani aktualizacji, a zmiany wprowadzamy my.",
+       "konkrety": [
+        "Szybka na telefonie",
+        "Bez aktualizacji",
+        "Zmiany po jednym mailu"
+       ],
+       "linki": [
+        [
+         "Strony HTML",
+         "/strony-html/"
+        ],
+        [
+         "odprojektudorealizacji.pl",
+         "https://odprojektudorealizacji.pl/"
+        ]
+       ],
+       "foto": [
+        "wz-telefon"
+       ],
+       "alt": [
+        "Przykładowy wzór strony stolarni na telefonie, firma fikcyjna"
+       ]
+      },
+      {
+       "id": "projekty-graficzne",
+       "skrot": "Grafika",
+       "typ": "biurko",
+       "h2": "Projekty graficzne",
+       "tekst": "Logo, wizytówki, ulotki, menu i grafiki do internetu. Pliki dostajesz gotowe do druku.",
+       "konkrety": [
+        "Logo od 400 zł netto",
+        "2 rundy poprawek",
+        "Zwykle 5–7 dni roboczych"
+       ],
+       "linki": [
+        [
+         "Projekty graficzne",
+         "/projekty-graficzne-materialow-reklamowych/"
+        ],
+        [
+         "Cennik",
+         "/cennik-projekty-graficzne/"
+        ]
+       ],
+       "jasna": true,
+       "foto": [
+        "g-rajskie-menu",
+        "g-zolka-voucher"
+       ],
+       "alt": [
+        "Menu restauracji Rajskie Manu w druku",
+        "Vouchery szkoły jazdy Zołka"
+       ]
+      },
+      {
+       "id": "druk",
+       "skrot": "Druk",
+       "typ": "druk",
+       "h2": "Druk materiałów reklamowych",
+       "tekst": "Od wizytówki po baner i folię na szybę. Dobieramy technologię i materiał do miejsca, w którym reklama będzie wisieć.",
+       "konkrety": [
+        "Offset i cyfra",
+        "Wielki format",
+        "Plik sprawdzony przed drukiem"
+       ],
+       "linki": [
+        [
+         "Druk reklam",
+         "/druk-materialow-reklamowych/"
+        ],
+        [
+         "Zapytaj o wycenę",
+         "/kontakt/"
+        ]
+       ]
+      },
+      {
+       "id": "montaz",
+       "skrot": "Szyldy i oklejanie",
+       "typ": "pelne",
+       "h2": "Szyldy, oklejanie i montaż",
+       "tekst": "Kasetony, tablice, litery i folie na witryny oraz samochody. Projekt, wykonanie i montaż w jednym miejscu.",
+       "konkrety": [
+        "Łódź, Pabianice, Zgierz",
+        "Witryny i auta",
+        "Folia trzyma od 5 do 10 lat"
+       ],
+       "linki": [
+        [
+         "Montaż reklam",
+         "/montaz-reklam-i-oklejanie/"
+        ],
+        [
+         "Wyślij zdjęcie",
+         "/kontakt/"
+        ]
+       ],
+       "jasna": true,
+       "foto": [
+        "taniej-auto-front"
+       ],
+       "alt": [
+        "Szyld i oklejone witryny salonu Taniej Auto"
+       ]
+      },
+      {
+       "id": "opieka-wordpress",
+       "skrot": "Opieka WordPress",
+       "typ": "pakiety",
+       "h2": "Opieka nad WordPressem",
+       "tekst": "Aktualizujemy WordPressa i wtyczki, a w wyższych pakietach wprowadzamy też zmiany na stronie. Umowa jest miesięczna.",
+       "konkrety": [
+        "Od 60 zł netto miesięcznie",
+        "4 pakiety",
+        "Godziny bez abonamentu"
+       ],
+       "linki": [
+        [
+         "Pakiety opieki",
+         "/pakiety-obsluga-wordpress/"
+        ],
+        [
+         "Zakres obsługi",
+         "/obsluga-stron-internetowych-wordpress/"
+        ]
+       ],
+       "pakiety": [
+        "Dozorca",
+        "Strażnik",
+        "Opiekun",
+        "Konsjerż"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "pd-wybor",
+     "h2": "Która strona pasuje do Twojej firmy?"
     },
     {
      "typ": "wl-faq",
@@ -602,6 +765,7 @@
    ],
    "uslugi_schema": [
     "Strony i sklepy internetowe",
+    "Strony HTML",
     "Projekty graficzne",
     "Druk reklam",
     "Montaż reklam i oklejanie",
@@ -676,6 +840,11 @@
       ]
      ],
      "dopisek": "Robimy też strony w kilku językach. Vorster ma wersję polską i angielską, a MotorradCafe Die Kurve stronę po niemiecku."
+    },
+    {
+     "typ": "pd-wybor",
+     "h2": "Nie masz czasu na obsługę strony?",
+     "ciemne": true
     },
     {
      "typ": "pd-blok",
@@ -1912,12 +2081,12 @@
    "slug": "/faq/",
    "breadcrumb": "FAQ",
    "title": "FAQ: strony, druk i oklejanie, Łódź | MATEOREKLAMA",
-   "description": "Ceny, terminy, pliki do druku, folie i opieka nad WordPressem. 25 odpowiedzi na pytania, które słyszymy w agencji reklamowej w Łodzi. Sprawdź.",
+   "description": "Ceny, terminy, pliki do druku, folie i opieka nad WordPressem. 31 odpowiedzi na pytania, które słyszymy w agencji reklamowej w Łodzi. Sprawdź.",
    "sekcje": [
     {
      "typ": "pd-glowa",
      "h1": "Najczęstsze pytania",
-     "lead": "25 odpowiedzi o stronach, opiece nad WordPressem, grafice, druku i montażu."
+     "lead": "31 odpowiedzi o stronach WordPress i HTML, opiece nad WordPressem, grafice, druku i montażu."
     },
     {
      "typ": "pd-faq",
@@ -1948,6 +2117,37 @@
     },
     {
      "typ": "pd-faq",
+     "h2": "Pytania o strony HTML",
+     "lista": [
+      [
+       "Co to jest strona HTML?",
+       "To gotowe pliki, które serwer od razu wysyła do przeglądarki. Nie ma w niej bazy danych, wtyczek ani panelu."
+      ],
+      [
+       "Dla kogo jest taka strona?",
+       "Dla firm, które zmieniają treści kilka razy w roku i nie chcą pilnować aktualizacji."
+      ],
+      [
+       "Kto wprowadza zmiany?",
+       "My. Wystarczy mail z nową treścią."
+      ],
+      [
+       "Czy trzeba ją aktualizować?",
+       "Nie ma w niej wtyczek ani systemu, które wymagałyby aktualizacji."
+      ],
+      [
+       "Jak szybko powstaje?",
+       "Od 3 dni roboczych dla jednej strony do 10 dni dla rozbudowanej, liczonych od otrzymania materiałów."
+      ],
+      [
+       "Czy mogę później przejść na WordPressa?",
+       "Tak. Gdy będzie potrzebny sklep albo panel, zbudujemy stronę na WordPressie i przeniesiemy treści."
+      ]
+     ],
+     "jasna": false
+    },
+    {
+     "typ": "pd-faq",
      "h2": "Pytania o obsługę stron WordPress",
      "lista": [
       [
@@ -1970,7 +2170,8 @@
        "Czy mogę zrezygnować z pakietu w dowolnym momencie?",
        "Tak, umowa jest miesięczna. Rezygnujesz z końcem miesiąca, a przy rozliczeniu rocznym (10% taniej) z końcem roku. Nie ma kar umownych."
       ]
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "pd-faq",
@@ -1997,7 +2198,7 @@
        "Zwykle 5–7 dni roboczych od przyjęcia briefu i wyceny. Pilne terminy ustalamy osobno."
       ]
      ],
-     "jasna": true
+     "jasna": false
     },
     {
      "typ": "pd-faq",
@@ -2023,7 +2224,8 @@
        "Na jakich materiałach mogę drukować?",
        "Na papierze o różnych gramaturach, foliach samoprzylepnych, banerach, siatkach mesh, pleksi, PCV i innych podłożach. Dobieramy je do miejsca ekspozycji."
       ]
-     ]
+     ],
+     "jasna": true
     },
     {
      "typ": "pd-faq",
@@ -2050,7 +2252,7 @@
        "Tak, montujemy kasetony LED jedno- i dwustronne z podłączeniem zasilania, a także lightboxy we wnętrzach."
       ]
      ],
-     "jasna": true
+     "jasna": false
     },
     {
      "typ": "wl-kontakt",
@@ -4513,6 +4715,266 @@
       "/realizacje/"
      ]
     }
+   ]
+  },
+  "blad404": {
+   "plik": "404.html",
+   "slug": "/404.html",
+   "breadcrumb": "Błąd 404",
+   "title": "Tu nic nie świeci: błąd 404 | MATEOREKLAMA",
+   "description": "Tej strony nie ma. Przejdź na stronę główną, do oferty, realizacji albo napisz do nas.",
+   "sekcje": [
+    {
+     "typ": "pd-404",
+     "h1": "Tu nic nie świeci",
+     "lead": "Tej strony nie ma albo zmienił się jej adres.",
+     "linki": [
+      [
+       "Strona główna",
+       "/"
+      ],
+      [
+       "Oferta",
+       "/oferta/"
+      ],
+      [
+       "Realizacje",
+       "/realizacje/"
+      ],
+      [
+       "Kontakt",
+       "/kontakt/"
+      ]
+     ]
+    }
+   ]
+  },
+  "strony-html": {
+   "plik": "strony-html/index.html",
+   "slug": "/strony-html/",
+   "breadcrumb": "Strony HTML",
+   "title": "Strona HTML czy WordPress? Łódź | MATEOREKLAMA",
+   "description": "Strona HTML dla firmy z Łodzi, która nie ma czasu na aktualizacje. Bez wtyczek i panelu, zmiany wprowadzamy my. Porównaj z WordPressem i napisz.",
+   "sekcje": [
+    {
+     "typ": "pd-glowa",
+     "wariant": "boks",
+     "h1": "Strona HTML dla firmy, która nie ma na nią czasu",
+     "lead": "Robimy w Łodzi strony, których nie trzeba aktualizować. Ty prowadzisz firmę, a zmiany na stronie wprowadzamy my.",
+     "przyciski": [
+      [
+       "Zapytaj o stronę",
+       "/kontakt/"
+      ],
+      [
+       "Zobacz odprojektudorealizacji.pl",
+       "https://odprojektudorealizacji.pl/"
+      ]
+     ],
+     "fakty": [
+      [
+       "phone",
+       "Szybka na telefonie",
+       "Gotowe pliki, bez bazy danych"
+      ],
+      [
+       "wrench",
+       "Bez aktualizacji",
+       "Nie ma wtyczek ani panelu"
+      ],
+      [
+       "envelope-simple",
+       "Zmiany po jednym mailu",
+       "Zwykle tego samego dnia roboczego"
+      ]
+     ]
+    },
+    {
+     "typ": "pd-blok",
+     "h2": "Dla kogo jest strona HTML?",
+     "akapity": [
+      "Strona HTML dla firmy sprawdza się tam, gdzie treści zmieniają się kilka razy w roku: cennik, godziny otwarcia, nowa usługa."
+     ],
+     "lista": [
+      "firmy usługowe",
+      "gabinety i przychodnie",
+      "salony fryzjerskie i kosmetyczne",
+      "warsztaty",
+      "restauracje"
+     ],
+     "jasna": true
+    },
+    {
+     "typ": "pd-blok",
+     "uklad": "numery",
+     "h2": "Co dostajesz?",
+     "lista": [
+      "Stronę, która szybko otwiera się na telefonie",
+      "Brak wtyczek i panelu logowania, czyli mniej miejsc do włamania",
+      "Teksty i dane przygotowane pod Google",
+      "Politykę prywatności",
+      "Brak banera cookies w podstawowej wersji",
+      "Zmiany wprowadzane przez nas"
+     ],
+     "ton": "sciana",
+     "jasna": true
+    },
+    {
+     "typ": "wl-folie",
+     "id": "porownanie",
+     "ikona": "check",
+     "h2": "Strona HTML a WordPress",
+     "tekst": "Te same potrzeby, dwa różne narzędzia.",
+     "glowa": [
+      "Co porównujemy",
+      "Strona HTML",
+      "WordPress"
+     ],
+     "wiersze": [
+      [
+       "Aktualizacje",
+       "nie są potrzebne",
+       "regularne"
+      ],
+      [
+       "Wtyczki",
+       "brak",
+       "zwykle kilka lub więcej"
+      ],
+      [
+       "Kto zmienia treści",
+       "my, po Twoim mailu",
+       "Ty w panelu albo my w pakiecie opieki"
+      ],
+      [
+       "Sklep",
+       "nie",
+       "tak, na WooCommerce"
+      ],
+      [
+       "Blog",
+       "wpisy dodajemy my",
+       "dodajesz sam"
+      ],
+      [
+       "Szybkość",
+       "bardzo duża bez dodatkowych zabiegów",
+       "zależy od hostingu i wtyczek"
+      ]
+     ]
+    },
+    {
+     "typ": "pd-wybor",
+     "h2": "Sprawdź, czy HTML Ci wystarczy",
+     "html_link": [
+      "Zapytaj o stronę",
+      "/kontakt/"
+     ]
+    },
+    {
+     "typ": "wl-kroki",
+     "h2": "Jak powstaje strona HTML?",
+     "lista": [
+      [
+       "envelope-simple",
+       "Krótki opis",
+       "Piszesz, czym zajmuje się firma i co klient ma zrobić na stronie."
+      ],
+      [
+       "pen-nib",
+       "Projekt",
+       "Wygląd na komputerze i telefonie pokazujemy po 1–2 dniach roboczych."
+      ],
+      [
+       "wrench",
+       "Poprawki",
+       "Mówisz, co zmienić, a my to poprawiamy."
+      ],
+      [
+       "globe",
+       "Publikacja",
+       "Wgrywamy stronę na serwer i przekazujemy dostępy."
+      ]
+     ],
+     "dopisek": "Od 3 dni roboczych dla jednej strony do 10 dni dla rozbudowanej, liczonych od otrzymania materiałów."
+    },
+    {
+     "typ": "pd-wzory",
+     "h2": "Jak może wyglądać taka strona?",
+     "lista": [
+      [
+       "wz-cwikla",
+       "Wzór strony restauracji Ćwikła na komputerze",
+       "Restauracja",
+       "Przykładowy wzór, firma fikcyjna",
+       "https://odprojektudorealizacji.pl/demo/cwikla/rozbudowana/"
+      ],
+      [
+       "wz-calowka",
+       "Wzór strony stolarni Calówka na komputerze",
+       "Stolarnia",
+       "Przykładowy wzór, firma fikcyjna",
+       "https://odprojektudorealizacji.pl/demo/calowka/rozbudowana/"
+      ],
+      [
+       "wz-swit",
+       "Wzór strony salonu Świt na komputerze",
+       "Salon fryzjerski",
+       "Przykładowy wzór, firma fikcyjna",
+       "https://odprojektudorealizacji.pl/demo/swit/rozbudowana/"
+      ],
+      [
+       "wz-jarkam",
+       "Strona firmy Jarkam z Łodzi na komputerze",
+       "Jarkam, jarkam.pl",
+       "Nasza realizacja: 16 podstron",
+       "https://odprojektudorealizacji.pl/realizacja-jarkam-pl"
+      ]
+     ]
+    },
+    {
+     "typ": "wl-faq",
+     "h2": "Pytania o strony HTML"
+    },
+    {
+     "typ": "wl-kontakt",
+     "h2": "Chcesz mieć stronę i o niej nie myśleć?",
+     "tekst": "Napisz, czym się zajmujesz. Zaproponujemy zakres i podamy wycenę.",
+     "link": [
+      "Kontakt",
+      "/kontakt/"
+     ]
+    }
+   ],
+   "faq": true,
+   "faq_lista": [
+    [
+     "Czy na stronie HTML mogę coś sam zmienić?",
+     "Samodzielnego panelu nie ma. Wysyłasz nam maila z nową treścią, a drobne zmiany wprowadzamy zwykle tego samego dnia roboczego."
+    ],
+    [
+     "Ile trwa wprowadzenie zmiany?",
+     "Drobna poprawka, na przykład cennik albo godziny otwarcia, trafia na stronę zwykle tego samego dnia roboczego. Przy większych zmianach podajemy termin po przeczytaniu wiadomości."
+    ],
+    [
+     "Czy strona HTML może mieć sklep?",
+     "Nie. Jeśli chcesz przyjmować zamówienia i płatności, zrobimy sklep na WordPressie i WooCommerce."
+    ],
+    [
+     "Czy strona HTML będzie widoczna w Google?",
+     "Tak, Google czyta ją bez problemu. Przygotowujemy teksty, tytuły i dane strukturalne, ale konkretnej pozycji nikt uczciwie nie obieca."
+    ],
+    [
+     "Czy można przenieść stronę z WordPressa na HTML?",
+     "Tak, jeśli strona nie potrzebuje sklepu ani częstych wpisów. Stare adresy przekierowujemy na nowe, żeby linki z Google dalej działały."
+    ],
+    [
+     "Czym jest odprojektudorealizacji.pl?",
+     "To nasza marka od stron HTML. Znajdziesz tam wzory stron i opis współpracy."
+    ]
+   ],
+   "uslugi_schema": [
+    "Strony internetowe HTML"
    ]
   }
  }

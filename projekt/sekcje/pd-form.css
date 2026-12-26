@@ -14,3 +14,4 @@
 @media(max-width:60rem){.pfs-g{grid-template-columns:minmax(0,1fr)}.pf{grid-template-columns:minmax(0,1fr)}}
 .pfs.sek:has(.pfs-h1){padding-top:7.5rem}.pfs-h1{font-size:clamp(2.6rem,5vw,5rem);line-height:1;margin-bottom:1.5rem}.pfs-h1+h2{font-size:1.5rem}
 @media(max-width:60rem){.pfs.sek:has(.pfs-h1){padding-top:6.5rem}}
+.pf-soc{gap:.5rem;margin-top:.5rem}.pf-bok .pf-soc a{width:2.9rem;height:2.9rem;border-radius:50%;display:grid;place-items:center;background:var(--tekst-1);color:var(--noc)}.pf-bok .pf-soc .ik{color:var(--z)}

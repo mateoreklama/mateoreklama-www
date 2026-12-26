@@ -12,6 +12,7 @@ ErrorDocument 404 /404.html
   # Katalog formularza (PHPMailer, config, liczniki) niedostępny z przeglądarki
   RewriteRule ^_form(/|$) - [F,L]
 
+  RewriteRule ^wycena/?$ /wycena-strony-internetowej/ [R=301,L]
   # [ZASLEPKA-MARKER] tu build_prod.sh wstawia zaślepkę (tryb z tokenem)
 
   # HTTPS

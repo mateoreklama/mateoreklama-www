@@ -2,39 +2,47 @@
 (() => {
   "use strict";
 
-  // Menu mobilne
+  // Menu: na telefonie pełny ekran z blokadą strony pod spodem, na komputerze panel usług przy „Oferta”
   const toggle = document.querySelector(".nav-toggle");
   const nav = document.getElementById("nav");
+  const of = document.querySelector(".mn-of");
+  const ddBtn = document.querySelector(".mn-dd");
+  const desktop = matchMedia("(min-width: 56.3125rem)");
+  const setDd = (open) => {
+    if (!ddBtn) return;
+    ddBtn.setAttribute("aria-expanded", String(open));
+    ddBtn.setAttribute("aria-label", open ? "Ukryj listę usług" : "Pokaż listę usług");
+    of.toggleAttribute("data-open", open);
+    of.removeAttribute("data-closed");
+  };
   if (toggle && nav) {
+    const isOpen = () => toggle.getAttribute("aria-expanded") === "true";
+    const pod = () => document.querySelectorAll("main, footer");
     const setOpen = (open) => {
       toggle.setAttribute("aria-expanded", String(open));
       toggle.setAttribute("aria-label", open ? "Zamknij menu" : "Otwórz menu");
-      if (open) nav.setAttribute("data-open", "");
-      else nav.removeAttribute("data-open");
+      nav.toggleAttribute("data-open", open);
+      document.documentElement.classList.toggle("mn-open", open);
+      pod().forEach((el) => { el.inert = open; });
+      if (open) { nav.scrollTop = 0; setDd(true); } else setDd(false);
     };
-    toggle.addEventListener("click", () => setOpen(toggle.getAttribute("aria-expanded") !== "true"));
-    nav.addEventListener("click", (e) => { if (e.target.closest("a")) setOpen(false); });
-    document.addEventListener("pointerdown", (e) => {
-      if (toggle.getAttribute("aria-expanded") === "true" && !e.target.closest("#nav, .nav-toggle")) setOpen(false);
-    });
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") { setOpen(false); toggle.focus(); }
-    });
-    matchMedia("(min-width: 52.0625rem)").addEventListener("change", (e) => { if (e.matches) setOpen(false); });
+    toggle.addEventListener("click", () => { const o = !isOpen(); setOpen(o); if (!o) toggle.focus(); });
+    nav.addEventListener("click", (e) => { if (e.target.closest("a") && isOpen()) setOpen(false); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && isOpen()) { setOpen(false); toggle.focus(); } });
+    desktop.addEventListener("change", () => setOpen(false));
+    addEventListener("pageshow", (e) => { if (e.persisted) setOpen(false); });
   }
-
-  // Rozwijane menu usług (przycisk, bez <details>, działa też na telefonach)
-  const ddBtn = document.querySelector(".nav__dd-btn");
-  const ddList = document.getElementById("nav-uslugi");
-  const setDd = (open) => {
-    if (!ddBtn || !ddList) return;
-    ddBtn.setAttribute("aria-expanded", String(open));
-    if (open) ddList.setAttribute("data-open", ""); else ddList.removeAttribute("data-open");
-  };
-  if (ddBtn && ddList) {
+  if (ddBtn && of) {
     ddBtn.addEventListener("click", () => setDd(ddBtn.getAttribute("aria-expanded") !== "true"));
-    document.addEventListener("pointerdown", (e) => { if (!e.target.closest(".nav__dd")) setDd(false); });
-    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && ddBtn.getAttribute("aria-expanded") === "true") { setDd(false); ddBtn.focus(); } });
+    document.addEventListener("pointerdown", (e) => { if (desktop.matches && !e.target.closest(".mn-of")) setDd(false); });
+    of.addEventListener("focusout", (e) => { if (desktop.matches && e.relatedTarget && !of.contains(e.relatedTarget)) setDd(false); });
+    of.addEventListener("pointerleave", () => of.removeAttribute("data-closed"));
+    document.addEventListener("keydown", (e) => {
+      if (e.key !== "Escape" || !desktop.matches) return;
+      const byl = of.contains(document.activeElement);
+      setDd(false); of.setAttribute("data-closed", "");
+      if (byl) ddBtn.focus();
+    });
   }
 
   // Obramowanie nagłówka po przewinięciu
