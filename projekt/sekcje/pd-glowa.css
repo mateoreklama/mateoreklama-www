@@ -1,4 +1,4 @@
-.pg{padding:7.5rem var(--bok) 3.5rem;background:radial-gradient(60rem 26rem at 18% 0,color-mix(in oklch,var(--z) 11%,transparent),transparent 70%)}
+.pg{padding:7.5rem var(--bok) 3.5rem;background:radial-gradient(60rem 26rem at 18% 0,color-mix(in oklch,var(--ekran) 8%,transparent),transparent 70%)}
 .pg-g{display:grid;gap:3rem;align-items:center}.pg-g:has(>:nth-child(2)){grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
 .pg h1{font-size:clamp(2.3rem,5vw,5.2rem);line-height:1.02;letter-spacing:-.045em;hyphens:manual}.pg .lead{margin-top:1.5rem}
 .pg--tekst h1{max-width:18ch}.pg--tekst .pg-g::after{content:"";display:block;height:.45rem;width:min(100%,24rem);border-radius:1rem;background:var(--z);box-shadow:0 0 2.5rem var(--z);margin-top:-1rem}

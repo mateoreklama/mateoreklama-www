@@ -17,3 +17,4 @@
 .js .re-rzad{width:max-content;overflow:visible;animation:jedz linear both;animation-timeline:--r;animation-range:contain 4% contain 96%}
 .js .re-pas{display:block}.js .re-pas b{animation:pas linear both;animation-timeline:--r;animation-range:contain 4% contain 96%}@keyframes pas{from{scale:.08 1}to{scale:1 1}}
 @keyframes jedz{to{translate:calc(-100% + 100vw) 0}}}}
+.szyba picture{display:block;height:100%}

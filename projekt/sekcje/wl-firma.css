@@ -4,3 +4,4 @@
 .fi-c{background:var(--sciana);border-radius:1.2rem;padding:2rem;box-shadow:inset 0 0 0 2px var(--z),0 0 3rem color-mix(in oklch,var(--z) 20%,transparent)}.fi-c h3{margin-top:0}.fi-c p{color:var(--cichy);margin-bottom:1rem}
 .tabela th{font-weight:500}.fi-c td{text-align:right;font-weight:700;--dziura:var(--sciana);padding-block:.55rem}
 @media(max-width:60rem){.fi-g{grid-template-columns:minmax(0,1fr);gap:3rem}.fi-c{padding:1.4rem}}
+.fi-c td{width:1%;white-space:nowrap}

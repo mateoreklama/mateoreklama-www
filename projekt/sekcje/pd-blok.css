@@ -9,3 +9,4 @@
 .bl-k{padding:1.6rem;border-radius:1.2rem;background:var(--panel)}.bl-k p{color:var(--cichy)}.bl-k .lk{margin-top:.8rem}.bl-k .kolo{background:var(--noc)}
 .bl--bok .bl-ks{grid-template-columns:minmax(0,1fr)}
 @media(max-width:60rem){.bl--bok .bl-g{grid-template-columns:minmax(0,1fr);gap:1.5rem}.bl-l--n{grid-template-columns:minmax(0,1fr)}}
+.bl.jasna .bl-l--n li::before{color:var(--z-tusz)}

@@ -13,3 +13,4 @@
 .wy-a{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1rem 1.8rem;margin-top:2rem}
 .wy-od{margin-top:1.8rem;min-height:2.75rem;background:none;border:0;color:inherit;font:inherit;font-weight:600;cursor:pointer;text-decoration:underline}
 @media(max-width:40rem){.wy-por,.wy-o{grid-template-columns:minmax(0,1fr)}.wy-sw{gap:.6rem}.wy-sw span{width:5.5rem}}
+.wy-q p{max-width:none}

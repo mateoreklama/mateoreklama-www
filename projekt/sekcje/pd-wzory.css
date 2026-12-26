@@ -3,3 +3,4 @@
 .wz a{display:block;border-radius:1rem}.wz picture{display:block;padding:.4rem;border-radius:1rem;background:var(--panel);box-shadow:0 1rem 2.5rem -1.5rem oklch(0% 0 0/.45);transition:translate .25s}.wz a:hover picture{translate:0 -.4rem}
 .wz img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:top;border-radius:.65rem}.wz h3{margin-top:1rem;font-size:1.25rem}.wz p{color:var(--cichy);font-size:.9375rem}
 @media(max-width:68rem){.wz ul{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:40rem){.wz ul{grid-template-columns:minmax(0,1fr)}}
+.wz img{aspect-ratio:16/10;object-position:0 0}

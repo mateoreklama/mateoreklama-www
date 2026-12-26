@@ -19,3 +19,4 @@
 html:not(.js) .wl{display:none}
 @media(max-width:60rem){.noc{width:235vw;top:0;translate:-19% -9%}.cie{background:linear-gradient(0deg,var(--noc) 34%,transparent 66%)}.tx{width:auto;left:var(--bok);bottom:1.5rem}.tx p{margin:.8rem 0 1.2rem;font-size:1.0625rem}.tx .r{gap:1.2rem}.wl i{width:2.6rem;height:4rem}.wl{min-width:0}}
 @media(prefers-reduced-motion:reduce){.hero[data-s=szyld] .sw,.hero[data-s=www] .ww{animation:none!important;opacity:1}}
+.noc img{filter:saturate(.3)}
