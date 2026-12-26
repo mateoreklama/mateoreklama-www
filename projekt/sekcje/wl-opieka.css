@@ -1,5 +1,5 @@
-.wo.sek{padding-block:clamp(3.5rem,8vh,6rem)}.wo-g{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(2rem,5vw,5rem);align-items:center}
-.wo h2{font-size:clamp(2rem,3.8vw,3.8rem);line-height:1.05}.wo-a{margin-block:1.2rem 2rem}
+.wo.sek{padding-block:clamp(3.5rem,8vh,6rem)}.wo-g{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(2rem,5vw,5rem);align-items:end}
+.wo h2{font-size:clamp(2rem,3.8vw,3.8rem);line-height:1.05}.wo-a{margin-block:1.2rem}.wo-o{margin-bottom:1.5rem;color:var(--cichy);max-width:46ch}
 .wo-t{display:grid;gap:.7rem;padding:1rem;border-radius:1.4rem;background:var(--sciana)}.wo-t[hidden]{display:none}
 .wo-t button{display:flex;gap:1.2rem;align-items:center;min-height:4.25rem;padding:.6rem 1.2rem;border:0;border-radius:1rem;background:var(--panel);color:inherit;font:800 1.5rem/1.1 Arc,sans-serif;text-align:left;cursor:pointer}
 .wo-t small{display:block;font:600 .875rem/1.3 Fam,sans-serif;color:var(--cichy);margin-top:.2rem}
@@ -8,4 +8,4 @@
 .wo-p{display:grid;gap:1rem;list-style:none;margin:0;padding:0}.wo-p>li{padding:clamp(1.5rem,3vw,2.5rem);border-radius:1.4rem;background:var(--sciana)}
 .wo-p h3{font-size:2rem}.wo-c{margin-block:.8rem 1.2rem}.wo-c b{font:800 2rem/1.15 Arc,sans-serif;--dziura:var(--sciana);margin-right:.5rem}
 .js .wo-p>li:not([data-on]){display:none}
-@media(max-width:60rem){.wo-g{grid-template-columns:minmax(0,1fr)}.wo-t{grid-template-columns:repeat(2,minmax(0,1fr));padding:.6rem}.wo-t button{gap:.6rem;font-size:1.05rem;padding:.5rem .7rem}.wo-t i{width:2.6rem;height:1.5rem;background:radial-gradient(circle at .75rem 50%,var(--ciemny) .5rem,transparent .55rem),var(--zgaszony)}.wo-t [aria-pressed=true] i{background:radial-gradient(circle at calc(100% - .75rem) 50%,var(--ciemny) .5rem,transparent .55rem),var(--z)}.wo-t small{font-size:.75rem}}
+@media(max-width:60rem){.wo-g{grid-template-columns:minmax(0,1fr);gap:1rem}.wo-t{grid-template-columns:repeat(2,minmax(0,1fr));padding:.6rem}.wo-t button{gap:.6rem;font-size:1.05rem;padding:.5rem .7rem}.wo-t i{width:2.6rem;height:1.5rem;background:radial-gradient(circle at .75rem 50%,var(--ciemny) .5rem,transparent .55rem),var(--zgaszony)}.wo-t [aria-pressed=true] i{background:radial-gradient(circle at calc(100% - .75rem) 50%,var(--ciemny) .5rem,transparent .55rem),var(--z)}.wo-t small{font-size:.75rem}}

@@ -2,7 +2,7 @@
 .re-st{padding:5rem 0;overflow:clip}
 .re-gl{padding-inline:var(--bok);display:flex;flex-wrap:wrap;gap:1rem 3rem;align-items:end;justify-content:space-between;margin-bottom:2.5rem}
 .re-gl h2{max-width:18ch}.re-gl p{color:var(--cichy);max-width:36ch}
-.re-rzad{display:flex;gap:2rem;align-items:flex-end;overflow-x:auto;padding:2rem var(--bok);scroll-snap-type:x proximity}
+.re-rzad{scroll-padding-inline:var(--bok);display:flex;gap:2rem;align-items:flex-end;overflow-x:auto;padding:2rem var(--bok);scroll-snap-type:x proximity}
 .re-rzad li{flex:none;width:min(70vw,19rem);scroll-snap-align:start}.re-rzad .o1{width:min(62vw,15rem)}.re-rzad .o2{width:min(76vw,23rem)}.re-rzad .o3{width:min(66vw,17rem)}.re-rzad .foto{width:min(80vw,25rem)}
 .szyba{display:block;height:min(48svh,27rem);overflow:clip;border-radius:.9rem;box-shadow:0 0 0 2px oklch(55% .03 264),0 0 3.5rem color-mix(in oklch,var(--ekran) 28%,transparent);transition:box-shadow .3s}
 .o1 .szyba{height:min(40svh,22rem)}.o3 .szyba{height:min(44svh,24rem)}
@@ -11,9 +11,11 @@
 .re-rzad a:hover .szyba,.re-rzad a:focus-visible .szyba{box-shadow:0 0 0 2px var(--z),0 0 4rem color-mix(in oklch,var(--z) 45%,transparent)}
 .re-rzad a:hover img{object-position:bottom}.re-rzad .foto a:hover img{object-position:center}
 .re-pas{display:none;height:3px;margin:1.5rem var(--bok) 0;background:var(--c-line)}.re-pas b{display:block;height:100%;background:var(--z);box-shadow:0 0 1rem var(--z);transform-origin:left}
-.pod{display:block;margin-top:1rem;font-weight:700}
-@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
-.js .re{height:340vh}.js .re-st{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;padding:0}
+.pod{display:block;margin-top:1rem;font-weight:700}.pod small{display:block;font-size:.9375rem;font-weight:500;color:var(--cichy)}
+.re-w{margin:1.5rem var(--bok) 0}.re-w a{display:inline-flex;align-items:center;gap:.6rem;min-height:3rem;padding:.6rem 1.6rem;border-radius:10rem;border:2px solid var(--tekst-1);font-weight:700}.re-w a:hover{background:var(--tekst-1);color:var(--noc)}
+@media(max-width:60rem){.re-st{padding:3.5rem 0}.re-rzad{scroll-snap-type:x mandatory;scroll-padding-inline:var(--bok);gap:1rem}}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference) and (min-width:60.0625rem){
+.js .re{height:240vh}.js .re-st{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;padding:0}
 .js .re-rzad{width:max-content;overflow:visible;animation:jedz linear both;animation-timeline:--r;animation-range:contain 4% contain 96%}
 .js .re-pas{display:block}.js .re-pas b{animation:pas linear both;animation-timeline:--r;animation-range:contain 4% contain 96%}@keyframes pas{from{scale:.08 1}to{scale:1 1}}
 @keyframes jedz{to{translate:calc(-100% + 100vw) 0}}}}

@@ -7,3 +7,4 @@
 @supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.kroki::before{animation-name:linia-y}@keyframes linia-y{from{scale:1 0}to{scale:1 1}}}}}
 
 @media(min-width:60.0625rem){.kroki:has(>li:nth-child(5)){grid-template-columns:repeat(5,minmax(0,1fr));gap:1.4rem}}
+.kroki .kr-l{display:flex;margin-top:.4rem;color:var(--tekst-1)}

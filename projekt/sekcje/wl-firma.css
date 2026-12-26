@@ -5,3 +5,5 @@
 .tabela th{font-weight:500}.fi-c td{text-align:right;font-weight:700;--dziura:var(--sciana);padding-block:.55rem}
 @media(max-width:60rem){.fi-g{grid-template-columns:minmax(0,1fr);gap:3rem}.fi-c{padding:1.4rem}}
 .fi-c td{width:1%;white-space:nowrap}
+@media(max-width:60rem){.fi h2{font-size:1.6rem;letter-spacing:-.03em}.fi-c{padding:1.2rem 1rem}.fi-c th{font-size:1rem;padding-right:.6rem}.fi-c td{width:8.4rem;white-space:normal}.fi-c td .nowrap{white-space:normal}.fi-c td .metka{font-size:.95rem;padding:.25em .5em .25em 1.35em}}
+.fi-c th,.fi-c td{vertical-align:middle}

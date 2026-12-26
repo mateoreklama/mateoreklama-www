@@ -147,13 +147,24 @@
      "typ": "wl-hero",
      "foto": "k-noc",
      "h1": "Włączamy firmy w Łodzi",
-     "lead": "Na ulicy i w internecie. Szyldy, strony www, druk i oklejanie robimy od 2009 roku."
-    },
-    {
-     "typ": "wl-strona",
-     "h2": "Strona też ma włącznik",
-     "tekst": "Zaczynamy od szkicu, potem układamy treść, a na końcu ją zapalamy. Gotowa od 14 dni.",
-     "jasna": true
+     "lead": "Na ulicy i w internecie. Szyldy, strony www, druk i oklejanie robimy od 2009 roku.",
+     "strony": [
+      [
+       "polepodnamiotem-pl",
+       "Pole pod Namiotem, strona internetowa",
+       "/realizacja/strona-internetowa-polepodnamiotem-pl/"
+      ],
+      [
+       "woodwik-pl",
+       "WoodWik, sklep internetowy",
+       "/realizacja/sklep-internetowy-woodwik-pl/"
+      ],
+      [
+       "rajskie-com-pl",
+       "Rajskie Manu, strona restauracji",
+       "/realizacja/strona-internetowa-rajskie-com-pl/"
+      ]
+     ]
     },
     {
      "typ": "wl-uslugi",
@@ -162,7 +173,11 @@
       [
        "Strony www",
        "WordPress i sklepy WooCommerce. Gotowe od 14 dni.",
-       "/tworzenie-stron-internetowych/"
+       "/tworzenie-stron-internetowych/",
+       [
+        "Prosta strona HTML",
+        "/strony-html/"
+       ]
       ],
       [
        "Szyldy",
@@ -172,7 +187,7 @@
       [
        "Oklejanie",
        "Witryny i auta. Folia trzyma od 5 do 10 lat.",
-       "/montaz-reklam-i-oklejanie/"
+       "/montaz-reklam-i-oklejanie/#oklejanie"
       ],
       [
        "Druk",
@@ -189,70 +204,73 @@
        "Aktualizacje i zmiany na stronie. Od 60 zł netto miesięcznie.",
        "/pakiety-obsluga-wordpress/"
       ]
-     ]
-    },
-    {
-     "typ": "pd-wybor",
-     "h2": "WordPress czy HTML?"
+     ],
+     "jasna": true
     },
     {
      "typ": "wl-realizacje",
      "h2": "Realizacje, które możesz obejrzeć",
-     "tekst": "Każdy z tych projektów ma osobną stronę ze zdjęciami i opisem prac.",
+     "tekst": "Szyldy, witryny i strony naszych klientów.",
      "lista": [
       [
        "taniej-auto-bok",
-       "Taniej Auto, witryna i szyld",
+       "Taniej Auto",
        "Oklejona witryna i szyld biura Taniej Auto",
-       "/realizacja/oklejenie-witryny-biura-szyld-litery-3d/"
+       "/realizacja/oklejenie-witryny-biura-szyld-litery-3d/",
+       "witryna i szyld",
+       true
       ],
       [
        "rajskie-manu-desk",
        "Rajskie Manu",
        "Strona restauracji Rajskie Manu",
-       "/realizacja/strona-internetowa-rajskie-com-pl/"
+       "/realizacja/strona-internetowa-rajskie-com-pl/",
+       "strona www"
+      ],
+      [
+       "g-food-art",
+       "Food Art",
+       "Podświetlane logo restauracji Food Art w miedzianej ramie",
+       "/realizacje/",
+       "szyld",
+       true
       ],
       [
        "woodwik-desk",
-       "WoodWik, sklep",
+       "WoodWik",
        "Sklep internetowy WoodWik z meblami ze sklejki",
-       "/realizacja/sklep-internetowy-woodwik-pl/"
+       "/realizacja/sklep-internetowy-woodwik-pl/",
+       "sklep internetowy"
+      ],
+      [
+       "g-kopec-kaseton",
+       "dr Irena Kopeć",
+       "Świecący kaseton gabinetu dr Irena Kopeć po zmroku",
+       "/realizacja/strona-internetowa-drirenakopec-pl/",
+       "kaseton LED",
+       true
       ],
       [
        "vorster-desk",
        "Vorster",
        "Strona producenta maszyn Vorster",
-       "/realizacja/strona-internetowa-vorster-pl/"
+       "/realizacja/strona-internetowa-vorster-pl/",
+       "strona www"
+      ],
+      [
+       "g-lodka-kids",
+       "Łódka Optyk Kids",
+       "Witryna salonu Łódka Optyk Kids z kolorowymi zdjęciami dzieci w okularach",
+       "/realizacje/",
+       "witryna",
+       true
       ],
       [
        "greg-garden-desk",
        "Greg Garden",
        "Strona firmy ogrodniczej Greg Garden",
-       "/realizacja/strona-internetowa-greggarden-pl/"
-      ],
-      [
-       "mediprotect-desk",
-       "Medi-Protect",
-       "Strona firmy Medi-Protect",
-       "/realizacja/strona-internetowa-mediprotect-pl/"
-      ],
-      [
-       "pole-pod-namiotem-desk",
-       "Pole pod Namiotem",
-       "Strona Pole pod Namiotem",
-       "/realizacja/strona-internetowa-polepodnamiotem-pl/"
-      ],
-      [
-       "shubi-desk",
-       "Shubi",
-       "Strona internetowa Shubi",
-       "/realizacja/strona-internetowa-shubi-pl/"
-      ],
-      [
-       "pura-vida-social-club-desk",
-       "Pura Vida Social Club",
-       "Strona Pura Vida Social Club",
-       "/realizacja/strona-internetowa-puravida-com-pl/"
+       "/realizacja/strona-internetowa-greggarden-pl/",
+       "strona www"
       ]
      ]
     },
@@ -274,10 +292,6 @@
        "Paula Bielecka"
       ]
      ]
-    },
-    {
-     "typ": "wl-opieka",
-     "h2": "Masz stronę na WordPressie? Zajmiemy się nią."
     },
     {
      "typ": "wl-firma",
@@ -326,7 +340,11 @@
       [
        "chat-circle-text",
        "Brief",
-       "Piszesz albo dzwonisz i mówisz, czego potrzebujesz. Przy stronie www wypełniasz formularz, zajmuje to 3–5 minut."
+       "Piszesz albo dzwonisz i mówisz, czego potrzebujesz. Przy stronie www wypełniasz formularz, zajmuje to 3–5 minut.",
+       [
+        "Wypełnij brief",
+        "/wycena-strony-internetowej/"
+       ]
       ],
       [
        "calculator",
@@ -346,9 +364,21 @@
      ]
     },
     {
+     "typ": "wl-opieka",
+     "h2": "Masz stronę na WordPressie? Zajmiemy się nią.",
+     "jasna": true,
+     "tekst": "Aktualizujemy WordPressa i wtyczki, a w wyższych pakietach wprowadzamy też zmiany na stronie."
+    },
+    {
+     "typ": "pd-wybor",
+     "h2": "WordPress czy HTML?",
+     "ciemne": true
+    },
+    {
      "typ": "wl-faq",
      "h2": "Najczęstsze pytania",
-     "jasna": true
+     "jasna": true,
+     "dopisek": "Nie ma tu Twojego pytania?"
     },
     {
      "typ": "wl-kontakt",
@@ -357,6 +387,10 @@
      "link": [
       "Wypełnij brief strony",
       "/wycena-strony-internetowej/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ]
@@ -435,6 +469,7 @@
     },
     {
      "typ": "wl-folie",
+     "kotwica": "oklejanie",
      "id": "fw-h",
      "ikona": "storefront",
      "h2": "Jaką folię wybrać na witrynę?",
@@ -577,8 +612,8 @@
      "typ": "wl-kontakt",
      "h2": "Wyślij zdjęcie, podamy cenę",
      "tekst": "Zrób telefonem zdjęcie witryny, ściany albo auta i wyślij je na biuro@mateoreklama.pl. Dopisz adres i mniej więcej podaj wymiary.",
-     "link": [
-      "Kontakt",
+     "przycisk": [
+      "Wyceń projekt",
       "/kontakt/"
      ]
     }
@@ -813,8 +848,8 @@
      "typ": "wl-kontakt",
      "h2": "Nie wiesz, od czego zacząć?",
      "tekst": "Napisz, czym się zajmujesz i czego potrzebujesz. Podpowiemy zakres i przygotujemy wycenę.",
-     "link": [
-      "Kontakt",
+     "przycisk": [
+      "Wyceń projekt",
       "/kontakt/"
      ]
     }
@@ -1240,8 +1275,8 @@
      "typ": "wl-kontakt",
      "h2": "Zapytaj o wycenę druku",
      "tekst": "Napisz, co chcesz wydrukować, w jakim nakładzie i na kiedy. Przygotujemy wycenę.",
-     "link": [
-      "Kontakt",
+     "przycisk": [
+      "Wyceń projekt",
       "/kontakt/"
      ]
     }
@@ -1552,8 +1587,8 @@
      "typ": "wl-kontakt",
      "h2": "Podaj adres swojej strony",
      "tekst": "Podaj jej adres i napisz, co się dzieje. Sprawdzimy i zaproponujemy rozwiązanie.",
-     "link": [
-      "Kontakt",
+     "przycisk": [
+      "Wyceń projekt",
       "/kontakt/"
      ]
     }
@@ -1796,8 +1831,8 @@
      "typ": "wl-kontakt",
      "h2": "Który pakiet wybrać?",
      "tekst": "Podaj adres strony, a podpowiemy, ile opieki naprawdę potrzebuje.",
-     "link": [
-      "Kontakt",
+     "przycisk": [
+      "Wyceń projekt",
       "/kontakt/"
      ]
     }
@@ -2162,7 +2197,9 @@
        "taniej-auto-bok",
        "Taniej Auto, witryna i szyld",
        "Oklejona witryna i szyld biura Taniej Auto",
-       "/realizacja/oklejenie-witryny-biura-szyld-litery-3d/"
+       "/realizacja/oklejenie-witryny-biura-szyld-litery-3d/",
+       "",
+       true
       ],
       [
        "rajskie-manu-desk",
@@ -2223,8 +2260,8 @@
      "typ": "wl-kontakt",
      "h2": "Porozmawiajmy o Twojej firmie",
      "tekst": "Napisz albo zadzwoń: +48 507 513 486.",
-     "link": [
-      "Kontakt",
+     "przycisk": [
+      "Wyceń projekt",
       "/kontakt/"
      ]
     }
@@ -2487,8 +2524,8 @@
      "typ": "wl-kontakt",
      "h2": "Nie ma tu Twojego pytania?",
      "tekst": "Napisz albo zadzwoń: +48 507 513 486.",
-     "link": [
-      "Kontakt",
+     "przycisk": [
+      "Wyceń projekt",
       "/kontakt/"
      ]
     }
@@ -2747,6 +2784,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -2827,6 +2868,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -2907,6 +2952,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -2989,6 +3038,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -3064,6 +3117,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -3144,6 +3201,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -3220,6 +3281,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -3299,6 +3364,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -3379,6 +3448,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -3471,6 +3544,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -3546,6 +3623,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -3625,6 +3706,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -3705,6 +3790,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -3786,6 +3875,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -3866,6 +3959,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -3946,6 +4043,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -4027,6 +4128,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -4108,6 +4213,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -4217,6 +4326,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -4292,6 +4405,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -4370,6 +4487,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -4447,6 +4568,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -4527,6 +4652,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ],
@@ -4853,8 +4982,8 @@
      "typ": "wl-kontakt",
      "h2": "Twoja firma może być następna",
      "tekst": "Opisz, czego potrzebujesz, a przygotujemy wycenę.",
-     "link": [
-      "Kontakt",
+     "przycisk": [
+      "Wyceń projekt",
       "/kontakt/"
      ]
     }
@@ -4942,6 +5071,10 @@
      "link": [
       "Wszystkie realizacje",
       "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
      ]
     }
    ]
@@ -5176,8 +5309,8 @@
      "typ": "wl-kontakt",
      "h2": "Chcesz mieć stronę i o niej nie myśleć?",
      "tekst": "Napisz, czym się zajmujesz. Zaproponujemy zakres i podamy wycenę.",
-     "link": [
-      "Kontakt",
+     "przycisk": [
+      "Wyceń projekt",
       "/kontakt/"
      ]
     }

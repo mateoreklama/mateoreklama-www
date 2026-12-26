@@ -7,3 +7,4 @@
 .fq details{transition:box-shadow .3s}.fq details[open]{box-shadow:inset 0 0 0 2px var(--z),0 0 3rem color-mix(in oklch,var(--z) 22%,transparent)}
 @media(max-width:60rem){.fq-g{grid-template-columns:minmax(0,1fr)}}
 .fq.jasna summary::after,.fq.jasna summary:hover{color:var(--z-tusz)}.fq.sek:not(.jasna){background:var(--sciana)}.fq:not(.jasna) details{background:var(--panel)}
+.fq-d{display:grid;justify-items:start;gap:.3rem;margin-top:2rem}.fq-d p{font-weight:700;font-size:1.125rem}

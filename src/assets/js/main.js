@@ -176,26 +176,60 @@
   }
 })();
 
-// Włącznik w hero: szyld -> zgaś -> strona www -> zgaś -> szyld. Raz przełącza się sam.
+// Hero: szyld na zmianę ze stronami klientów na laptopie i telefonie.
 (() => {
-  const h = document.getElementById("hero"), w = document.getElementById("wl");
-  if (h && w) {
-    const t = w.querySelector("span"), N = { szyld: "szyld", www: "stronę www" };
-    let teraz = "szyld", nast = "www", ruszal = false;
-    const przelacz = () => {
-      h.classList.add("klik");
-      if (h.dataset.s === "off") { h.dataset.s = teraz = nast; nast = teraz === "www" ? "szyld" : "www"; w.setAttribute("aria-checked", "true"); t.textContent = "Zgaś " + N[teraz]; }
-      else { h.dataset.s = "off"; w.setAttribute("aria-checked", "false"); t.textContent = "Włącz " + N[nast]; }
-      w.setAttribute("aria-label", "Światło: " + (h.dataset.s === "off" ? "wyłączone" : N[teraz]));
+  const h = document.getElementById("hero");
+  if (h) {
+    const sp = h.querySelector(".sp"), strony = Array.from(h.querySelectorAll(".sp-k"));
+    const wybor = Array.from(h.querySelectorAll(".px-s button")), pz = h.querySelector(".px-z");
+    const redukcja = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const wczytaj = (el) => el.querySelectorAll("img[data-srcset], img[data-src]").forEach((i) => {
+      if (i.dataset.srcset) { i.srcset = i.dataset.srcset; i.removeAttribute("data-srcset"); }
+      else { i.src = i.dataset.src; i.removeAttribute("data-src"); }
+    });
+    let krok = 0, nr = -1, www = false, pauza = false, widac = true, fokus = false, gotowe = false, zegar = 0;
+    const tlo = () => wczytaj(h.querySelector(".noc"));
+    const pokaz = (strona) => {
+      www = strona !== null;
+      if (www) {
+        nr = strona; tlo(); wczytaj(strony[nr]);
+        strony.forEach((s, i) => { s.classList.toggle("on", i === nr); s.inert = i !== nr; });
+      } else strony.forEach((s) => { s.inert = true; });
+      h.dataset.s = www ? "www" : "szyld";
+      wybor.forEach((b) => b.setAttribute("aria-pressed", String((b.dataset.p === "www") === www)));
     };
-    w.addEventListener("click", () => { ruszal = true; przelacz(); });
-    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) [4600, 5500].forEach((ms) => setTimeout(() => { if (!ruszal) przelacz(); }, ms));
+    const plan = () => {
+      clearTimeout(zegar);
+      if (redukcja || !gotowe || pauza || !widac || fokus || document.hidden) return;
+      if (!www) wczytaj(strony[(nr + 1) % strony.length]);
+      zegar = setTimeout(() => { h.classList.add("klik"); pokaz(www ? null : (nr + 1) % strony.length); plan(); }, www ? 5000 : 4000);
+    };
+    const ustawPauze = (p) => {
+      pauza = p; pz.toggleAttribute("data-pauza", p);
+      pz.setAttribute("aria-label", p ? "Wznów zmianę" : "Zatrzymaj zmianę");
+      plan();
+    };
+    wybor.forEach((b) => b.addEventListener("click", () => {
+      h.classList.add("klik");
+      if ((b.dataset.p === "www") !== www) pokaz(www ? null : (nr + 1) % strony.length);
+      ustawPauze(true);
+    }));
+    pz.addEventListener("click", () => ustawPauze(!pauza));
+    h.addEventListener("focusin", (e) => { fokus = e.target.matches(":focus-visible"); plan(); });
+    h.addEventListener("focusout", (e) => { if (!h.contains(e.relatedTarget)) { fokus = false; plan(); } });
+    document.addEventListener("visibilitychange", plan);
+    new IntersectionObserver(([en]) => { widac = en.isIntersecting; plan(); }, { threshold: 0.2 }).observe(h);
+    const start = () => { gotowe = true; tlo(); wczytaj(strony[0]); plan(); };
+    if (document.readyState === "complete") start(); else addEventListener("load", start, { once: true });
   }
   // Rząd realizacji przesuwa się przewijaniem: fokus z klawiatury przewija stronę do właściwego okna.
   const re = document.querySelector(".re"), rz = document.querySelector(".re-rzad");
   if (re && rz) rz.addEventListener("focusin", (e) => {
-    if (!e.target.matches(":focus-visible") || getComputedStyle(rz).animationName === "none") return;
-    const li = e.target.closest("li"), max = rz.scrollWidth - innerWidth;
+    if (!e.target.matches(":focus-visible")) return;
+    const li = e.target.closest("li");
+    // Telefon i brak przypięcia: zwykłe przewijanie rzędu w bok.
+    if (getComputedStyle(rz).animationName === "none") { li.scrollIntoView({ block: "nearest", inline: "start" }); return; }
+    const max = rz.scrollWidth - innerWidth;
     const p = Math.min(1, Math.max(0, (li.offsetLeft - innerWidth / 3) / max));
     const dl = re.offsetHeight - innerHeight;
     scrollTo({ top: re.getBoundingClientRect().top + scrollY + dl * (0.04 + 0.92 * p), behavior: "instant" });

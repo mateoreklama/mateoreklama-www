@@ -1,6 +1,0 @@
-<?php
-function s_wl_strona(array $d): string {
-    return '<section class="sz" aria-labelledby="sz-h"><div class="st"><div class="sl"><h2 id="sz-h">' . e($d['h2']) . '</h2><p>' . e($d['tekst']) . '</p><p><a class="lk" href="/tworzenie-stron-internetowych/">Tworzenie stron internetowych ' . ikona('arrow-right') . '</a></p></div>'
-    . '<div class="okno"><div class="ob2" aria-hidden="true"><b></b><b></b><b></b><span>polepodnamiotem.pl</span></div><div class="ek"><svg viewBox="0 0 1200 760" aria-hidden="true"><g class="kr"><path pathLength="1" d="M60 48h1080v440H60z"/><path pathLength="1" d="M90 110h470M90 170h400M90 230h250"/><path pathLength="1" d="M90 310h230M90 335h160"/><path pathLength="1" d="M90 385h110v36H90z"/><path pathLength="1" d="M620 80h490v330H620zM620 410l170-150 110 90 90-70 120 130"/><path pathLength="1" d="M60 560h320M440 560h320M820 560h320"/><path pathLength="1" d="M60 650h500v110H60zM640 690h380"/></g><g class="kl"><path class="kl1" d="M60 48h1080v440H60z"/><path d="M620 80h490v330H620z"/><path d="M90 385h110v36H90z"/><path d="M60 650h500v110H60z"/></g></svg>'
-    . pic('pole-duze', 'Strona internetowa Pole pod Namiotem zrobiona przez MATEOREKLAMA', '(max-width: 960px) 100vw, 66vw') . '</div></div></div></section>';
-}

@@ -1,13 +1,19 @@
-.ul.sek{padding-block:clamp(3.5rem,7vh,6rem)}.ul h2{font-size:clamp(1.5rem,2.4vw,2.2rem);letter-spacing:-.02em;margin-bottom:2.5rem}
-.ul li a{display:grid;grid-template-columns:minmax(0,7.2fr) minmax(0,4.8fr);align-items:center;gap:2rem;font:800 clamp(2rem,min(6.8vw,13svh),7.5rem)/1.1 Arc,sans-serif;font-stretch:125%;letter-spacing:-.045em;color:var(--zgaszony);view-timeline:--l block}
-.ul li a small{font:500 1.3rem/1.45 Fam,sans-serif;letter-spacing:0;color:var(--cichy);max-width:24rem;text-wrap:balance}
-.ul li a:hover,.ul li a:focus-visible{color:var(--z)}
+.ul.sek{padding-block:clamp(3rem,6vh,5rem)}.ul h2{font-size:clamp(1.5rem,2.4vw,2.2rem);letter-spacing:-.02em;margin-bottom:1.5rem}
+.ul li{view-timeline:--l block}.ul li+li{border-top:1px solid var(--c-line)}
+.ul li>a{display:grid;grid-template-columns:minmax(0,7.2fr) minmax(0,4.8fr) auto;align-items:center;gap:2rem;padding-block:.15rem;color:var(--tekst-1)}
+.ul li>a>span{justify-self:start;padding-inline:.12em;margin-inline:-.12em;border-radius:.16em;font:800 clamp(2rem,min(5.4vw,8.6svh),6rem)/1.1 Arc,sans-serif;font-stretch:125%;letter-spacing:-.045em}
+.ul li small{font-size:1.2rem;line-height:1.45;color:var(--cichy);max-width:24rem;text-wrap:balance}
+.ul li i{display:grid;place-items:center;width:3rem;height:3rem;border-radius:50%;border:2px solid currentColor;transition:translate .25s,background-color .25s}
+.ul li i .ik{width:1.3rem;height:1.3rem}
+.ul li>a:hover i,.ul li>a:focus-visible i{translate:4px 0;background:var(--z);border-color:var(--z);color:var(--ciemny)}
+.ul-x{margin:0 0 .5rem;max-width:none}.ul-x a{display:inline-flex;align-items:center;gap:.4rem;min-height:2rem;font-weight:700;color:var(--cichy)}.ul-x a:hover{color:var(--tekst-1)}.ul-x .ik{width:1rem;height:1rem}
+/* Ciemne tło: świecą litery. Jasne: żółte pole pod nazwą (żółte litery nie miałyby kontrastu). */
+.ul li>a:hover>span,.ul li>a:focus-visible>span{color:var(--z);text-shadow:0 0 .4em color-mix(in oklch,var(--z) 65%,transparent)}
+.ul.jasna li>a:hover>span,.ul.jasna li>a:focus-visible>span{color:var(--tekst-1);text-shadow:none;background:var(--z);box-shadow:0 0 2.5rem color-mix(in oklch,var(--z) 75%,transparent)}
 @supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
-.ul li a>span{animation:swie linear both;animation-timeline:--l;animation-range:cover 18% cover 82%}
-.ul li a small{animation:poj linear both;animation-timeline:--l;animation-range:cover 18% cover 82%}
-.ul li a:hover>*,.ul li a:focus-visible>*{animation:none}}}
-@media(prefers-reduced-motion:reduce){.ul li a{color:var(--tekst-1)}}
-@keyframes swie{0%,24%{color:var(--zgaszony);text-shadow:none}30%{color:var(--z);text-shadow:0 0 .35em color-mix(in oklch,var(--z) 60%,transparent)}33%{color:var(--zgaszony);text-shadow:none}37%,66%{color:var(--z-jasny);text-shadow:0 0 .4em color-mix(in oklch,var(--z) 65%,transparent)}78%,100%{color:var(--zgaszony);text-shadow:none}}
-@keyframes poj{0%,34%{opacity:0;translate:2rem 0}42%,64%{opacity:1;translate:0}74%,100%{opacity:0}}
-@media(min-width:60.0625rem){.ul li a>span{white-space:nowrap}}
-@media(max-width:60rem){.ul li a{grid-template-columns:minmax(0,1fr);gap:.4rem;padding-block:.9rem}.ul li a small{font-size:1rem}.ul li a small{animation:none}}
+.ul li>a>span{animation:swie linear both;animation-timeline:--l;animation-range:cover 18% cover 82%}
+.ul.jasna li>a>span{animation-name:swie-j}
+.ul li>a:hover>span,.ul li>a:focus-visible>span{animation:none}}}
+@keyframes swie{0%,24%,33%,78%,100%{color:var(--tekst-1);text-shadow:none}30%,37%,66%{color:var(--z);text-shadow:0 0 .4em color-mix(in oklch,var(--z) 65%,transparent)}}
+@keyframes swie-j{0%,24%,33%,78%,100%{background-color:transparent;box-shadow:none}30%,37%,66%{background-color:var(--z);box-shadow:0 0 2.5rem color-mix(in oklch,var(--z) 75%,transparent)}}
+@media(max-width:60rem){.ul li{padding-block:.7rem}.ul li>a{grid-template-columns:minmax(0,1fr) auto;gap:.3rem 1rem}.ul li>a>span{grid-column:1}.ul li small{grid-column:1;font-size:1rem}.ul li i{grid-column:2;grid-row:1/3;width:2.6rem;height:2.6rem}}

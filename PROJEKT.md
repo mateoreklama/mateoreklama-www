@@ -37,12 +37,12 @@ Lighthouse lokalnie mobile: główna 98, realizacje 97 (LCP 2,6 s, lekko ponad 2
 Sloplint: tylko FAIL 19 (zakresy liczb) i 48 (uchylone). Krytyka Opus była tylko dla głównej i montażu.
 
 ## Odstępstwa od WYGLAD.md
-Sekcje ciemne i jasne na przemian (24.12, Mateo: „pół na pół”; flaga `jasna` w strona.json, tokeny `.jasna` w kierunku); przypięte sceny „Strona też ma włącznik” i „Realizacje” wyższe niż ekran (z założenia).
+Sekcje ciemne i jasne na przemian (24.12, Mateo: „pół na pół”; flaga `jasna` w strona.json, tokeny `.jasna` w kierunku); przypięta scena „Realizacje” wyższa niż ekran na komputerze (z założenia; scena „Strona też ma włącznik” usunięta 26.12).
 Strona główna jest dłuższa (26.12, plan rozbudowy): doszły opieka i test „WordPress czy HTML”.
 
 ## Przed publikacją
 Usunąć `noindex`; akceptacja polityki prywatności (nowa: bez cookies i Google Analytics); config SMTP; adresy; zdjęcia kasetonu, druku i oklejonego auta od Mateo;
-zgoda na cytowanie opinii. VPS dopiero na „publikuj”.
+zgoda na cytowanie opinii; Mateo sprawdza liczbę „28 opinii” w Google (wpisana na stałe w strona.json). VPS dopiero na „publikuj”.
 
 ## Dziennik
 - 23.12.2026: budowa strony głównej i montażu wg koncepcji B; podgląd Vercel.
@@ -63,3 +63,4 @@ zgoda na cytowanie opinii. VPS dopiero na „publikuj”.
 - 26.12.2026 (5): nagłówek zawsze czarny (Mateo). Do druku, montażu i oferty dodane zdjęcia i projekt z Dysku Google: szyld Sakura (post IG), kaseton Gronowalski, napisy Mapa Travel, ulotka Łódka Optyk Kids. Mateo potwierdził Gronowalskiego i ulotkę Łódka, Mapa Travel usunięte na jego prośbę; świecący szyld na głównej zostaje.
 - 26.12.2026 (6): podgląd Vercel zamknięty (Mateo): wejście tylko przez ?podglad=TOKEN, src/middleware.js z generatora, w repo sam skrót (projekt/podglad.sha256). Nowy token = nowy skrót. Na VPS plik nie jedzie.
 - 26.12.2026 (7): przegląd strony głównej i `PLAN-GLOWNA.md` dla Sonneta (hero: szyld na zmianę z laptopem i telefonem, bez sceny „Strona też ma włącznik”, realizacje pół na pół, test HTML/WordPress za opieką). Szkice w `plansze/`.
+- 26.12.2026 (8): wykonany `PLAN-GLOWNA.md`: hero szyld na zmianę z laptopem i telefonem (przełącznik i pauza), bez sceny „Strona też ma włącznik”, nowe usługi, 8 realizacji pół na pół, kontakt prowadzi do `/kontakt/`, drobne poprawki. Po ocenie Opusa: linie między usługami, wyrównana opieka i start rzędu realizacji, bez podkreśleń nowych linków. Zmiany względem planu: „Co włączamy” na jasnym tle (bez tego hero i usługi byłyby dwiema ciemnymi sekcjami obok siebie), więc podświetlony wiersz to żółte pole pod nazwą; pod realizacjami tekst „naszych klientów” (region nie wszystkich firm potwierdzony). `silnik/og.py` nie działa (czyta fonty w cudzysłowach, a kierunek ich nie ma), og.jpg bez zmian, bo szyld i H1 te same. Kontrole: check_site 0, html-validate 0, axe 0, Lighthouse mobile lokalnie 100 (przed 99), CLS 0, ok. 9000 px na komputerze. Nic na VPS.
