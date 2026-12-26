@@ -148,7 +148,29 @@
      "foto": "k-noc",
      "h1": "Włączamy firmy w Łodzi",
      "lead": "Na ulicy i w internecie. Szyldy, strony www, druk i oklejanie robimy od 2009 roku.",
-     "strony": [["r-rajskie-com-pl-d", "r-rajskie-com-pl-m1", "rajskie.com.pl", "Rajskie Manu, restauracja", "/realizacja/strona-internetowa-rajskie-com-pl/"], ["r-woodwik-pl-d", "r-woodwik-pl-m1", "woodwik.pl", "WoodWik, sklep internetowy", "/realizacja/sklep-internetowy-woodwik-pl/"], ["h-fizjopelmedic", "r-fizjopelmedic-pl-m1", "fizjopelmedic.pl", "Fizjopelmedic, fizjoterapia", "/realizacja/strona-internetowa-fizjopelmedic-pl/"]]
+     "strony": [
+      [
+       "r-rajskie-com-pl-d",
+       "r-rajskie-com-pl-m1",
+       "rajskie.com.pl",
+       "Rajskie Manu, restauracja",
+       "/realizacja/strona-internetowa-rajskie-com-pl/"
+      ],
+      [
+       "r-woodwik-pl-d",
+       "r-woodwik-pl-m1",
+       "woodwik.pl",
+       "WoodWik, sklep internetowy",
+       "/realizacja/sklep-internetowy-woodwik-pl/"
+      ],
+      [
+       "h-fizjopelmedic",
+       "r-fizjopelmedic-pl-m1",
+       "fizjopelmedic.pl",
+       "Fizjopelmedic, fizjoterapia",
+       "/realizacja/strona-internetowa-fizjopelmedic-pl/"
+      ]
+     ]
     },
     {
      "typ": "wl-uslugi",
@@ -2754,12 +2776,14 @@
      ],
      "uklad": "foto",
      "kolor": "#c8402f",
-     "nastepny": "r-woodwik-pl",
-     "logo": {
-      "h2": "Logo 3D w biurze",
-      "tekst": "Przestrzenne logo z liter z pleksi dopełnia oklejoną witrynę i szyld."
-     },
-     "szer": 8
+     "nastepny": "r-lukas-serwis",
+     "szer": 8,
+     "dalej": [
+      {
+       "h2": "Logo 3D w biurze",
+       "tekst": "Przestrzenne logo z liter z pleksi dopełnia oklejoną witrynę i szyld."
+      }
+     ]
     },
     {
      "typ": "wl-kontakt",
@@ -4653,7 +4677,7 @@
    "slug": "/realizacje/",
    "breadcrumb": "Realizacje",
    "title": "Realizacje: szyldy, druk i strony, Łódź | MATEOREKLAMA",
-   "description": "Zobacz realizacje MATEOREKLAMA z Łodzi: podświetlane szyldy, kasetony, oklejone witryny, karty menu, strony i sklepy internetowe. 24 opisane projekty.",
+   "description": "Zobacz realizacje MATEOREKLAMA z Łodzi: podświetlane szyldy, kasetony, oklejone witryny, karty menu, strony i sklepy internetowe. Ponad 30 prac.",
    "sekcje": [
     {
      "typ": "pd-folia",
@@ -4663,11 +4687,13 @@
       {
        "foto": "s-food-art",
        "nazwa": "Food Art",
-       "opis": "Podświetlane logo w restauracji",
+       "opis": "Szyld, witryna i świecące logo",
        "kolor": "#7a4a2e",
        "grupa": "ulica",
        "alt": "Podświetlane logo restauracji Food Art w miedzianej ramie",
-       "folia": ".5"
+       "folia": ".5",
+       "link": "/realizacja/szyld-i-witryna-food-art-lodz/",
+       "pelna": true
       },
       {
        "foto": "s-studio-figura",
@@ -4695,6 +4721,45 @@
        "alt": "Witryna salonu Łódka Optyk Kids z kolorowymi zdjęciami dzieci w okularach",
        "folia": ".72",
        "tekst": "Witryna nowego salonu optycznego dla dzieci. Zrobiliśmy projekt, wydruk i oklejenie szyb."
+      },
+      {
+       "foto": "s-lukas-serwis",
+       "nazwa": "Lukas Serwis",
+       "opis": "Oklejenie samochodu",
+       "kolor": "#e8ab14",
+       "grupa": "ulica",
+       "alt": "Logo Lukas Serwis na tylnych drzwiach białego auta",
+       "link": "/realizacja/oklejenie-samochodu-lukas-serwis/",
+       "pelna": true
+      },
+      {
+       "foto": "s-rw-project",
+       "nazwa": "RW Project",
+       "opis": "Oklejenie busa",
+       "kolor": "#c92a1e",
+       "grupa": "ulica",
+       "alt": "Szary bus oklejony czerwonym logo RW Project",
+       "link": "/realizacja/oklejenie-busa-rw-project/",
+       "pelna": true
+      },
+      {
+       "foto": "s-studio-anneloes",
+       "nazwa": "Studio Anneloes",
+       "opis": "Grafika wielkoformatowa",
+       "kolor": "#d8a398",
+       "grupa": "ulica",
+       "alt": "Ściana w pasażu z grafiką Studio Anneloes",
+       "link": "/realizacja/grafika-wielkoformatowa-studio-anneloes/",
+       "pelna": true
+      },
+      {
+       "foto": "s-cowalk",
+       "nazwa": "CO\\WALK Hub",
+       "opis": "Szyld wysięgnikowy",
+       "kolor": "#2f6cb8",
+       "grupa": "ulica",
+       "alt": "Czarny szyld CO WALK Hub z białym logo na ceglanej ścianie",
+       "tekst": "Czarny szyld na wysięgniku z wypukłym znakiem łapy i nazwą, zamontowany na ceglanej ścianie."
       },
       {
        "foto": "s-kopec-kaseton",
@@ -4760,6 +4825,15 @@
        "kolor": "#1f6fa8",
        "grupa": "papier",
        "alt": "Niebieskie vouchery Auto Szkoły Zolka"
+      },
+      {
+       "foto": "s-kalejdoskop",
+       "nazwa": "Okulary kalejdoskopowe",
+       "opis": "Druk materiałów reklamowych",
+       "kolor": "#e0355f",
+       "grupa": "papier",
+       "alt": "Wydruk z czarnym tłem i zdjęciem osoby w okularach kalejdoskopowych",
+       "tekst": "Druk materiałów o okularach dyfrakcyjnych z efektem kalejdoskopu, z nasyconymi kolorami na czarnym tle."
       },
       {
        "foto": "s-rajskie-com-pl",
@@ -5328,6 +5402,331 @@
    ],
    "uslugi_schema": [
     "Strony internetowe HTML"
+   ]
+  },
+  "r-lukas-serwis": {
+   "plik": "realizacja/oklejenie-samochodu-lukas-serwis/index.html",
+   "slug": "/realizacja/oklejenie-samochodu-lukas-serwis/",
+   "breadcrumb": "Lukas Serwis",
+   "title": "Oklejenie samochodu w Łodzi: Lukas Serwis | MATEOREKLAMA",
+   "description": "Oklejenie białego auta firmy Lukas Serwis: logo, żółty pas, lista usług i kontakt. Zobacz zdjęcia. Agencja MATEOREKLAMA z Łodzi, od 2009 roku.",
+   "sekcje": [
+    {
+     "typ": "pd-strona",
+     "nazwa": "Lukas Serwis",
+     "h1": [
+      "Lukas Serwis",
+      "oklejenie samochodu firmowego"
+     ],
+     "lead": "Białe auto firmy od systemów zabezpieczeń dostało logo, żółty pas i czytelną listę usług.",
+     "meta": [
+      [
+       "Klient",
+       "Lukas Serwis"
+      ],
+      [
+       "Zakres",
+       "Oklejenie samochodu"
+      ]
+     ],
+     "opis": [
+      "Na tylnych drzwiach jest logo Lukas Serwis i duży numer telefonu. Kierowca stojący za autem w korku przeczyta go bez wysiłku.",
+      "Na boku biegnie żółty pas z hasłem o systemach zabezpieczeń. Kłódka z logo zastępuje punktory na liście usług i przy adresie strony."
+     ],
+     "zakres": [
+      "Oklejenie auta folią",
+      "Logo na tylnych drzwiach",
+      "Pas z hasłem na boku",
+      "Lista usług i dane kontaktowe"
+     ],
+     "zdjecia": [
+      [
+       "g-lukas-serwis",
+       "Logo Lukas Serwis i numer telefonu na tylnych drzwiach białego auta"
+      ],
+      [
+       "g-lukas-serwis-bok",
+       "Żółty pas z napisem Systemy zabezpieczeń na boku auta Lukas Serwis"
+      ]
+     ],
+     "uklad": "foto",
+     "kolor": "#e8ab14",
+     "nastepny": "r-rw-project",
+     "dalej": [
+      {
+       "h2": "Żółty pas na boku",
+       "tekst": "Hasło i etapy prac: projektowanie, wykonanie i konserwacja. Pod pasem adres e-mail i strona firmy."
+      }
+     ],
+     "szer": 8,
+     "poz": 20
+    },
+    {
+     "typ": "wl-kontakt",
+     "h2": "Chcesz podobny efekt?",
+     "tekst": "Opisz swój projekt, a przygotujemy wycenę.",
+     "link": [
+      "Wszystkie realizacje",
+      "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
+     ]
+    }
+   ],
+   "rodzic": [
+    "Realizacje",
+    "/realizacje/"
+   ]
+  },
+  "r-rw-project": {
+   "plik": "realizacja/oklejenie-busa-rw-project/index.html",
+   "slug": "/realizacja/oklejenie-busa-rw-project/",
+   "breadcrumb": "RW Project",
+   "title": "Oklejenie busa w Łodzi: RW Project | MATEOREKLAMA",
+   "description": "Oklejenie szarego Renault Master firmy RW Project: duże logo na bokach i tylnych drzwiach oraz adres strony. Zobacz zdjęcia. MATEOREKLAMA, Łódź.",
+   "sekcje": [
+    {
+     "typ": "pd-strona",
+     "nazwa": "RW Project",
+     "h1": [
+      "RW Project",
+      "oklejenie busa Renault Master"
+     ],
+     "lead": "Na szarym busie czerwone logo RW widać z boku i z tyłu.",
+     "meta": [
+      [
+       "Klient",
+       "RW Project"
+      ],
+      [
+       "Zakres",
+       "Oklejenie samochodu"
+      ]
+     ],
+     "opis": [
+      "Okleiliśmy Renault Master firmy RW Project. Na obu bokach jest logo w czerwieni i bieli, a pod nim adres strony.",
+      "Na tylnych drzwiach litery RW zajmują całe przetłoczenie, a na ich tle leży mniejsze, białe logo. Adres strony powtarza się nad drzwiami."
+     ],
+     "zakres": [
+      "Logo na obu bokach",
+      "Grafika na tylnych drzwiach",
+      "Adres strony na bokach i z tyłu"
+     ],
+     "zdjecia": [
+      [
+       "g-rw-project",
+       "Szary bus RW Project z czerwonym logo na boku i tylnych drzwiach"
+      ],
+      [
+       "g-rw-project-tyl",
+       "Duże czerwone litery RW na tylnych drzwiach busa"
+      ],
+      [
+       "g-rw-project-lewy",
+       "Logo RW Project i adres strony na boku busa"
+      ],
+      [
+       "g-rw-project-prawy",
+       "Drugi bok busa z logo RW Project"
+      ]
+     ],
+     "uklad": "foto",
+     "kolor": "#c92a1e",
+     "nastepny": "r-studio-anneloes",
+     "dalej": [
+      {
+       "h2": "Tył, którego nie da się przeoczyć",
+       "tekst": "Czerwone litery na całą szerokość drzwi i adres strony przy dachu."
+      },
+      {
+       "h2": "Logo na boku",
+       "tekst": "Czerwone RW i biały napis PROJECT dobrze odcinają się od szarego lakieru."
+      },
+      {
+       "h2": "Obie strony tak samo",
+       "tekst": "Układ powtarza się na drugim boku, więc auto wygląda spójnie z każdej strony."
+      }
+     ],
+     "szer": 9,
+     "poz": 62
+    },
+    {
+     "typ": "wl-kontakt",
+     "h2": "Chcesz podobny efekt?",
+     "tekst": "Opisz swój projekt, a przygotujemy wycenę.",
+     "link": [
+      "Wszystkie realizacje",
+      "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
+     ]
+    }
+   ],
+   "rodzic": [
+    "Realizacje",
+    "/realizacje/"
+   ]
+  },
+  "r-studio-anneloes": {
+   "plik": "realizacja/grafika-wielkoformatowa-studio-anneloes/index.html",
+   "slug": "/realizacja/grafika-wielkoformatowa-studio-anneloes/",
+   "breadcrumb": "Studio Anneloes",
+   "title": "Grafika wielkoformatowa: Studio Anneloes | MATEOREKLAMA",
+   "description": "Wielkoformatowa grafika Studio Anneloes na długiej ścianie w pasażu handlowym. Zobacz zdjęcia realizacji agencji MATEOREKLAMA z Łodzi.",
+   "sekcje": [
+    {
+     "typ": "pd-strona",
+     "nazwa": "Studio Anneloes",
+     "h1": [
+      "Studio Anneloes",
+      "grafika wielkoformatowa na ścianie"
+     ],
+     "lead": "Długa ściana w pasażu handlowym zamieniła się w kampanię marki odzieżowej.",
+     "meta": [
+      [
+       "Klient",
+       "Studio Anneloes"
+      ],
+      [
+       "Zakres",
+       "Wielki format"
+      ]
+     ],
+     "opis": [
+      "Grafika Studio Anneloes pokrywa ścianę wzdłuż korytarza. Zdjęcia modelki przedzielają pionowe pasy w różu i bordo z okrągłym logo.",
+      "Przy takim formacie liczy się równe spasowanie brytów i ostrość zdjęć, bo klienci przechodzą tuż obok."
+     ],
+     "zakres": [
+      "Druk wielkoformatowy",
+      "Montaż grafiki na ścianie"
+     ],
+     "zdjecia": [
+      [
+       "g-studio-anneloes",
+       "Ściana w pasażu z wielkoformatową grafiką Studio Anneloes"
+      ],
+      [
+       "g-studio-anneloes-2",
+       "Druga strona grafiki Studio Anneloes z dużym zdjęciem modelki"
+      ]
+     ],
+     "uklad": "foto",
+     "kolor": "#d8a398",
+     "nastepny": "r-food-art",
+     "dalej": [
+      {
+       "h2": "Zdjęcia i pasy z logo",
+       "tekst": "Kolorowe pasy porządkują długą ścianę i powtarzają nazwę marki co kilka kroków."
+      }
+     ],
+     "szer": 12,
+     "poz": 30
+    },
+    {
+     "typ": "wl-kontakt",
+     "h2": "Chcesz podobny efekt?",
+     "tekst": "Opisz swój projekt, a przygotujemy wycenę.",
+     "link": [
+      "Wszystkie realizacje",
+      "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
+     ]
+    }
+   ],
+   "rodzic": [
+    "Realizacje",
+    "/realizacje/"
+   ]
+  },
+  "r-food-art": {
+   "plik": "realizacja/szyld-i-witryna-food-art-lodz/index.html",
+   "slug": "/realizacja/szyld-i-witryna-food-art-lodz/",
+   "breadcrumb": "Food Art",
+   "title": "Szyld i witryna restauracji w Łodzi: Food Art | MATEOREKLAMA",
+   "description": "Podświetlany szyld, grafiki na szybach, gabloty z menu i świecące logo restauracji Food Art. Zobacz zdjęcia realizacji MATEOREKLAMA z Łodzi.",
+   "sekcje": [
+    {
+     "typ": "pd-strona",
+     "nazwa": "Food Art",
+     "h1": [
+      "Food Art",
+      "szyld i witryna restauracji"
+     ],
+     "lead": "Czarny szyld z podświetlanymi literami, grafiki na szybach i świecące logo w środku.",
+     "meta": [
+      [
+       "Klient",
+       "Food Art"
+      ],
+      [
+       "Zakres",
+       "Szyld i witryna"
+      ]
+     ],
+     "opis": [
+      "Nad czerwoną witryną Food Art wisi czarny szyld ze świecącym napisem. Obok wejścia stoją gabloty z kartą dań.",
+      "Na szybach są białe chmury i postacie z identyfikacji lokalu, a na drzwiach godziny otwarcia i logo. W środku wisi podświetlane logo w miedzianej ramie."
+     ],
+     "zakres": [
+      "Podświetlany szyld",
+      "Grafiki na szybach",
+      "Gabloty z menu",
+      "Podświetlane logo we wnętrzu"
+     ],
+     "zdjecia": [
+      [
+       "g-food-art-front",
+       "Czarny podświetlany szyld Food Art nad czerwoną witryną restauracji"
+      ],
+      [
+       "g-food-art-skos",
+       "Witryna Food Art z gablotami na menu i logo na drzwiach"
+      ],
+      [
+       "g-food-art",
+       "Podświetlane logo restauracji Food Art w miedzianej ramie"
+      ]
+     ],
+     "uklad": "foto",
+     "kolor": "#7a4a2e",
+     "nastepny": "r-woodwik-pl",
+     "dalej": [
+      {
+       "h2": "Menu przed wejściem",
+       "tekst": "Gabloty z logo i kartą dań pozwalają wybrać coś jeszcze na ulicy."
+      },
+      {
+       "h2": "Świecące logo w środku",
+       "tekst": "Czarna płyta z wyciętym napisem i światło wychodzące zza ramy."
+      }
+     ],
+     "szer": 6,
+     "poz": 50
+    },
+    {
+     "typ": "wl-kontakt",
+     "h2": "Chcesz podobny efekt?",
+     "tekst": "Opisz swój projekt, a przygotujemy wycenę.",
+     "link": [
+      "Wszystkie realizacje",
+      "/realizacje/"
+     ],
+     "przycisk": [
+      "Wyceń projekt",
+      "/kontakt/"
+     ]
+    }
+   ],
+   "rodzic": [
+    "Realizacje",
+    "/realizacje/"
    ]
   }
  }
