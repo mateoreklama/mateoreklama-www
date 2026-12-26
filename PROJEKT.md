@@ -69,3 +69,4 @@ zgoda na cytowanie opinii; Mateo sprawdza liczbę „28 opinii” w Google (wpis
 - 26.12.2026 (11): lampy i snopy z góry usunięte (Mateo: tandetne), zostaje poświata i linia; telefon większy i niżej, okno strony wyżej.
 - 26.12.2026 (12): na telefonie ekran i telefon w hero podniesione pod nagłówek, żeby nie nachodziły na przycisk pauzy (uwaga Mateo); na wąskich ekranach mniejszy h1.
 - 26.12.2026 (10): nowe realizacje ze zdjęć od Mateo. Własne strony `pd-strona` (foto): Lukas Serwis, RW Project (tablica zamazana), Studio Anneloes, Food Art; na liście też CO\WALK Hub i druk „Okulary kalejdoskopowe”. Układ foto przyjmuje dowolną liczbę zdjęć (`dalej`) i kadr hero (`poz`).
+- 27.12.2026: na „Montaż reklam i oklejanie” sekcja „Auta, które okleiliśmy” (RW Project, Lukas Serwis), prośba Mateo.

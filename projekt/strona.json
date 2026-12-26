@@ -539,6 +539,27 @@
      "jasna": true
     },
     {
+     "typ": "pd-foto",
+     "h2": "Auta, które okleiliśmy",
+     "zdjecia": [
+      [
+       "g-rw-project-lewy",
+       "Szary bus oklejony czerwonym logo RW Project i adresem strony",
+       "RW Project, logo na boku busa"
+      ],
+      [
+       "g-lukas-serwis-bok",
+       "Żółty pas z napisem Systemy zabezpieczeń na boku białego auta",
+       "Lukas Serwis, pas z hasłem"
+      ],
+      [
+       "g-lukas-serwis",
+       "Logo Lukas Serwis i numer telefonu na tylnych drzwiach auta",
+       "Lukas Serwis, tylne drzwi"
+      ]
+     ]
+    },
+    {
      "typ": "wl-przyklad",
      "h2": "Przykład: biuro Taniej Auto",
      "tekst": "Zaprojektowaliśmy i okleiliśmy witrynę biura, a nad oknami zamontowaliśmy szyld z dibondu. W środku na ścianie jest logo 3D z liter z pleksi. Wszystko w kolorach marki klienta.",
