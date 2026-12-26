@@ -183,8 +183,17 @@
        "Logo",
        "Projekt od 400 zł netto, z plikami do druku i internetu.",
        "/projekty-graficzne-materialow-reklamowych/"
+      ],
+      [
+       "Opieka",
+       "Aktualizacje i zmiany na stronie. Od 60 zł netto miesięcznie.",
+       "/pakiety-obsluga-wordpress/"
       ]
      ]
+    },
+    {
+     "typ": "pd-wybor",
+     "h2": "WordPress czy HTML?"
     },
     {
      "typ": "wl-realizacje",
@@ -245,8 +254,7 @@
        "Strona Pura Vida Social Club",
        "/realizacja/strona-internetowa-puravida-com-pl/"
       ]
-     ],
-     "jasna": true
+     ]
     },
     {
      "typ": "wl-opinie",
@@ -266,6 +274,10 @@
        "Paula Bielecka"
       ]
      ]
+    },
+    {
+     "typ": "wl-opieka",
+     "h2": "Masz stronę na WordPressie? Zajmiemy się nią."
     },
     {
      "typ": "wl-firma",
