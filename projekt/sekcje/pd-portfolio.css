@@ -5,3 +5,5 @@
 .po a:hover picture,.po a:focus-visible picture{box-shadow:0 0 0 2px var(--z),0 0 3.5rem color-mix(in oklch,var(--z) 40%,transparent)}
 .po h3{font-size:1.2rem;margin-top:.2rem}.po-k{display:block;margin-top:.9rem;color:var(--cichy);font-size:.9375rem}
 .po+.po{padding-top:0}
+
+@media(min-width:60rem){.po-s:has(>li:nth-child(6):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}}

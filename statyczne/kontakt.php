@@ -161,7 +161,7 @@ if ($form !== 'brief' && mb_strlen($message, 'UTF-8') < 5) $err['message'] = 'Na
 if ($err) out($json, ['ok' => false, 'errors' => $err], 422);
 
 /* Pozostałe pola briefu i zapytania o projekt. */
-$pola = ['firma' => 'Firma', 'branza' => 'Branża', 'cele' => 'Cele', 'rodzaj' => 'Rodzaj', 'wielkosc' => 'Liczba podstron', 'styl' => 'Styl', 'kolory' => 'Kolory', 'funkcje' => 'Funkcje', 'tresci' => 'Treści', 'domena' => 'Domena i hosting', 'termin' => 'Termin', 'budzet' => 'Budżet'];
+$pola = ['firma' => 'Firma', 'branza' => 'Branża', 'cele' => 'Cele', 'rodzaj' => 'Rodzaj', 'wielkosc' => 'Liczba podstron', 'styl' => 'Styl', 'kolory' => 'Kolory', 'inspiracje' => 'Strony, które się podobają', 'edycja' => 'Kto zmienia treści', 'funkcje' => 'Funkcje', 'tresci' => 'Treści', 'domena' => 'Domena i hosting', 'termin' => 'Termin', 'budzet' => 'Budżet'];
 $extra = '';
 foreach ($pola as $k => $label) {
     $v = $_POST[$k] ?? '';

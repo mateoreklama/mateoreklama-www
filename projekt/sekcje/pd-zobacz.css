@@ -1,0 +1,3 @@
+.zt.sek{padding-block:3rem}.zt h2{font-size:clamp(1.5rem,2.2vw,2rem);margin-bottom:1.2rem}
+.zt ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;list-style:none;margin:0;padding:0}.zt a{display:flex;gap:1.2rem;align-items:center;height:100%;padding:1.2rem 1.4rem;border-radius:1.2rem;background:var(--sciana)}.zt a>span:nth-child(2){flex:1;color:var(--cichy)}.zt b{display:block;color:var(--tekst-1);font:800 1.25rem/1.3 Arc,sans-serif}.zt a:hover{box-shadow:inset 0 0 0 2px var(--z)}
+@media(max-width:44rem){.zt ul{grid-template-columns:minmax(0,1fr)}}

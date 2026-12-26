@@ -3,3 +3,5 @@
 .ce-s>li{padding:1.4rem;border-radius:1.2rem;background:var(--panel)}.ce h3{font-size:1.125rem}
 .ce-c{margin-block:.8rem}.ce-c b{font:800 1.45rem/1.15 Arc,sans-serif;margin-bottom:.4rem}.ce-c span{display:block;color:var(--cichy);font-size:.9375rem}
 .ce-s .bl-l{gap:.25rem;font-size:.9375rem;margin-bottom:0;color:var(--cichy)}
+
+@media(min-width:60rem){.ce-s:has(>li:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}.ce-s:has(>li:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}.ce-s:has(>li:nth-child(5):last-child){grid-template-columns:repeat(6,minmax(0,1fr))}.ce-s:has(>li:nth-child(5):last-child)>li{grid-column:span 2}.ce-s:has(>li:nth-child(5):last-child)>li:nth-child(n+4){grid-column:span 3}}

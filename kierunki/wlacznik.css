@@ -117,3 +117,11 @@ html:not(.js) .mn-ro{grid-template-rows:1fr;visibility:visible}html:not(.js) .mn
 /* Metka z ceną: czarny tekst na żółtym, zaokrąglony lewy bok i dziurka. Taka sama na jasnym i ciemnym. */
 @layer utilities{.metka{display:inline-block;width:max-content;max-width:100%;padding:.3em .7em .3em 1.7em;border-radius:2em .35em .35em 2em;background:radial-gradient(circle at .8em 50%,var(--dziura,var(--panel)) .22em,transparent .25em),var(--z);color:var(--ciemny);line-height:1.15}}
 .jasna .lk .ik{width:1.9rem;height:1.9rem;padding:.4rem;border-radius:50%;background:var(--z);color:var(--ciemny)}
+
+/* Pasek skrótów pod nagłówkiem (Oferta, Cennik) */
+@layer components{
+.uj{background:var(--noc);padding:1.2rem var(--bok);border-bottom:1px solid var(--c-line)}
+.uj ul{display:flex;gap:.6rem;overflow-x:auto;list-style:none;margin:0 auto;padding:.25rem;max-width:max-content;scrollbar-width:thin}
+.uj a{color:var(--tekst-1);display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1.1rem;border-radius:9rem;border:2px solid var(--tekst-1);white-space:nowrap;font-weight:600}.uj a:hover{background:var(--z);border-color:var(--z);color:var(--ciemny)}
+@media(max-width:40rem){.uj ul{flex-wrap:wrap;justify-content:center;gap:.5rem}.uj a{padding:0 .9rem}}
+}

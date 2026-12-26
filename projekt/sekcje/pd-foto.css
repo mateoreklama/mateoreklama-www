@@ -1,0 +1,3 @@
+.ft.sek{padding-block:clamp(3.5rem,8vh,5.5rem)}.ft h2{font-size:clamp(1.8rem,3vw,3rem);margin-bottom:1.5rem}
+.ft ul{display:flex;flex-wrap:wrap;gap:1.4rem;list-style:none;margin:0;padding:0}.ft li{flex:1 1 17rem}.ft figure{margin:0}
+.ft picture{display:block;padding:.5rem;border-radius:1rem;background:var(--panel);box-shadow:0 0 0 2px var(--c-line),0 1.5rem 3rem -1.5rem oklch(0% 0 0/.45)}.ft img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:.6rem}.ft figcaption{margin-top:.8rem;font-weight:700}

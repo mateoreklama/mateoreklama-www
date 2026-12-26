@@ -5,3 +5,5 @@
 @supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.kroki::before{animation:linia linear both;animation-timeline:--k;animation-range:entry 30% cover 42%}@keyframes linia{from{scale:0 1}to{scale:1 1}}}}
 @media(max-width:60rem){.kroki{grid-template-columns:minmax(0,1fr)}.kroki::before,.kroki::after{inset:0 auto 0 2rem;width:3px;height:auto;transform-origin:top}.kroki li{display:grid;grid-template-columns:4rem minmax(0,1fr);column-gap:1.2rem}.kroki .kolo{grid-row:1/3}.kroki h3{margin:.4rem 0}
 @supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.kroki::before{animation-name:linia-y}@keyframes linia-y{from{scale:1 0}to{scale:1 1}}}}}
+
+@media(min-width:60.0625rem){.kroki:has(>li:nth-child(5)){grid-template-columns:repeat(5,minmax(0,1fr));gap:1.4rem}}

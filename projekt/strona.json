@@ -505,6 +505,27 @@
      "kto": "Katarzyna Wiktorowicz"
     },
     {
+     "typ": "pd-foto",
+     "h2": "Kasetony, litery i witryny z bliska",
+     "zdjecia": [
+      [
+       "g-kopec-kaseton",
+       "Podświetlany kaseton gabinetu dr Irena Kopeć",
+       "Gabinet dr Ireny Kopeć, kaseton"
+      ],
+      [
+       "g-food-art",
+       "Podświetlany szyld Food Art",
+       "Food Art, szyld"
+      ],
+      [
+       "g-lodka-kids",
+       "Oklejona witryna salonu optycznego dla dzieci",
+       "Łódka Optyk Kids, witryna"
+      ]
+     ]
+    },
+    {
      "typ": "wl-kroki",
      "h2": "Jak zamówić montaż reklamy?",
      "lista": [
@@ -536,6 +557,13 @@
      "h2": "Pytania o montaż i oklejanie"
     },
     {
+     "typ": "pd-zobacz",
+     "uslugi": [
+      "grafika",
+      "druk"
+     ]
+    },
+    {
      "typ": "wl-kontakt",
      "h2": "Wyślij zdjęcie, podamy cenę",
      "tekst": "Zrób telefonem zdjęcie witryny, ściany albo auta i wyślij je na biuro@mateoreklama.pl. Dopisz adres i mniej więcej podaj wymiary.",
@@ -556,7 +584,34 @@
     {
      "typ": "pd-glowa",
      "h1": "Oferta agencji reklamowej w Łodzi",
-     "lead": "MATEOREKLAMA robi w Łodzi strony internetowe, projekty graficzne, druk i montaż reklam dla małych i średnich firm. Działamy od 2009 roku."
+     "lead": "MATEOREKLAMA robi w Łodzi strony internetowe, projekty graficzne, druk i montaż reklam dla małych i średnich firm. Działamy od 2009 roku.",
+     "wariant": "szyldy",
+     "szyldy": [
+      [
+       "Strony WordPress",
+       "#strony-wordpress"
+      ],
+      [
+       "Strony HTML",
+       "#strony-html"
+      ],
+      [
+       "Grafika",
+       "#projekty-graficzne"
+      ],
+      [
+       "Druk",
+       "#druk"
+      ],
+      [
+       "Szyldy i oklejanie",
+       "#montaz"
+      ],
+      [
+       "Opieka WordPress",
+       "#opieka-wordpress"
+      ]
+     ]
     },
     {
      "typ": "pd-usluga",
@@ -989,6 +1044,13 @@
      "jasna": true
     },
     {
+     "typ": "pd-zobacz",
+     "uslugi": [
+      "html",
+      "opieka"
+     ]
+    },
+    {
      "typ": "wl-kontakt",
      "h2": "Opowiedz nam o swojej stronie",
      "tekst": "Wypełnij brief, a my odezwiemy się z wyceną. Jeśli wolisz porozmawiać, zadzwoń: +48 507 513 486.",
@@ -1125,8 +1187,31 @@
      "jasna": true
     },
     {
+     "typ": "pd-foto",
+     "h2": "Tak wygląda gotowy druk",
+     "zdjecia": [
+      [
+       "g-zolka-voucher",
+       "Vouchery szkoły jazdy Zołka",
+       "Nauka jazdy Zołka, vouchery"
+      ],
+      [
+       "g-rajskie-menu",
+       "Wydrukowane menu restauracji",
+       "Rajskie Manu, menu"
+      ]
+     ]
+    },
+    {
      "typ": "wl-faq",
      "h2": "Pytania o druk"
+    },
+    {
+     "typ": "pd-zobacz",
+     "uslugi": [
+      "grafika",
+      "montaz"
+     ]
     },
     {
      "typ": "wl-kontakt",
@@ -1286,8 +1371,31 @@
      "jasna": true
     },
     {
+     "typ": "pd-foto",
+     "h2": "Projekty, które wyszły od nas",
+     "zdjecia": [
+      [
+       "g-studio-figura",
+       "Złote logo Studio Figura na ścianie",
+       "Studio Figura"
+      ],
+      [
+       "g-rajskie-menu",
+       "Menu restauracji Rajskie Manu",
+       "Rajskie Manu, menu"
+      ]
+     ]
+    },
+    {
      "typ": "wl-faq",
      "h2": "Pytania o projekty graficzne"
+    },
+    {
+     "typ": "pd-zobacz",
+     "uslugi": [
+      "druk",
+      "montaz"
+     ]
     },
     {
      "typ": "wl-kontakt",
@@ -1401,9 +1509,20 @@
      ]
     },
     {
+     "typ": "wl-opieka",
+     "h2": "Który pakiet do Twojej strony?"
+    },
+    {
      "typ": "wl-faq",
      "h2": "Pytania o obsługę strony",
      "jasna": true
+    },
+    {
+     "typ": "pd-zobacz",
+     "uslugi": [
+      "www",
+      "html"
+     ]
     },
     {
      "typ": "wl-kontakt",
@@ -1457,7 +1576,26 @@
     {
      "typ": "pd-glowa",
      "h1": "Pakiety obsługi WordPress",
-     "lead": "Opieka WordPress w Łodzi i zdalnie: od samych aktualizacji za 60 zł po 4 godziny pracy za 489 zł netto miesięcznie."
+     "lead": "Opieka WordPress w Łodzi i zdalnie: od samych aktualizacji za 60 zł po 4 godziny pracy za 489 zł netto miesięcznie.",
+     "wariant": "tablica",
+     "pozycje": [
+      [
+       "Dozorca",
+       "60 zł"
+      ],
+      [
+       "Strażnik",
+       "169 zł"
+      ],
+      [
+       "Opiekun",
+       "299 zł"
+      ],
+      [
+       "Konsjerż",
+       "489 zł"
+      ]
+     ]
     },
     {
      "typ": "pd-pakiety",
@@ -1615,6 +1753,13 @@
      "h2": "Pytania o pakiety"
     },
     {
+     "typ": "pd-zobacz",
+     "uslugi": [
+      "www",
+      "html"
+     ]
+    },
+    {
      "typ": "wl-kontakt",
      "h2": "Który pakiet wybrać?",
      "tekst": "Podaj adres strony, a podpowiemy, ile opieki naprawdę potrzebuje.",
@@ -1674,6 +1819,23 @@
        "Zapytaj o projekt",
        "#formularz"
       ]
+     ],
+     "wariant": "metka",
+     "cena": "120 zł",
+     "pod": "netto za projekt wizytówki",
+     "skroty": [
+      [
+       "Logo",
+       "#cennik-logo"
+      ],
+      [
+       "Druk",
+       "#cennik-druk"
+      ],
+      [
+       "Duży format i internet",
+       "#cennik-format"
+      ]
      ]
     },
     {
@@ -1724,7 +1886,8 @@
        ]
       ]
      ],
-     "jasna": true
+     "jasna": true,
+     "id": "cennik-logo"
     },
     {
      "typ": "pd-ceny",
@@ -1779,7 +1942,8 @@
         "Skład i przygotowanie do druku"
        ]
       ]
-     ]
+     ],
+     "id": "cennik-druk"
     },
     {
      "typ": "pd-ceny",
@@ -1833,7 +1997,8 @@
        ]
       ]
      ],
-     "jasna": true
+     "jasna": true,
+     "id": "cennik-format"
     },
     {
      "typ": "pd-blok",
@@ -1908,7 +2073,18 @@
     {
      "typ": "pd-glowa",
      "h1": "O agencji MATEOREKLAMA",
-     "lead": "MATEOREKLAMA to agencja reklamowa z Łodzi, która od 2009 roku robi strony internetowe, grafikę, druk i montaż reklam dla firm."
+     "lead": "MATEOREKLAMA to agencja reklamowa z Łodzi, która od 2009 roku robi strony internetowe, grafikę, druk i montaż reklam dla firm.",
+     "wariant": "kasetony",
+     "zdjecia": [
+      [
+       "g-hair-szyld",
+       "Szyld salonu Hair Studio Anna Pawlak"
+      ],
+      [
+       "taniej-auto-bok",
+       "Szyld i oklejone witryny salonu Taniej Auto"
+      ]
+     ]
     },
     {
      "typ": "pd-blok",
@@ -2076,7 +2252,15 @@
     {
      "typ": "pd-glowa",
      "h1": "Wycena strony internetowej",
-     "lead": "Odpowiedz na kilka pytań. Zajmuje to 3–5 minut, a wycenę dostajesz w ciągu 24 godzin roboczych."
+     "lead": "Odpowiedz na kilka pytań. Zajmuje to 3–5 minut, a wycenę dostajesz w ciągu 24 godzin roboczych.",
+     "wariant": "lampy",
+     "kroki": [
+      "Firma i cel",
+      "Rodzaj i wielkość",
+      "Wygląd i funkcje",
+      "Treści i termin",
+      "Kontakt"
+     ]
     },
     {
      "typ": "pd-form",
@@ -4947,6 +5131,13 @@
     {
      "typ": "wl-faq",
      "h2": "Pytania o strony HTML"
+    },
+    {
+     "typ": "pd-zobacz",
+     "uslugi": [
+      "www",
+      "grafika"
+     ]
     },
     {
      "typ": "wl-kontakt",
