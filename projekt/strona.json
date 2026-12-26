@@ -3259,14 +3259,14 @@
      "nastepny": "r-dobreopryski-pl",
      "kadry": [
       {
-       "y": 50,
+       "y": 40,
        "h2": "Zakres prac na kaflach",
        "tekst": "Budowa domów, remonty i instalacje mają własne pola z ikonami."
       },
       {
-       "y": 100,
-       "h2": "Nadzory i meble",
-       "tekst": "Dalsze usługi prowadzą do opisu firmy i jej zespołu."
+       "y": 87,
+       "h2": "Zdjęcia z budowy",
+       "tekst": "Zdjęcia i czerwone pola przeplatają się z krótkim opisem firmy."
       }
      ],
      "szer": 9
