@@ -43,7 +43,7 @@ Kit 12 na żywej stronie obsługuje też stare podstrony. Jego 4 kolory systemow
 | WL Archivo | 700 | `archivo-700` | cytaty opinii |
 | WL Familjen | 400, 500, 600, 700 | `familjen-grotesk-*` | cały tekst |
 
-Razem ok. 100 KB zamiast 210 KB w wersji HTML. Polskie znaki są w każdym pliku. Napis na szyldzie „WIDAĆ Twoją firmę” zamień na krzywe w SVG, bo używa jeszcze innej szerokości pisma. Logo MATEOREKLAMA wstaw jako SVG z `projekt/logo.svg` (sprawdź, czy to ten sam napis), wtedy Bebas nie jest potrzebny.
+Razem ok. 100 KB zamiast 210 KB w wersji HTML. Polskie znaki są w każdym pliku. Napis na szyldzie „WIDAĆ Twoją firmę” zamień na krzywe w SVG, bo używa jeszcze innej szerokości pisma. Logo MATEOREKLAMA zamień na SVG w krzywych z `projekt/fonty/bebas-latin-wght.woff2` (`projekt/logo.svg` jest pusty), wtedy font Bebas nie jest potrzebny.
 
 ## 4. Sprawdzone w próbnym WordPressie (Elementor 4.4.4, bez Pro)
 Pliki: `elementor/proba/`.
@@ -79,7 +79,7 @@ Sekcja = kontener `section` na pełną szerokość, tło z globalnych. Jak najmn
 
 - Treści bierz skryptem z `projekt/strona.json`; pakiety z `strony.pakiety`, sekcja `pd-pakiety`. `alt` bez zmian.
 - `elementor/buduj.py` składa 3 pliki JSON. Poprawki rób w nim, nie w JSON-ie.
-- Ikony: SVG z `biblioteka/ikony`, wstawione jako ikona SVG w widżecie. Gdy import ich nie przyjmie, daj je w widżecie HTML i zapisz to w `STAN.md`.
+- Ikony: SVG wyjęte z `src/index.html` (te same Phosphor co w HTML), wstawione jako ikona SVG w widżecie. Gdy import ich nie przyjmie, daj je w widżecie HTML i zapisz to w `STAN.md`.
 - **Progi ekranu:** HTML zmienia układ przy 960 px, Elementor przy 1024 i 767 px. Używaj progów Elementora i nie dodawaj nowych (żywa strona ma już własny próg 1600). Między 961 a 1024 px będzie więc układ tabletowy.
 - **Edytor:** przypięcie, ruch i ukrywanie zaczynaj od `body:not(.elementor-editor-active) selector`, żeby Mateo mógł kliknąć każdy element.
 - Ruch tylko w `@media (prefers-reduced-motion: no-preference)`. Bez JS widać szyld i całą treść.
