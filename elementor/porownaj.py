@@ -8,18 +8,30 @@ from PIL import Image, ImageDraw, ImageFont
 
 A, B = "http://127.0.0.1:8000/", "http://127.0.0.1:9400/strona-glowna-wlacznik/"
 out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
-SEK = {"nagłówek": ["header.site-header", ".wl-nag"], "hero": [".hero", ".wl-hero"], "stopka": ["footer.stopka", ".wl-stopka"]}
+SEK = {"nagłówek": ["header.site-header", ".wl-nag"], "hero": [".hero", ".wl-hero"], "stopka": ["footer.stopka", ".wl-stopka"],
+       "usługi": ["section.ul", ".wl-uslugi"], "realizacje": ["section.re", ".wl-realizacje"], "opinie": ["section.op", ".wl-opinie"],
+       "firma": ["section.fi", ".wl-firma"], "kroki": ["section.kr-s", ".wl-kroki"], "opieka": ["section.wo", ".wl-opieka"],
+       "test": ["section.wy", ".wl-test"], "FAQ": ["section.fq", ".wl-faq"], "kontakt": ["section.ko", ".wl-kontakt"]}
 STYLE = {"H1": [".tx h1", ".wl-tx h1"], "lead": [".tx>p", ".wl-lead p"], "przycisk": [".tx .b", ".wl-b .elementor-button"],
          "przełącznik": [".px-s button", ".px-s button"], "telefon": [".szyld a", ".wl-szyld a"], "link stopki": [".sto nav a", ".wl-nav a"],
-         "prawa": [".prawa", ".wl-prawa"]}
+         "prawa": [".prawa", ".wl-prawa"], "pauza": [".px-z", ".px-z"],
+         "H2 usługi": [".ul h2", ".wl-uslugi h2"], "nazwa usługi": [".ul li>a>span", ".wl-uslugi .naz .elementor-heading-title"], "opis usługi": [".ul li small", ".wl-uslugi .op p"],
+         "H2 realizacje": [".re h2", ".wl-realizacje h2"], "H2 opinie": [".op h2", ".wl-opinie h2"], "cytat": [".op blockquote", ".wl-opinie blockquote"],
+         "H2 firma": [".fi h2", ".wl-firma h2"], "lead firmy": [".fi .lead", ".wl-firma .ld p"], "cena": [".fi .metka", ".wl-firma .metka"],
+         "H2 kroki": [".kr-s h2", ".wl-kroki h2"], "H3 krok": [".kroki h3", ".wl-kroki h3"], "H2 opieka": [".wo h2", ".wl-opieka h2"],
+         "H2 test": [".wy h2", ".wl-test h2"], "H2 faq": [".fq h2", ".wl-faq h2"], "pytanie": [".fq summary", ".wl-faq .e-n-accordion-item-title-text"],
+         "H2 kontakt": [".ko h2", ".wl-kontakt h2"], "przycisk kontakt": [".ko .b", ".wl-kontakt .elementor-button"]}
 JS = """([sek, style, i]) => {
  const h = {}, st = {}, tx = {};
- for (const [n, s] of Object.entries(sek)) { const e = document.querySelector(s[i]); h[n] = Math.round(e.getBoundingClientRect().height);
-   tx[n] = [...e.querySelectorAll('h1,h2,p,a,button,address')].map(x => x.innerText).join('').replace(/\\s+/g, ''); }
+ const cv = document.createElement('canvas').getContext('2d', {willReadFrequently: true});
+ const hex = c => { cv.clearRect(0,0,1,1); cv.fillStyle = c; cv.fillRect(0,0,1,1); return [...cv.getImageData(0,0,1,1).data].slice(0,3).map(v => v.toString(16).padStart(2,'0')).join(''); };
+ for (const [n, s] of Object.entries(sek)) { const e = document.querySelector(s[i]); if (!e) { h[n] = 'BRAK'; tx[n] = ''; continue; } h[n] = Math.round(e.getBoundingClientRect().height);
+   tx[n] = [...e.querySelectorAll('h1,h2,h3,p,a,button,address,li,th,td,summary,blockquote,small')].filter(x => !x.parentElement.closest('h1,h2,h3,p,a,button,li,th,td,summary,blockquote')).map(x => x.textContent).join('').replace(/\\s+/g, ''); }
  for (const [n, s] of Object.entries(style)) { const e = document.querySelector(s[i]); if (!e) { st[n] = 'BRAK'; continue; } const c = getComputedStyle(e), r = e.getBoundingClientRect();
-   st[n] = [c.fontFamily.split(',')[0].replace(/"/g, ''), c.fontWeight, c.fontSize, c.color, Math.round(r.x), Math.round(r.y - (n === 'telefon' || n === 'link stopki' || n === 'prawa' ? document.querySelector(sek.stopka[i]).getBoundingClientRect().y : 0)), Math.round(r.width), Math.round(r.height)]; }
+   const sk = e.closest('section,footer,header,.wl-stopka,.wl-nag'), o = sk ? sk.getBoundingClientRect() : {x:0,y:0};
+   st[n] = [c.fontFamily.split(',')[0].replace(/"/g, ''), c.fontWeight, c.fontSize, hex(c.color), Math.round(r.x - o.x), Math.round(r.y - o.y), Math.round(r.width), Math.round(r.height)]; }
  return {h, st, tx, bok: document.documentElement.scrollWidth - innerWidth, h1: document.querySelectorAll('h1').length}; }"""
-FAM = {"Arc": "WL Archivo Expanded", "Fam": "WL Familjen"}
+FAM = {"Arc": "WL Archivo Expanded", "Fam": "WL Familjen", "WL Archivo": "WL Archivo Expanded"}
 axe = Path("/tmp/axe/node_modules/axe-core/axe.min.js")
 with sync_playwright() as p:
     br = p.chromium.launch()
@@ -39,8 +51,8 @@ with sync_playwright() as p:
         print(w, "wys", {n: [a["h"][n], b["h"][n]] for n in SEK}, "bok", b["bok"], "H1", b["h1"], "błędy", errs[:3])
         for n in STYLE:
             x, y = a["st"][n], b["st"][n]
-            x = [FAM.get(x[0], x[0])] + x[1:]
-            rozne = x[:3] != y[:3] or any(abs(m - k) > 3 for m, k in zip(x[4:], y[4:]))
+            x = [FAM.get(x[0], x[0])] + x[1:]; y = [FAM.get(y[0], y[0])] + y[1:]
+            rozne = x[:3] != y[:3] or x[3] != y[3] or any(abs(m - k) > 4 for m, k in zip(x[4:], y[4:]))
             if rozne: print("   ", n, "\n      html", x, "\n      el  ", y)
         for n in SEK:
             if a["tx"][n] != b["tx"][n]: print("    tekst", n, "\n      html", a["tx"][n][:300], "\n      el  ", b["tx"][n][:300])

@@ -32,12 +32,24 @@ require "$dir/globalne.php"; do_action('admin_init'); delete_option('wl_globalne
 $po = get_post_meta($kid, '_elementor_page_settings', true);
 $zm = []; foreach ($old as $k => $v) if (!in_array($k, ['custom_colors', 'custom_typography']) && $po[$k] != $v) $zm[] = $k;
 $kit_raport = ['zmienione_stare' => $zm, 'kolory' => count($po['custom_colors']), 'style' => count($po['custom_typography'])];
+require_once ABSPATH . 'wp-admin/includes/image.php';
+$bib = []; $up = wp_upload_dir(); wp_mkdir_p($up['basedir'] . '/wl/ikony');
+foreach (array_merge(glob('/wordpress/zdjecia/*.*'), glob('/wordpress/zdjecia/ikony/*.svg')) as $f) {
+  $n = str_replace('/wordpress/zdjecia/', '', $f); $cel = $up['basedir'] . '/wl/' . $n; copy($f, $cel);
+  $svg = substr($n, -4) === '.svg';
+  $id = wp_insert_attachment(['post_mime_type' => $svg ? 'image/svg+xml' : 'image/webp', 'post_title' => basename($n), 'post_status' => 'inherit'], $cel);
+  if (!$svg) wp_update_attachment_metadata($id, wp_generate_attachment_metadata($id, $cel));
+  $bib[$n] = ['id' => $id, 'url' => wp_make_link_relative($up['baseurl'] . '/wl/' . $n)];
+}
+$podmien = function (&$x) use (&$podmien, $bib) { if (!is_array($x)) return;
+  if (isset($x['url']) && is_string($x['url']) && preg_match('~/uploads/wl/(.+)$~', $x['url'], $m) && isset($bib[$m[1]])) { $x['id'] = $bib[$m[1]]['id']; $x['url'] = $bib[$m[1]]['url']; if (!empty($x['alt'])) update_post_meta($x['id'], '_wp_attachment_image_alt', $x['alt']); }
+  foreach ($x as &$y) $podmien($y); };
 $css = ''; $zbierz = function ($e) use (&$zbierz, &$css) { foreach ($e as $x) { if (!$pro && !empty($x['settings']['custom_css'])) $css .= str_replace('selector', '.elementor-element.elementor-element-' . $x['id'], $x['settings']['custom_css']) . "\n"; $zbierz($x['elements']); } };
 // Bez Pro nie ma widżetu Menu: w teście w jego miejsce wchodzi ATRAPA (sam rząd linków), żeby nagłówek miał wysokość i tekst.
 $atrapa = function ($e) use (&$atrapa) { foreach ($e as &$x) { if (($x['widgetType'] ?? '') === 'mega-menu') { $h = ''; foreach ($x['settings']['menu_items'] as $m) $h .= '<a href="' . $m['item_link']['url'] . '">' . $m['item_title'] . '</a>'; $x = ['id' => $x['id'], 'elType' => 'widget', 'widgetType' => 'html', 'settings' => ['_css_classes' => 'wl-menu', 'html' => '<nav class="wl-atrapa">' . $h . '</nav>'], 'elements' => []]; } else $x['elements'] = $atrapa($x['elements']); } return $e; };
 foreach (['naglowek.json', 'strona-glowna.json', 'stopka.json'] as $n) {
   $tpl = json_decode(str_replace('https:\/\/mateoreklama.pl\/wp-content\/uploads\/wl\/', '\/wp-content\/uploads\/wl\/', str_replace('https://mateoreklama.pl/wp-content/uploads/wl/', '/wp-content/uploads/wl/', file_get_contents("$dir/$n"))), true);
-  if (!$pro) $tpl['content'] = $atrapa($tpl['content']); $zbierz($tpl['content']);
+  if (!$pro) $tpl['content'] = $atrapa($tpl['content']); $podmien($tpl['content']); $zbierz($tpl['content']);
   $typ = ['naglowek.json' => 'header', 'stopka.json' => 'footer'][$n] ?? 'page'; $tpl['type'] = $pro ? $typ : 'page';
   $res = $plugin->templates_manager->import_template(['fileName' => $n, 'fileData' => base64_encode(wp_json_encode($tpl))]);
   if (is_wp_error($res)) { $err[] = "$n: " . $res->get_error_message(); continue; }
@@ -73,7 +85,7 @@ shutil.copy(E / "globalne.php", imp)
 steps = [{"step": "installPlugin", "pluginData": {"resource": "wordpress.org/plugins", "slug": "elementor"}},
          {"step": "installTheme", "themeData": {"resource": "wordpress.org/themes", "slug": "hello-elementor"}, "options": {"activate": True}}]
 cmd = ["npx", "-y", "@wp-playground/cli@latest", "server", "--port=9400", "--mount=%s:/wordpress/import" % imp]
-cmd.append("--mount=%s:/wordpress/wp-content/uploads/wl" % (E / "zdjecia"))
+cmd.append("--mount=%s:/wordpress/zdjecia" % (E / "zdjecia"))
 cmd.append("--mount=%s:/wordpress/wp-content/uploads/wl-fonty" % (E / "fonty"))
 if "--pro" in sys.argv:
     cmd.append("--mount=%s:/wordpress/wp-content/plugins/elementor-pro" % Path(sys.argv[sys.argv.index("--pro") + 1]).resolve())

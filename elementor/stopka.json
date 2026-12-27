@@ -5,7 +5,7 @@
  "page_settings": [],
  "content": [
   {
-   "id": "1009e88e",
+   "id": "101f6abc",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -27,16 +27,17 @@
     },
     "flex_direction": "column",
     "css_classes": "wl-stopka",
+    "_title": "Stopka",
     "__globals__": {
      "background_color": "globals/colors?id=wlnoc"
     },
     "html_tag": "div",
     "background_background": "classic",
-    "custom_css": "selector{--z:var(--e-global-color-wlzolty);--noc:var(--e-global-color-wlnoc);--sciana:var(--e-global-color-wlsciana);--panel:var(--e-global-color-wlpanel);--jasny:var(--e-global-color-wlbialy);--cichy:var(--e-global-color-wlcichyc);--linia:var(--e-global-color-wlliniac);--ciemny:var(--e-global-color-wlczarny);--papier:var(--e-global-color-wlpanelj);--tusz:var(--e-global-color-wltusz);--linia-j:var(--e-global-color-wlliniaj);--bok:clamp(1.25rem,4vw,4rem);display:block;overflow:clip;color:var(--jasny);min-height:0}\nselector .wl-szyld{position:relative;max-width:70rem;margin:0 auto 3.5rem;padding-top:4rem;display:block}\nselector .wl-szyld::before{content:\"\";display:block;position:absolute;inset:0 18% auto;width:auto;height:4rem;border-style:solid;border-color:var(--linia);border-width:0 .35rem;border-radius:0}\nselector .wl-szyld .elementor-heading-title{margin:0}\nselector .wl-szyld .elementor-heading-title>a{display:block;text-align:center;padding:clamp(1.6rem,5vw,3.5rem) 1rem;border-radius:1.2rem;background:var(--z);color:var(--ciemny);box-shadow:0 0 4rem color-mix(in oklch,var(--z) 45%,transparent);font-size:clamp(1.9rem,7.4vw,6.6rem);line-height:1;letter-spacing:-.045em;white-space:nowrap}\nselector .wl-szyld .elementor-heading-title>a:hover,selector .wl-szyld .elementor-heading-title>a:focus-visible{color:var(--ciemny);box-shadow:0 0 6rem color-mix(in oklch,var(--z) 55%,transparent)}\nselector .wl-sto{max-width:82rem;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem;align-items:start;width:100%}\nselector .wl-sto>.elementor-element{width:auto;max-width:none;min-width:0}\nselector .wl-dane{display:block}\nselector .wl-dane .wl-logo{margin-bottom:1rem;text-align:left}\nselector .wl-dane .wl-logo img{width:14.790rem;height:auto;max-width:100%}\nselector .wl-adres p{text-wrap:pretty;margin:0;max-width:62ch;position:relative;padding-left:2.225rem}\nselector .wl-adres p::before{content:\"\";position:absolute;left:0;top:.1em;width:1.5em;height:1.5em;background:var(--z);-webkit-mask:var(--ik) center/contain no-repeat;mask:var(--ik) center/contain no-repeat}\nselector .elementor-icon-list-items{margin:0;padding:0;list-style:none}\nselector .elementor-icon-list-item{margin:0;padding:0}\nselector .elementor-icon-list-item>a{box-sizing:border-box;display:inline-flex;align-items:center;gap:.6rem;min-height:2.25rem;line-height:1.3;padding-block:.375rem;width:auto}\nselector .elementor-icon-list-text{padding:0;line-height:1.3}\nselector .elementor-icon-list-item>a{color:var(--jasny)}\nselector .elementor-icon-list-item>a:hover .elementor-icon-list-text{color:var(--z)}\nselector .wl-nav .elementor-icon-list-items{display:grid;gap:.4rem;justify-items:start}\nselector .wl-kontakt{margin-top:.15rem}\nselector .wl-kontakt .elementor-icon-list-items{display:grid;gap:.15rem;justify-items:start}\nselector .wl-kontakt a::before{content:\"\";flex:none;width:1.5em;height:1.5em;background:var(--z);-webkit-mask:var(--ik) center/contain no-repeat;mask:var(--ik) center/contain no-repeat}\nselector .wl-adres{--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M128%2C16a88.1%2C88.1%2C0%2C0%2C0-88%2C88c0%2C75.3%2C80%2C132.17%2C83.41%2C134.55a8%2C8%2C0%2C0%2C0%2C9.18%2C0C136%2C236.17%2C216%2C179.3%2C216%2C104A88.1%2C88.1%2C0%2C0%2C0%2C128%2C16Zm0%2C56a32%2C32%2C0%2C1%2C1-32%2C32A32%2C32%2C0%2C0%2C1%2C128%2C72Z%27/%3E%3C/svg%3E\")}\nselector .wl-kontakt li:nth-child(1) a{--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M224%2C48H32a8%2C8%2C0%2C0%2C0-8%2C8V192a16%2C16%2C0%2C0%2C0%2C16%2C16H216a16%2C16%2C0%2C0%2C0%2C16-16V56A8%2C8%2C0%2C0%2C0%2C224%2C48Zm-8%2C144H40V74.19l82.59%2C75.71a8%2C8%2C0%2C0%2C0%2C10.82%2C0L216%2C74.19V192Z%27/%3E%3C/svg%3E\")}\nselector .wl-kontakt li:nth-child(2) a{--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M232%2C128a104.16%2C104.16%2C0%2C0%2C1-91.55%2C103.26%2C4%2C4%2C0%2C0%2C1-4.45-4V152h24a8%2C8%2C0%2C0%2C0%2C8-8.53%2C8.17%2C8.17%2C0%2C0%2C0-8.25-7.47H136V112a16%2C16%2C0%2C0%2C1%2C16-16h16a8%2C8%2C0%2C0%2C0%2C8-8.53A8.17%2C8.17%2C0%2C0%2C0%2C167.73%2C80H152a32%2C32%2C0%2C0%2C0-32%2C32v24H96a8%2C8%2C0%2C0%2C0-8%2C8.53A8.17%2C8.17%2C0%2C0%2C0%2C96.27%2C152H120v75.28a4%2C4%2C0%2C0%2C1-4.44%2C4A104.15%2C104.15%2C0%2C0%2C1%2C24.07%2C124.09c2-54%2C45.74-97.9%2C99.78-100A104.12%2C104.12%2C0%2C0%2C1%2C232%2C128Z%27/%3E%3C/svg%3E\")}\nselector .wl-kontakt li:nth-child(3) a{--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M176%2C24H80A56.06%2C56.06%2C0%2C0%2C0%2C24%2C80v96a56.06%2C56.06%2C0%2C0%2C0%2C56%2C56h96a56.06%2C56.06%2C0%2C0%2C0%2C56-56V80A56.06%2C56.06%2C0%2C0%2C0%2C176%2C24ZM128%2C176a48%2C48%2C0%2C1%2C1%2C48-48A48.05%2C48.05%2C0%2C0%2C1%2C128%2C176Zm60-96a12%2C12%2C0%2C1%2C1%2C12-12A12%2C12%2C0%2C0%2C1%2C188%2C80Zm-28%2C48a32%2C32%2C0%2C1%2C1-32-32A32%2C32%2C0%2C0%2C1%2C160%2C128Z%27/%3E%3C/svg%3E\")}\nselector .wl-kontakt li:nth-child(4) a{--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M232%2C80v40a8%2C8%2C0%2C0%2C1-8%2C8%2C103.25%2C103.25%2C0%2C0%2C1-48-11.71V156a76%2C76%2C0%2C0%2C1-152%2C0c0-36.9%2C26.91-69.52%2C62.6-75.88A8%2C8%2C0%2C0%2C1%2C96%2C88v42.69a8%2C8%2C0%2C0%2C1-4.57%2C7.23A20%2C20%2C0%2C1%2C0%2C120%2C156V24a8%2C8%2C0%2C0%2C1%2C8-8h40a8%2C8%2C0%2C0%2C1%2C8%2C8%2C48.05%2C48.05%2C0%2C0%2C0%2C48%2C48A8%2C8%2C0%2C0%2C1%2C232%2C80Z%27/%3E%3C/svg%3E\")}\nselector .wl-prawa{grid-column:1/-1;border-top:1px solid var(--linia);padding-top:1.2rem}\nselector .wl-prawa p{margin:0}\nselector .wl-prawa.elementor-widget.elementor-widget{font-weight:400}\n@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){\nbody:not(.elementor-editor-active) selector .wl-szyld .elementor-heading-title>a{animation:wl-on linear both;animation-timeline:view();animation-range:entry 20% entry 100%}}}\n@media(max-width:1024px){selector .wl-sto{grid-template-columns:1fr 1fr}selector .wl-dane{grid-column:1/-1}}\n@keyframes wl-on{0%,30%{filter:saturate(.15) brightness(.45);box-shadow:none}45%{filter:none}52%{filter:saturate(.3) brightness(.6)}100%{filter:none}}"
+    "custom_css": "selector{--z:var(--e-global-color-wlzolty);--noc:var(--e-global-color-wlnoc);--sciana:var(--e-global-color-wlsciana);--panel:var(--e-global-color-wlpanel);--jasny:var(--e-global-color-wlbialy);--cichy:var(--e-global-color-wlcichyc);--linia:var(--e-global-color-wlliniac);--ciemny:var(--e-global-color-wlczarny);--papier:var(--e-global-color-wlpanelj);--tusz:var(--e-global-color-wltusz);--linia-j:var(--e-global-color-wlliniaj);--bok:clamp(1.25rem,4vw,4rem);display:block;overflow:clip;color:var(--jasny);min-height:0}\nselector .wl-szyld{position:relative;max-width:70rem;margin:0 auto 3.5rem;padding-top:4rem;display:block}\nselector .wl-szyld::before{content:\"\";display:block;position:absolute;inset:0 18% auto;width:auto;height:4rem;border-style:solid;border-color:var(--linia);border-width:0 .35rem;border-radius:0}\nselector .wl-szyld .elementor-heading-title{margin:0}\nselector .wl-szyld .elementor-heading-title>a{display:block;text-align:center;padding:clamp(1.6rem,5vw,3.5rem) 1rem;border-radius:1.2rem;background:var(--z);color:var(--ciemny);box-shadow:0 0 4rem color-mix(in oklab,var(--z) 45%,transparent);font-size:clamp(1.9rem,7.4vw,6.6rem);line-height:1;letter-spacing:-.045em;white-space:nowrap}\nselector .wl-szyld .elementor-heading-title>a:hover,selector .wl-szyld .elementor-heading-title>a:focus-visible{color:var(--ciemny);box-shadow:0 0 6rem color-mix(in oklab,var(--z) 55%,transparent)}\nselector .wl-sto{max-width:82rem;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem;align-items:start;width:100%}\nselector .wl-sto>.elementor-element{width:auto;max-width:none;min-width:0}\nselector .wl-dane{display:block}\nselector .wl-dane .wl-logo{margin-bottom:1rem;text-align:left}\nselector .wl-dane .wl-logo img{width:14.790rem;height:auto;max-width:100%}\nselector .wl-adres p{text-wrap:pretty;margin:0;max-width:62ch;position:relative;padding-left:2.225rem}\nselector .wl-adres p::before{content:\"\";position:absolute;left:0;top:.1em;width:1.5em;height:1.5em;background:var(--z);-webkit-mask:var(--ik) center/contain no-repeat;mask:var(--ik) center/contain no-repeat}\nselector .elementor-icon-list-items{margin:0;padding:0;list-style:none}\nselector .elementor-icon-list-item{margin:0;padding:0}\nselector .elementor-icon-list-item>a{box-sizing:border-box;display:inline-flex;align-items:center;gap:.6rem;min-height:2.25rem;line-height:1.3;padding-block:.375rem;width:auto}\nselector .elementor-icon-list-text{padding:0;line-height:1.3}\nselector .elementor-icon-list-item>a{color:var(--jasny)}\nselector .elementor-icon-list-item>a:hover .elementor-icon-list-text{color:var(--z)}\nselector .wl-nav .elementor-icon-list-items{display:grid;gap:.4rem;justify-items:start}\nselector .wl-kontakt{margin-top:.15rem}\nselector .wl-kontakt .elementor-icon-list-items{display:grid;gap:.15rem;justify-items:start}\nselector .wl-kontakt a::before{content:\"\";flex:none;width:1.5em;height:1.5em;background:var(--z);-webkit-mask:var(--ik) center/contain no-repeat;mask:var(--ik) center/contain no-repeat}\nselector .wl-adres{--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M128%2C16a88.1%2C88.1%2C0%2C0%2C0-88%2C88c0%2C75.3%2C80%2C132.17%2C83.41%2C134.55a8%2C8%2C0%2C0%2C0%2C9.18%2C0C136%2C236.17%2C216%2C179.3%2C216%2C104A88.1%2C88.1%2C0%2C0%2C0%2C128%2C16Zm0%2C56a32%2C32%2C0%2C1%2C1-32%2C32A32%2C32%2C0%2C0%2C1%2C128%2C72Z%27/%3E%3C/svg%3E\")}\nselector .wl-kontakt li:nth-child(1) a{--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M224%2C48H32a8%2C8%2C0%2C0%2C0-8%2C8V192a16%2C16%2C0%2C0%2C0%2C16%2C16H216a16%2C16%2C0%2C0%2C0%2C16-16V56A8%2C8%2C0%2C0%2C0%2C224%2C48Zm-8%2C144H40V74.19l82.59%2C75.71a8%2C8%2C0%2C0%2C0%2C10.82%2C0L216%2C74.19V192Z%27/%3E%3C/svg%3E\")}\nselector .wl-kontakt li:nth-child(2) a{--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M232%2C128a104.16%2C104.16%2C0%2C0%2C1-91.55%2C103.26%2C4%2C4%2C0%2C0%2C1-4.45-4V152h24a8%2C8%2C0%2C0%2C0%2C8-8.53%2C8.17%2C8.17%2C0%2C0%2C0-8.25-7.47H136V112a16%2C16%2C0%2C0%2C1%2C16-16h16a8%2C8%2C0%2C0%2C0%2C8-8.53A8.17%2C8.17%2C0%2C0%2C0%2C167.73%2C80H152a32%2C32%2C0%2C0%2C0-32%2C32v24H96a8%2C8%2C0%2C0%2C0-8%2C8.53A8.17%2C8.17%2C0%2C0%2C0%2C96.27%2C152H120v75.28a4%2C4%2C0%2C0%2C1-4.44%2C4A104.15%2C104.15%2C0%2C0%2C1%2C24.07%2C124.09c2-54%2C45.74-97.9%2C99.78-100A104.12%2C104.12%2C0%2C0%2C1%2C232%2C128Z%27/%3E%3C/svg%3E\")}\nselector .wl-kontakt li:nth-child(3) a{--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M176%2C24H80A56.06%2C56.06%2C0%2C0%2C0%2C24%2C80v96a56.06%2C56.06%2C0%2C0%2C0%2C56%2C56h96a56.06%2C56.06%2C0%2C0%2C0%2C56-56V80A56.06%2C56.06%2C0%2C0%2C0%2C176%2C24ZM128%2C176a48%2C48%2C0%2C1%2C1%2C48-48A48.05%2C48.05%2C0%2C0%2C1%2C128%2C176Zm60-96a12%2C12%2C0%2C1%2C1%2C12-12A12%2C12%2C0%2C0%2C1%2C188%2C80Zm-28%2C48a32%2C32%2C0%2C1%2C1-32-32A32%2C32%2C0%2C0%2C1%2C160%2C128Z%27/%3E%3C/svg%3E\")}\nselector .wl-kontakt li:nth-child(4) a{--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M232%2C80v40a8%2C8%2C0%2C0%2C1-8%2C8%2C103.25%2C103.25%2C0%2C0%2C1-48-11.71V156a76%2C76%2C0%2C0%2C1-152%2C0c0-36.9%2C26.91-69.52%2C62.6-75.88A8%2C8%2C0%2C0%2C1%2C96%2C88v42.69a8%2C8%2C0%2C0%2C1-4.57%2C7.23A20%2C20%2C0%2C1%2C0%2C120%2C156V24a8%2C8%2C0%2C0%2C1%2C8-8h40a8%2C8%2C0%2C0%2C1%2C8%2C8%2C48.05%2C48.05%2C0%2C0%2C0%2C48%2C48A8%2C8%2C0%2C0%2C1%2C232%2C80Z%27/%3E%3C/svg%3E\")}\nselector .wl-prawa{grid-column:1/-1;border-top:1px solid var(--linia);padding-top:1.2rem}\nselector .wl-prawa p{margin:0}\nselector .wl-prawa.elementor-widget.elementor-widget{font-weight:400}\n@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){\nbody:not(.elementor-editor-active) selector .wl-szyld .elementor-heading-title>a{animation:wl-on linear both;animation-timeline:view();animation-range:entry 20% entry 100%}}}\n@media(max-width:1024px){selector .wl-sto{grid-template-columns:1fr 1fr}selector .wl-dane{grid-column:1/-1}}\n@keyframes wl-on{0%,30%{filter:saturate(.15) brightness(.45);box-shadow:none}45%{filter:none}52%{filter:saturate(.3) brightness(.6)}100%{filter:none}}"
    },
    "elements": [
     {
-     "id": "1009c99f",
+     "id": "101f4bcd",
      "elType": "container",
      "isInner": false,
      "settings": {
@@ -57,11 +58,12 @@
        "size": 0
       },
       "flex_direction": "column",
-      "css_classes": "wl-szyld"
+      "css_classes": "wl-szyld",
+      "_title": "Stopka: szyld z telefonem"
      },
      "elements": [
       {
-       "id": "1006a559",
+       "id": "101c2787",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
@@ -83,7 +85,7 @@
      ]
     },
     {
-     "id": "1009aab0",
+     "id": "101f2cde",
      "elType": "container",
      "isInner": false,
      "settings": {
@@ -104,11 +106,12 @@
        "size": 0
       },
       "flex_direction": "column",
-      "css_classes": "wl-sto"
+      "css_classes": "wl-sto",
+      "_title": "Stopka: kolumny"
      },
      "elements": [
       {
-       "id": "10079cd1",
+       "id": "101d1eff",
        "elType": "container",
        "isInner": false,
        "settings": {
@@ -129,11 +132,12 @@
          "size": 0
         },
         "flex_direction": "column",
-        "css_classes": "wl-dane"
+        "css_classes": "wl-dane",
+        "_title": "Stopka: dane"
        },
        "elements": [
         {
-         "id": "1006c448",
+         "id": "101c4676",
          "elType": "widget",
          "widgetType": "image",
          "isInner": false,
@@ -162,7 +166,7 @@
          "elements": []
         },
         {
-         "id": "1006e337",
+         "id": "101c6565",
          "elType": "widget",
          "widgetType": "text-editor",
          "isInner": false,
@@ -177,14 +181,14 @@
          "elements": []
         },
         {
-         "id": "10077de2",
+         "id": "101d0010",
          "elType": "widget",
          "widgetType": "icon-list",
          "isInner": false,
          "settings": {
           "icon_list": [
            {
-            "_id": "0070226",
+            "_id": "01c8454",
             "text": "biuro@mateoreklama.pl",
             "link": {
              "url": "mailto:biuro@mateoreklama.pl"
@@ -195,7 +199,7 @@
             }
            },
            {
-            "_id": "0072115",
+            "_id": "01ca343",
             "text": "Facebook",
             "link": {
              "url": "https://www.facebook.com/mateoreklama"
@@ -206,7 +210,7 @@
             }
            },
            {
-            "_id": "0074004",
+            "_id": "01cc232",
             "text": "Instagram",
             "link": {
              "url": "https://www.instagram.com/mateoreklama"
@@ -217,7 +221,7 @@
             }
            },
            {
-            "_id": "0075ef3",
+            "_id": "01ce121",
             "text": "TikTok",
             "link": {
              "url": "https://www.tiktok.com/@mateoreklama"
@@ -240,14 +244,14 @@
        ]
       },
       {
-       "id": "1008755a",
+       "id": "101df788",
        "elType": "widget",
        "widgetType": "icon-list",
        "isInner": false,
        "settings": {
         "icon_list": [
          {
-          "_id": "007bbc0",
+          "_id": "01d3dee",
           "text": "Tworzenie stron internetowych",
           "link": {
            "url": "/tworzenie-stron-internetowych/"
@@ -258,7 +262,7 @@
           }
          },
          {
-          "_id": "007daaf",
+          "_id": "01d5cdd",
           "text": "Strony HTML",
           "link": {
            "url": "https://odprojektudorealizacji.pl/"
@@ -269,7 +273,7 @@
           }
          },
          {
-          "_id": "007f99e",
+          "_id": "01d7bcc",
           "text": "Projekty graficzne",
           "link": {
            "url": "/projekty-graficzne-materialow-reklamowych/"
@@ -280,7 +284,7 @@
           }
          },
          {
-          "_id": "008188d",
+          "_id": "01d9abb",
           "text": "Druk reklamowy",
           "link": {
            "url": "/druk-materialow-reklamowych/"
@@ -291,8 +295,8 @@
           }
          },
          {
-          "_id": "008377c",
-          "text": "Montaż reklam i oklejanie",
+          "_id": "01db9aa",
+          "text": "Montaż reklam i oklejanie",
           "link": {
            "url": "/montaz-reklam-i-oklejanie/"
           },
@@ -302,7 +306,7 @@
           }
          },
          {
-          "_id": "008566b",
+          "_id": "01dd899",
           "text": "Opieka nad WordPressem",
           "link": {
            "url": "/pakiety-obsluga-wordpress/"
@@ -323,14 +327,14 @@
        "elements": []
       },
       {
-       "id": "10096cd2",
+       "id": "101eef00",
        "elType": "widget",
        "widgetType": "icon-list",
        "isInner": false,
        "settings": {
         "icon_list": [
          {
-          "_id": "0089449",
+          "_id": "01e1677",
           "text": "Oferta",
           "link": {
            "url": "/oferta/"
@@ -341,7 +345,7 @@
           }
          },
          {
-          "_id": "008b338",
+          "_id": "01e3566",
           "text": "Realizacje",
           "link": {
            "url": "/realizacje/"
@@ -352,7 +356,7 @@
           }
          },
          {
-          "_id": "008d227",
+          "_id": "01e5455",
           "text": "Cennik",
           "link": {
            "url": "/cennik-projekty-graficzne/"
@@ -363,7 +367,7 @@
           }
          },
          {
-          "_id": "008f116",
+          "_id": "01e7344",
           "text": "O nas",
           "link": {
            "url": "/o-nas/"
@@ -374,7 +378,7 @@
           }
          },
          {
-          "_id": "0091005",
+          "_id": "01e9233",
           "text": "Kontakt",
           "link": {
            "url": "/kontakt/"
@@ -385,7 +389,7 @@
           }
          },
          {
-          "_id": "0092ef4",
+          "_id": "01eb122",
           "text": "FAQ",
           "link": {
            "url": "/faq/"
@@ -396,7 +400,7 @@
           }
          },
          {
-          "_id": "0094de3",
+          "_id": "01ed011",
           "text": "Polityka prywatności",
           "link": {
            "url": "/polityka-prywatnosci/"
@@ -417,7 +421,7 @@
        "elements": []
       },
       {
-       "id": "10098bc1",
+       "id": "101f0def",
        "elType": "widget",
        "widgetType": "text-editor",
        "isInner": false,

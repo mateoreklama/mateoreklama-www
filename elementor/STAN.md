@@ -1,6 +1,7 @@
-# Stan: etap 2 zakończony (27.12)
-Etap 1 (nagłówek, stopka, hero) zbudowany i zaakceptowany przez Mateo na zrzutach. Etap 2: przegląd na Opusie, lista w `OCENA-ETAP1.md` (17 punktów, najważniejsze 1–6).
-Następny krok (Sonnet): poprawić A–D z oceny, zmierzyć, wysłać zrzuty, potem etap 3 w kolejności z planu.
-Zasady dla etapu 3: `color-mix(in oklab)`, skrypty działające po opóźnieniu, teksty ze `strona.json`, nazwy warstw.
-Test: `test.py KATALOG --serwuj --pro KATALOG_PRO`, oryginał na porcie 8000, `porownaj.py`. ZIP Pro tylko lokalnie, poza repo.
-Na mateoreklama.pl nic nie zmienione.
+# STAN (27.12.2026)
+Cel: strona główna „Włącznik” w Elementorze 1:1 z HTML. mateoreklama.pl bez zmian.
+Zrobione: etap 1 (poprawiony) i etap 3; 3 JSON-y; w próbnym WP wysokości 1440/390 do 5 px, axe 0, konsola czysta.
+Następny krok: etap 4 (import na serwer), tylko po „ok” Mateo.
+Etap 4: fonty z `fonty/`, `globalne.php`, zdjęcia i ikony SVG do Media z altami, w JSON podmienić url ORAZ id zdjęć; włączyć Container, Nested Elements, Mega Menu.
+Ograniczenia: układ sekcji w Custom CSS sekcji; bez JS widać tylko pierwszy pakiet opieki; test „WordPress czy HTML” to widget HTML; 1024 px ma układ tabletowy.
+Przed publikacją: potwierdzić „28 opinii w Google” i 3 cytaty.
