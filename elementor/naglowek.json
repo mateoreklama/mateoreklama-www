@@ -1,0 +1,497 @@
+{
+ "version": "0.4",
+ "title": "Włącznik: nagłówek",
+ "type": "header",
+ "page_settings": [],
+ "content": [
+  {
+   "id": "10024bbd",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "padding": {
+     "unit": "custom",
+     "top": "1.3rem",
+     "right": "clamp(1.25rem,4vw,4rem)",
+     "bottom": "1.3rem",
+     "left": "clamp(1.25rem,4vw,4rem)",
+     "isLinked": false
+    },
+    "flex_gap": {
+     "unit": "px",
+     "column": "0",
+     "row": "0",
+     "isLinked": true,
+     "size": 0
+    },
+    "flex_direction": "row",
+    "css_classes": "wl-nag",
+    "__globals__": {
+     "background_color": "globals/colors?id=wlnoc"
+    },
+    "html_tag": "div",
+    "background_background": "classic",
+    "min_height": {
+     "unit": "px",
+     "size": 86
+    },
+    "custom_css": "selector{--z:var(--e-global-color-wlzolty);--noc:var(--e-global-color-wlnoc);--sciana:var(--e-global-color-wlsciana);--panel:var(--e-global-color-wlpanel);--jasny:var(--e-global-color-wlbialy);--cichy:var(--e-global-color-wlcichyc);--linia:var(--e-global-color-wlliniac);--ciemny:var(--e-global-color-wlczarny);--papier:var(--e-global-color-wlpanelj);--tusz:var(--e-global-color-wltusz);--linia-j:var(--e-global-color-wlliniaj);--bok:clamp(1.25rem,4vw,4rem);position:absolute;z-index:40;top:0;left:0;right:0;width:100%;flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:nowrap;color:var(--jasny)}\nselector .wl-logo{width:auto;flex:0 0 auto;line-height:0}\nselector .wl-logo img{width:11.339rem;height:auto;max-width:none}\nselector .wl-menu{width:auto;flex:0 1 auto}\nselector .e-n-menu-heading .e-n-menu-title{background:none}\nselector .e-n-menu-heading .e-n-menu-title-container{font-family:\"WL Familjen\",sans-serif;font-weight:600;font-size:1.0625rem;color:var(--jasny)}\nselector .e-n-menu-heading .e-n-menu-title-text{color:inherit}\nselector .e-n-menu-dropdown-icon{color:var(--jasny)}\nselector .wl-usl .elementor-icon-box-wrapper{position:relative;display:flex;flex-direction:row;gap:.85rem;align-items:flex-start;text-align:left;padding:.8rem;border-radius:.8rem}\nselector .wl-usl .elementor-icon-box-wrapper::before{content:\"\";flex:none;width:2.4rem;height:2.4rem;border-radius:.6rem;background:var(--tusz)}\nselector .wl-usl .elementor-icon-box-wrapper::after{content:\"\";position:absolute;left:1.25rem;top:1.25rem;width:1.5rem;height:1.5rem;background:var(--z);-webkit-mask:var(--ik) center/contain no-repeat;mask:var(--ik) center/contain no-repeat}\nselector .wl-usl .elementor-icon-box-wrapper:hover{background:var(--z)}\nselector .wl-usl .elementor-icon-box-content{flex:1}\nselector .wl-usl .elementor-icon-box-title,selector .wl-usl .elementor-icon-box-description{margin:0;text-align:left;line-height:1.3}\nselector .wl-usl .elementor-icon-box-description{line-height:1.35;margin-top:.15rem}\nselector .wl-u0{--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M216%2C40H40A16%2C16%2C0%2C0%2C0%2C24%2C56V200a16%2C16%2C0%2C0%2C0%2C16%2C16H216a16%2C16%2C0%2C0%2C0%2C16-16V56A16%2C16%2C0%2C0%2C0%2C216%2C40Zm0%2C16V88H40V56Z%27/%3E%3C/svg%3E\")}\nselector .wl-u1{--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M216%2C40H40A16%2C16%2C0%2C0%2C0%2C24%2C56V200a16%2C16%2C0%2C0%2C0%2C16%2C16H216a16%2C16%2C0%2C0%2C0%2C16-16V56A16%2C16%2C0%2C0%2C0%2C216%2C40ZM92.8%2C145.6a8%2C8%2C0%2C1%2C1-9.6%2C12.8l-32-24a8%2C8%2C0%2C0%2C1%2C0-12.8l32-24a8%2C8%2C0%2C0%2C1%2C9.6%2C12.8L69.33%2C128Zm58.89-71.4-32%2C112a8%2C8%2C0%2C1%2C1-15.38-4.4l32-112a8%2C8%2C0%2C0%2C1%2C15.38%2C4.4Zm53.11%2C60.2-32%2C24a8%2C8%2C0%2C0%2C1-9.6-12.8L186.67%2C128%2C163.2%2C110.4a8%2C8%2C0%2C1%2C1%2C9.6-12.8l32%2C24a8%2C8%2C0%2C0%2C1%2C0%2C12.8Z%27/%3E%3C/svg%3E\")}\nselector .wl-u2{--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M243.31%2C81.36%2C174.63%2C12.68a16%2C16%2C0%2C0%2C0-22.63%2C0L123.56%2C41.12l-58%2C21.76A16%2C16%2C0%2C0%2C0%2C55.36%2C75.23L34.59%2C199.83a4%2C4%2C0%2C0%2C0%2C6.77%2C3.49l57-57a23.85%2C23.85%2C0%2C0%2C1-2.29-12.08%2C24%2C24%2C0%2C1%2C1%2C13.6%2C23.4l-57%2C57a4%2C4%2C0%2C0%2C0%2C3.49%2C6.77l124.61-20.77a16%2C16%2C0%2C0%2C0%2C12.35-10.16l21.77-58.07L243.31%2C104a16%2C16%2C0%2C0%2C0%2C0-22.63ZM208%2C116.68%2C139.32%2C48l24-24L232%2C92.68Z%27/%3E%3C/svg%3E\")}\nselector .wl-u3{--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M240%2C96v80a8%2C8%2C0%2C0%2C1-8%2C8H200v32a8%2C8%2C0%2C0%2C1-8%2C8H64a8%2C8%2C0%2C0%2C1-8-8V184H24a8%2C8%2C0%2C0%2C1-8-8V96c0-13.23%2C11.36-24%2C25.33-24H56V40a8%2C8%2C0%2C0%2C1%2C8-8H192a8%2C8%2C0%2C0%2C1%2C8%2C8V72h14.67C228.64%2C72%2C240%2C82.77%2C240%2C96ZM72%2C72H184V48H72Zm112%2C88H72v48H184Zm16-44a12%2C12%2C0%2C1%2C0-12%2C12A12%2C12%2C0%2C0%2C0%2C200%2C116Z%27/%3E%3C/svg%3E\")}\nselector .wl-u4{--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M231.69%2C93.81%2C217.35%2C43.6A16.07%2C16.07%2C0%2C0%2C0%2C202%2C32H54A16.07%2C16.07%2C0%2C0%2C0%2C38.65%2C43.6L24.31%2C93.81A7.94%2C7.94%2C0%2C0%2C0%2C24%2C96v16a40%2C40%2C0%2C0%2C0%2C16%2C32v72a8%2C8%2C0%2C0%2C0%2C8%2C8H208a8%2C8%2C0%2C0%2C0%2C8-8V144a40%2C40%2C0%2C0%2C0%2C16-32V96A7.94%2C7.94%2C0%2C0%2C0%2C231.69%2C93.81ZM88%2C112a24%2C24%2C0%2C0%2C1-35.12%2C21.26%2C7.88%2C7.88%2C0%2C0%2C0-1.82-1.06A24%2C24%2C0%2C0%2C1%2C40%2C112v-8H88Zm64%2C0a24%2C24%2C0%2C0%2C1-48%2C0v-8h48Zm64%2C0a24%2C24%2C0%2C0%2C1-11.07%2C20.2%2C8.08%2C8.08%2C0%2C0%2C0-1.8%2C1.05A24%2C24%2C0%2C0%2C1%2C168%2C112v-8h48Z%27/%3E%3C/svg%3E\")}\nselector .wl-u5{--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M232%2C96a72%2C72%2C0%2C0%2C1-100.94%2C66L79%2C222.22c-.12.14-.26.29-.39.42a32%2C32%2C0%2C0%2C1-45.26-45.26c.14-.13.28-.27.43-.39L94%2C124.94a72.07%2C72.07%2C0%2C0%2C1%2C83.54-98.78%2C8%2C8%2C0%2C0%2C1%2C3.93%2C13.19L144%2C80l5.66%2C26.35L176%2C112l40.65-37.52a8%2C8%2C0%2C0%2C1%2C13.19%2C3.93A72.6%2C72.6%2C0%2C0%2C1%2C232%2C96Z%27/%3E%3C/svg%3E\")}\nselector .wl-soc .elementor-icon-list-items{display:flex;flex-direction:row;gap:.25rem;margin:0;padding:0}\nselector .wl-soc .elementor-icon-list-item{margin:0;padding:0}\nselector .wl-soc .elementor-icon-list-item>a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--tusz)}\nselector .wl-soc .elementor-icon-list-item>a::before{content:\"\";width:1.4rem;height:1.4rem;background:var(--z);-webkit-mask:var(--ik) center/contain no-repeat;mask:var(--ik) center/contain no-repeat}\nselector .wl-soc .elementor-icon-list-text{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%)}\nselector .wl-soc .elementor-icon-list-item:nth-child(1){--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M232%2C128a104.16%2C104.16%2C0%2C0%2C1-91.55%2C103.26%2C4%2C4%2C0%2C0%2C1-4.45-4V152h24a8%2C8%2C0%2C0%2C0%2C8-8.53%2C8.17%2C8.17%2C0%2C0%2C0-8.25-7.47H136V112a16%2C16%2C0%2C0%2C1%2C16-16h16a8%2C8%2C0%2C0%2C0%2C8-8.53A8.17%2C8.17%2C0%2C0%2C0%2C167.73%2C80H152a32%2C32%2C0%2C0%2C0-32%2C32v24H96a8%2C8%2C0%2C0%2C0-8%2C8.53A8.17%2C8.17%2C0%2C0%2C0%2C96.27%2C152H120v75.28a4%2C4%2C0%2C0%2C1-4.44%2C4A104.15%2C104.15%2C0%2C0%2C1%2C24.07%2C124.09c2-54%2C45.74-97.9%2C99.78-100A104.12%2C104.12%2C0%2C0%2C1%2C232%2C128Z%27/%3E%3C/svg%3E\")}\nselector .wl-soc .elementor-icon-list-item:nth-child(2){--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M176%2C24H80A56.06%2C56.06%2C0%2C0%2C0%2C24%2C80v96a56.06%2C56.06%2C0%2C0%2C0%2C56%2C56h96a56.06%2C56.06%2C0%2C0%2C0%2C56-56V80A56.06%2C56.06%2C0%2C0%2C0%2C176%2C24ZM128%2C176a48%2C48%2C0%2C1%2C1%2C48-48A48.05%2C48.05%2C0%2C0%2C1%2C128%2C176Zm60-96a12%2C12%2C0%2C1%2C1%2C12-12A12%2C12%2C0%2C0%2C1%2C188%2C80Zm-28%2C48a32%2C32%2C0%2C1%2C1-32-32A32%2C32%2C0%2C0%2C1%2C160%2C128Z%27/%3E%3C/svg%3E\")}\nselector .wl-soc .elementor-icon-list-item:nth-child(3){--ik:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M232%2C80v40a8%2C8%2C0%2C0%2C1-8%2C8%2C103.25%2C103.25%2C0%2C0%2C1-48-11.71V156a76%2C76%2C0%2C0%2C1-152%2C0c0-36.9%2C26.91-69.52%2C62.6-75.88A8%2C8%2C0%2C0%2C1%2C96%2C88v42.69a8%2C8%2C0%2C0%2C1-4.57%2C7.23A20%2C20%2C0%2C1%2C0%2C120%2C156V24a8%2C8%2C0%2C0%2C1%2C8-8h40a8%2C8%2C0%2C0%2C1%2C8%2C8%2C48.05%2C48.05%2C0%2C0%2C0%2C48%2C48A8%2C8%2C0%2C0%2C1%2C232%2C80Z%27/%3E%3C/svg%3E\")}\n@media(min-width:1025px){\nselector .e-n-menu-heading{gap:clamp(1.25rem,2.5vw,2.25rem)}\nselector .e-n-menu-heading .e-n-menu-title{padding:0}\nselector .e-n-menu-heading .e-n-menu-title-container{padding:0;min-height:2.75rem;background:linear-gradient(currentColor,currentColor) 0 80%/0 2px no-repeat;transition:background-size .25s}\nselector .e-n-menu-heading .e-n-menu-title-container:hover{background-size:100% 2px}\nselector .e-n-menu-item:last-child .e-n-menu-dropdown-icon,selector .e-n-menu-item:last-child .e-n-menu-content{display:none}\nselector .wl-usl.wl-usl{--display:grid;--width:min(40rem,90vw);grid-template-columns:1fr 1fr;gap:.25rem;padding:.6rem;border-radius:1.2rem;background:var(--papier);color:var(--tusz);box-shadow:0 1.5rem 3.5rem color-mix(in srgb,black 45%,transparent),0 0 0 2px var(--z)}\nselector .wl-konto{display:none}\n}\n@media(max-width:1024px){\nselector .e-n-menu-toggle{color:var(--jasny);width:2.75rem;height:2.75rem;padding:0;background:none}\nselector .e-n-menu-toggle svg{width:1.5rem;height:1.5rem;fill:currentColor}\nselector .e-n-menu-toggle[aria-expanded=true]+.e-n-menu-wrapper{position:fixed;inset:86px 0 0;width:auto;height:calc(100dvh - 86px);max-height:none;margin:0;padding:.5rem 1.25rem 1.1rem;background:var(--papier);color:var(--tusz);overflow-y:auto;overscroll-behavior:contain}\nselector .e-n-menu-heading{flex-direction:column;align-items:stretch;gap:0;width:100%;height:auto;max-height:none;margin:0;padding:0;background:none;overflow:visible}\nselector .e-n-menu-item{display:flex;flex-direction:column;align-items:stretch;width:100%;border-bottom:1px solid color-mix(in srgb,var(--tusz) 15%,transparent)}\nselector .e-n-menu-heading .e-n-menu-title{width:100%;justify-content:flex-start;padding:0}\nselector .e-n-menu-heading .e-n-menu-title-container{flex:1;justify-content:flex-start;padding:0;min-height:clamp(50px,7.4dvh,62px);font:800 1.55rem/1 \"WL Archivo Expanded\",sans-serif!important;letter-spacing:-.035em!important;color:var(--tusz)!important}\nselector .e-n-menu-dropdown-icon{display:none}\nselector .e-n-menu-heading .e-n-menu-title-text{font:800 1.55rem/1 \"WL Archivo Expanded\",sans-serif!important;letter-spacing:-.035em!important;color:var(--tusz)!important}\nselector .e-n-menu-item:first-child>.e-n-menu-content,selector .e-n-menu-item:last-child>.e-n-menu-content{display:block;width:100%;height:auto;max-height:none;overflow:visible;position:static}\nselector .e-n-menu-item:last-child{border-bottom:0}\nselector .wl-usl.wl-usl,selector .wl-konto.wl-konto{position:static;width:100%;height:auto;max-height:none;background:none;overflow:visible;animation:none}\nselector .wl-usl.wl-usl{display:flex;flex-direction:column;gap:0;padding:0 0 .6rem}\nselector .wl-usl .elementor-icon-box-wrapper{align-items:center;gap:.8rem;min-height:clamp(44px,5.6dvh,48px);padding:0 .3rem}\nselector .wl-usl .elementor-icon-box-wrapper::before{width:1.9rem;height:1.9rem;border-radius:.5rem}\nselector .wl-usl .elementor-icon-box-wrapper::after{left:.55rem;top:50%;margin-top:-.7rem;width:1.4rem;height:1.4rem}\nselector .wl-usl .elementor-icon-box-title,selector .wl-usl .elementor-icon-box-title a{font-size:1.1rem;font-weight:600}\nselector .wl-usl .elementor-icon-box-description{display:none}\nselector .wl-konto.wl-konto{display:flex;flex-direction:row;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.75rem;padding:1rem 0 0}\nselector .wl-konto>.elementor-element{width:auto;max-width:none}\nselector .wl-tel a{display:inline-flex;align-items:center;gap:.5rem;min-height:50px;padding:0 min(.85rem,3.4vw);border-radius:9rem;background:var(--z);color:var(--ciemny);white-space:nowrap;font-size:1.0625rem;font-weight:700}\nselector .wl-tel a::before{content:\"\";width:1.3rem;height:1.3rem;background:currentColor;-webkit-mask:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M231.88%2C175.08A56.26%2C56.26%2C0%2C0%2C1%2C176%2C224C96.6%2C224%2C32%2C159.4%2C32%2C80A56.26%2C56.26%2C0%2C0%2C1%2C80.92%2C24.12a16%2C16%2C0%2C0%2C1%2C16.62%2C9.52l21.12%2C47.15%2C0%2C.12A16%2C16%2C0%2C0%2C1%2C117.39%2C96c-.18.27-.37.52-.57.77L96%2C121.45c7.49%2C15.22%2C23.41%2C31%2C38.83%2C38.51l24.34-20.71a8.12%2C8.12%2C0%2C0%2C1%2C.75-.56%2C16%2C16%2C0%2C0%2C1%2C15.17-1.4l.13.06%2C47.11%2C21.11A16%2C16%2C0%2C0%2C1%2C231.88%2C175.08Z%27/%3E%3C/svg%3E\") center/contain no-repeat;mask:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20256%20256%27%3E%3Cpath%20d%3D%27M231.88%2C175.08A56.26%2C56.26%2C0%2C0%2C1%2C176%2C224C96.6%2C224%2C32%2C159.4%2C32%2C80A56.26%2C56.26%2C0%2C0%2C1%2C80.92%2C24.12a16%2C16%2C0%2C0%2C1%2C16.62%2C9.52l21.12%2C47.15%2C0%2C.12A16%2C16%2C0%2C0%2C1%2C117.39%2C96c-.18.27-.37.52-.57.77L96%2C121.45c7.49%2C15.22%2C23.41%2C31%2C38.83%2C38.51l24.34-20.71a8.12%2C8.12%2C0%2C0%2C1%2C.75-.56%2C16%2C16%2C0%2C0%2C1%2C15.17-1.4l.13.06%2C47.11%2C21.11A16%2C16%2C0%2C0%2C1%2C231.88%2C175.08Z%27/%3E%3C/svg%3E\") center/contain no-repeat}\n}"
+   },
+   "elements": [
+    {
+     "id": "10022cce",
+     "elType": "widget",
+     "widgetType": "image",
+     "isInner": false,
+     "settings": {
+      "image": {
+       "url": "https://mateoreklama.pl/wp-content/uploads/wl/wl-logo.svg",
+       "id": "",
+       "alt": "MATEOREKLAMA",
+       "source": "library"
+      },
+      "image_size": "full",
+      "image_border_radius": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "link_to": "custom",
+      "link": {
+       "url": "/"
+      },
+      "_css_classes": "wl-logo"
+     },
+     "elements": []
+    },
+    {
+     "id": "10020ddf",
+     "elType": "widget",
+     "widgetType": "mega-menu",
+     "isInner": false,
+     "settings": {
+      "menu_items": [
+       {
+        "_id": "wlm0000",
+        "item_title": "Oferta",
+        "item_link": {
+         "url": "/oferta/"
+        },
+        "item_dropdown_content": "yes"
+       },
+       {
+        "_id": "wlm0001",
+        "item_title": "Realizacje",
+        "item_link": {
+         "url": "/realizacje/"
+        },
+        "item_dropdown_content": ""
+       },
+       {
+        "_id": "wlm0002",
+        "item_title": "Cennik",
+        "item_link": {
+         "url": "/cennik-projekty-graficzne/"
+        },
+        "item_dropdown_content": ""
+       },
+       {
+        "_id": "wlm0003",
+        "item_title": "O nas",
+        "item_link": {
+         "url": "/o-nas/"
+        },
+        "item_dropdown_content": ""
+       },
+       {
+        "_id": "wlm0004",
+        "item_title": "Kontakt",
+        "item_link": {
+         "url": "/kontakt/"
+        },
+        "item_dropdown_content": "yes"
+       }
+      ],
+      "content_width": "fit_to_content",
+      "content_horizontal_position": "right",
+      "item_position_horizontal": "end",
+      "breakpoint_selector": "tablet",
+      "open_on": "hover",
+      "_css_classes": "wl-menu",
+      "__globals__": {
+       "title_typography_typography": "globals/typography?id=wlmaly",
+       "menu_item_title_text_color_normal": "globals/colors?id=wlbialy",
+       "menu_item_title_text_color_hover": "globals/colors?id=wlbialy",
+       "menu_item_title_text_color_active": "globals/colors?id=wlbialy"
+      }
+     },
+     "elements": [
+      {
+       "id": "1000d889",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "flex_gap": {
+         "unit": "px",
+         "column": "0",
+         "row": "0",
+         "isLinked": true,
+         "size": 0
+        },
+        "flex_direction": "column",
+        "css_classes": "wl-usl"
+       },
+       "elements": [
+        {
+         "id": "10001eef",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "isInner": false,
+         "settings": {
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "title_text": "Strony WordPress",
+          "description_text": "Strony i sklepy, które sam zaktualizujesz.",
+          "link": {
+           "url": "/tworzenie-stron-internetowych/"
+          },
+          "title_size": "span",
+          "_css_classes": "wl-u0",
+          "__globals__": {
+           "title_color": "globals/colors?id=wltusz",
+           "description_color": "globals/colors?id=wlcichyj",
+           "title_typography_typography": "globals/typography?id=wlprzyc",
+           "description_typography_typography": "globals/typography?id=wlmaly"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "10003dde",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "isInner": false,
+         "settings": {
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "title_text": "Strony HTML",
+          "description_text": "Strona bez wtyczek i aktualizacji.",
+          "link": {
+           "url": "https://odprojektudorealizacji.pl/"
+          },
+          "title_size": "span",
+          "_css_classes": "wl-u1",
+          "__globals__": {
+           "title_color": "globals/colors?id=wltusz",
+           "description_color": "globals/colors?id=wlcichyj",
+           "title_typography_typography": "globals/typography?id=wlprzyc",
+           "description_typography_typography": "globals/typography?id=wlmaly"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "10005ccd",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "isInner": false,
+         "settings": {
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "title_text": "Projekty graficzne",
+          "description_text": "Logo, wizytówki, ulotki i menu.",
+          "link": {
+           "url": "/projekty-graficzne-materialow-reklamowych/"
+          },
+          "title_size": "span",
+          "_css_classes": "wl-u2",
+          "__globals__": {
+           "title_color": "globals/colors?id=wltusz",
+           "description_color": "globals/colors?id=wlcichyj",
+           "title_typography_typography": "globals/typography?id=wlprzyc",
+           "description_typography_typography": "globals/typography?id=wlmaly"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "10007bbc",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "isInner": false,
+         "settings": {
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "title_text": "Druk reklam",
+          "description_text": "Od wizytówki po baner i folię na szybę.",
+          "link": {
+           "url": "/druk-materialow-reklamowych/"
+          },
+          "title_size": "span",
+          "_css_classes": "wl-u3",
+          "__globals__": {
+           "title_color": "globals/colors?id=wltusz",
+           "description_color": "globals/colors?id=wlcichyj",
+           "title_typography_typography": "globals/typography?id=wlprzyc",
+           "description_typography_typography": "globals/typography?id=wlmaly"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "10009aab",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "isInner": false,
+         "settings": {
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "title_text": "Szyldy i oklejanie",
+          "description_text": "Kasetony, witryny i samochody.",
+          "link": {
+           "url": "/montaz-reklam-i-oklejanie/"
+          },
+          "title_size": "span",
+          "_css_classes": "wl-u4",
+          "__globals__": {
+           "title_color": "globals/colors?id=wltusz",
+           "description_color": "globals/colors?id=wlcichyj",
+           "title_typography_typography": "globals/typography?id=wlprzyc",
+           "description_typography_typography": "globals/typography?id=wlmaly"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "1000b99a",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "isInner": false,
+         "settings": {
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "title_text": "Opieka WordPress",
+          "description_text": "Aktualizacje i zmiany w pakiecie.",
+          "link": {
+           "url": "/pakiety-obsluga-wordpress/"
+          },
+          "title_size": "span",
+          "_css_classes": "wl-u5",
+          "__globals__": {
+           "title_color": "globals/colors?id=wltusz",
+           "description_color": "globals/colors?id=wlcichyj",
+           "title_typography_typography": "globals/typography?id=wlprzyc",
+           "description_typography_typography": "globals/typography?id=wlmaly"
+          }
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "1000f778",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "flex_gap": {
+         "unit": "px",
+         "column": "0",
+         "row": "0",
+         "isLinked": true,
+         "size": 0
+        },
+        "flex_direction": "column",
+        "css_classes": "wl-pusty"
+       },
+       "elements": []
+      },
+      {
+       "id": "10011667",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "flex_gap": {
+         "unit": "px",
+         "column": "0",
+         "row": "0",
+         "isLinked": true,
+         "size": 0
+        },
+        "flex_direction": "column",
+        "css_classes": "wl-pusty"
+       },
+       "elements": []
+      },
+      {
+       "id": "10013556",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "flex_gap": {
+         "unit": "px",
+         "column": "0",
+         "row": "0",
+         "isLinked": true,
+         "size": 0
+        },
+        "flex_direction": "column",
+        "css_classes": "wl-pusty"
+       },
+       "elements": []
+      },
+      {
+       "id": "1001eef0",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "flex_gap": {
+         "unit": "px",
+         "column": "0",
+         "row": "0",
+         "isLinked": true,
+         "size": 0
+        },
+        "flex_direction": "row",
+        "css_classes": "wl-konto"
+       },
+       "elements": [
+        {
+         "id": "10015445",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "+48 507 513 486",
+          "header_size": "div",
+          "link": {
+           "url": "tel:+48507513486",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "_css_classes": "wl-tel",
+          "__globals__": {
+           "title_color": "globals/colors?id=wlczarny",
+           "typography_typography": "globals/typography?id=wlprzyc"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "1001d001",
+         "elType": "widget",
+         "widgetType": "icon-list",
+         "isInner": false,
+         "settings": {
+          "icon_list": [
+           {
+            "_id": "0017334",
+            "text": "Facebook",
+            "link": {
+             "url": "https://www.facebook.com/mateoreklama"
+            },
+            "selected_icon": {
+             "value": "",
+             "library": ""
+            }
+           },
+           {
+            "_id": "0019223",
+            "text": "Instagram",
+            "link": {
+             "url": "https://www.instagram.com/mateoreklama"
+            },
+            "selected_icon": {
+             "value": "",
+             "library": ""
+            }
+           },
+           {
+            "_id": "001b112",
+            "text": "TikTok",
+            "link": {
+             "url": "https://www.tiktok.com/@mateoreklama"
+            },
+            "selected_icon": {
+             "value": "",
+             "library": ""
+            }
+           }
+          ],
+          "_css_classes": "wl-soc",
+          "__globals__": {
+           "text_color": "globals/colors?id=wltusz",
+           "icon_typography_typography": "globals/typography?id=wltekst",
+           "text_color_hover": "globals/colors?id=wlzolty"
+          }
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
