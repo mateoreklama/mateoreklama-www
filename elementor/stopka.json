@@ -60,6 +60,12 @@
       "flex_direction": "column",
       "css_classes": "wl-szyld",
       "_title": "Stopka: szyld z telefonem",
+      "width": {
+       "unit": "custom",
+       "size": "min(100%,70rem)",
+       "sizes": []
+      },
+      "_flex_align_self": "center",
       "margin": {
        "unit": "rem",
        "top": "0",
@@ -68,12 +74,6 @@
        "left": "0",
        "isLinked": false
       },
-      "width": {
-       "unit": "custom",
-       "size": "min(100%,70rem)",
-       "sizes": []
-      },
-      "_flex_align_self": "center",
       "width_mobile": {
        "unit": "custom",
        "size": "min(100%,70rem)",
@@ -119,13 +119,7 @@
       },
       "css_classes": "wl-sto",
       "_title": "Stopka: kolumny",
-      "grid_gaps": {
-       "unit": "rem",
-       "row": "2",
-       "column": "2",
-       "isLinked": true,
-       "size": 2.0
-      },
+      "grid_align_items": "start",
       "container_type": "grid",
       "grid_columns_grid": {
        "unit": "custom",
@@ -142,13 +136,19 @@
        "size": "1fr 1fr",
        "sizes": []
       },
+      "grid_gaps": {
+       "unit": "rem",
+       "row": "2",
+       "column": "2",
+       "isLinked": true,
+       "size": 2.0
+      },
       "width": {
        "unit": "custom",
        "size": "min(100%,82rem)",
        "sizes": []
       },
       "_flex_align_self": "center",
-      "grid_align_items": "start",
       "grid_columns_grid_mobile": {
        "unit": "custom",
        "size": "1fr 1fr",
@@ -185,13 +185,13 @@
         "flex_direction": "column",
         "css_classes": "wl-dane",
         "_title": "Stopka: dane",
+        "grid_column_tablet": "custom",
+        "grid_column_custom_tablet": "1/-1",
         "width": {
          "unit": "custom",
          "size": "auto",
          "sizes": []
         },
-        "grid_column_tablet": "custom",
-        "grid_column_custom_tablet": "1/-1",
         "width_mobile": {
          "unit": "custom",
          "size": "auto",
@@ -513,9 +513,6 @@
          "text_color": "globals/colors?id=wlcichyc",
          "typography_typography": "globals/typography?id=wlmaly"
         },
-        "_grid_column": "custom",
-        "_grid_column_custom": "1/-1",
-        "_element_width": "auto",
         "_padding": {
          "unit": "rem",
          "top": "1.2",
@@ -523,7 +520,10 @@
          "bottom": "0",
          "left": "0",
          "isLinked": false
-        }
+        },
+        "_element_width": "auto",
+        "_grid_column": "custom",
+        "_grid_column_custom": "1/-1"
        },
        "elements": []
       }

@@ -101,6 +101,7 @@ Sekcja = kontener `section` na pełną szerokość, tło z globalnych. Jak najmn
 **Etap 3, pozostałe 9 sekcji (Sonnet).** Kolejność: usługi, firma, kroki, opinie, kontakt, FAQ, opieka, test, realizacje. Po każdej pomiar i commit. Na końcu 3 pliki JSON i zrzuty całości. **Stop.**
 
 **Etap 4, szkic na mateoreklama.pl (po „ok”).**
+**Obowiązuje `wdrozenie/WDROZENIE.md` (28.12.2026).** Instalator zamiast importu kitu. Kroki poniżej są historyczne.
 1. Kopia zapasowa.
 2. Wgraj `zdjecia/` do `wp-content/uploads/wl/` i `fonty/` do `wp-content/uploads/wl-fonty/`, włącz w Elementorze niefiltrowane pliki (SVG). Zaimportuj `kit-wlacznik.zip`. W Elementor > Custom Fonts otwórz każdy z 3 fontów „WL” i kliknij Aktualizuj (importer Pro ich nie włącza). Wpisz alty zdjęć w Bibliotece mediów. Sprawdź 3 stare podstrony: bez zmian.
 3. Podmień w JSON adresy zdjęć na adresy z Biblioteki mediów.

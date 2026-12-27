@@ -179,8 +179,8 @@ def opinie():
     css = """selector{overflow:clip}
 selector::before{content:"";display:block;position:static;BEZ;height:1.1rem;background:var(--ciemny);margin-inline:calc(var(--bok)*-1)}
 selector .tab{display:grid;grid-template-columns:1.3fr repeat(3,minmax(0,1fr));gap:2rem;align-items:start;view-timeline:--t block;-wsrodku:90rem}
-selector .tab>.e-con{min-width:0;width:auto}
-selector .li{padding-top:5rem;align-items:flex-start;color:var(--ciemny)}selector .li .lid{margin:1.4rem 0;max-width:28ch}
+selector .tab>.e-con{width:auto}selector .tab>.fig{min-width:0}
+selector .tab>.li{min-width:auto}selector .li{padding-top:5rem;align-items:flex-start;color:var(--ciemny)}selector .li .lid{margin:1.4rem 0;max-width:28ch}
 selector .fig{position:relative;transform-origin:50% 0;padding-top:6rem}selector .fig.f1{padding-top:11rem}selector .fig.f2{padding-top:8rem}
 selector .fig::before{content:"";display:block;position:absolute;inset:0 18% auto;width:auto;height:6rem;border-style:solid;border-color:var(--ciemny);border-width:0 .35rem;background:none}
 selector .fig.f1::before{height:11rem}selector .fig.f2::before{height:8rem}
@@ -297,7 +297,7 @@ selector .taby .e-n-tabs-heading .e-n-tab-title{display:flex;flex-direction:row;
 selector .taby .e-n-tabs-heading .e-n-tab-title::before{content:"";flex:none;width:4rem;height:2.2rem;border-radius:2rem;background:radial-gradient(circle at 1.1rem 50%,var(--ciemny) .8rem,transparent .85rem),var(--zgaszony)}
 selector .taby .e-n-tabs-heading .e-n-tab-title[aria-selected=true]{box-shadow:inset 0 0 0 2px var(--z)}
 selector .taby .e-n-tabs-heading .e-n-tab-title[aria-selected=true]::before{background:radial-gradient(circle at calc(100% - 1.1rem) 50%,var(--ciemny) .8rem,transparent .85rem),var(--z);box-shadow:0 0 1.4rem color-mix(in oklab,var(--z) 60%,transparent)}
-selector .taby .e-n-tab-title-text{display:block;text-align:left}
+selector .taby .e-n-tab-title-text{display:block;line-height:var(--e-global-typography-wlzakl-line-height);letter-spacing:var(--e-global-typography-wlzakl-letter-spacing);text-align:left}
 selector .taby .e-n-tab-title-text small,selector .taby .e-n-tabs-heading small{display:block;font:600 .875rem/1.3 "WL Familjen",sans-serif;color:var(--cichy);margin-top:.2rem}
 selector .taby .e-n-tabs-content{grid-column:2;grid-row:1/3;align-self:end;width:100%;min-width:0;padding:0;border:0}
 selector .pak.pak{padding:clamp(1.5rem,3vw,2.5rem);border:0;border-radius:1.4rem;background:var(--sciana);align-items:flex-start}

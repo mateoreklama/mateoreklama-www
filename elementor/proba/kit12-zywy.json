@@ -1,0 +1,442 @@
+{
+ "system_colors": [
+  {
+   "_id": "text",
+   "title": "Text",
+   "color": "#020202"
+  },
+  {
+   "_id": "primary",
+   "title": "Accent",
+   "color": "#020202"
+  },
+  {
+   "_id": "accent",
+   "title": "Primary",
+   "color": "#F5F5F5"
+  },
+  {
+   "_id": "secondary",
+   "title": "Secondary",
+   "color": "#202020"
+  }
+ ],
+ "custom_colors": [
+  {
+   "_id": "0dd3cd9",
+   "title": "Background",
+   "color": "#FFFFFF"
+  },
+  {
+   "_id": "002cc63",
+   "title": "Nowy element #2",
+   "color": "#FFFFFF"
+  }
+ ],
+ "system_typography": [
+  {
+   "_id": "primary",
+   "title": "Title",
+   "typography_font_family": "MuseoModerno",
+   "typography_font_weight": "900",
+   "typography_typography": "custom",
+   "typography_font_size": {
+    "unit": "px",
+    "size": 80,
+    "sizes": []
+   },
+   "typography_font_size_tablet": {
+    "unit": "px",
+    "size": 45,
+    "sizes": []
+   },
+   "typography_letter_spacing": {
+    "unit": "px",
+    "size": -2,
+    "sizes": []
+   },
+   "typography_font_size_laptop": {
+    "unit": "px",
+    "size": 75,
+    "sizes": []
+   },
+   "typography_letter_spacing_mobile": {
+    "unit": "px",
+    "size": -2,
+    "sizes": []
+   }
+  },
+  {
+   "_id": "secondary",
+   "title": "Subtitle",
+   "typography_typography": "custom",
+   "typography_font_family": "MuseoModerno",
+   "typography_font_weight": "200",
+   "typography_font_size": {
+    "unit": "px",
+    "size": 50,
+    "sizes": []
+   },
+   "typography_font_size_tablet": {
+    "unit": "px",
+    "size": 30,
+    "sizes": []
+   },
+   "typography_letter_spacing": {
+    "unit": "px",
+    "size": 0,
+    "sizes": []
+   }
+  },
+  {
+   "_id": "text",
+   "title": "Text",
+   "typography_typography": "custom",
+   "typography_font_family": "Darker Grotesque",
+   "typography_font_weight": "400",
+   "typography_font_size": {
+    "unit": "px",
+    "size": 23,
+    "sizes": []
+   },
+   "typography_line_height": {
+    "unit": "em",
+    "size": 1.3,
+    "sizes": []
+   },
+   "typography_letter_spacing": {
+    "unit": "px",
+    "size": 0,
+    "sizes": []
+   }
+  },
+  {
+   "_id": "accent",
+   "title": "In risalto",
+   "typography_typography": "custom",
+   "typography_font_family": "MuseoModerno",
+   "typography_font_weight": "900",
+   "typography_font_size": {
+    "unit": "px",
+    "size": 35,
+    "sizes": []
+   },
+   "typography_font_size_tablet": {
+    "unit": "px",
+    "size": 40,
+    "sizes": []
+   },
+   "typography_letter_spacing": {
+    "unit": "px",
+    "size": -2,
+    "sizes": []
+   }
+  }
+ ],
+ "custom_typography": [
+  {
+   "_id": "4f3364e",
+   "title": "Navigation",
+   "typography_typography": "custom",
+   "typography_font_family": "Poppins",
+   "typography_font_size": {
+    "unit": "px",
+    "size": 18,
+    "sizes": []
+   },
+   "typography_font_weight": "600",
+   "typography_text_transform": "uppercase",
+   "typography_letter_spacing": {
+    "unit": "px",
+    "size": 0,
+    "sizes": []
+   },
+   "typography_line_height": {
+    "unit": "em",
+    "size": 1.2,
+    "sizes": []
+   },
+   "typography_font_size_mobile": {
+    "unit": "px",
+    "size": 15,
+    "sizes": []
+   }
+  },
+  {
+   "_id": "1ba0589",
+   "title": "Title Thin",
+   "typography_typography": "custom",
+   "typography_font_family": "MuseoModerno",
+   "typography_font_size": {
+    "unit": "px",
+    "size": 80,
+    "sizes": []
+   },
+   "typography_font_weight": "100",
+   "typography_letter_spacing": {
+    "unit": "px",
+    "size": -3,
+    "sizes": []
+   },
+   "typography_font_size_laptop": {
+    "unit": "px",
+    "size": 75,
+    "sizes": []
+   },
+   "typography_font_size_tablet": {
+    "unit": "px",
+    "size": 45,
+    "sizes": []
+   }
+  }
+ ],
+ "default_generic_fonts": "Sans-serif",
+ "body_typography_typography": "custom",
+ "body_typography_font_family": "Darker Grotesque",
+ "page_title_selector": "h1.entry-title",
+ "hello_footer_copyright_text": "Tutti i diritti riservati",
+ "activeItemIndex": 1,
+ "viewport_md": 768,
+ "viewport_lg": 1025,
+ "container_width": {
+  "unit": "px",
+  "size": 1920,
+  "sizes": []
+ },
+ "container_padding": {
+  "unit": "px",
+  "top": "0",
+  "right": "0",
+  "bottom": "0",
+  "left": "0",
+  "isLinked": true
+ },
+ "space_between_widgets": {
+  "column": "50",
+  "row": "20",
+  "isLinked": false,
+  "unit": "px",
+  "size": 50
+ },
+ "settings_page_transitions_exit_animation": "fade-in-down",
+ "button_padding": {
+  "unit": "px",
+  "top": "20",
+  "right": "30",
+  "bottom": "20",
+  "left": "30",
+  "isLinked": false
+ },
+ "body_typography_font_weight": "400",
+ "__globals__": {
+  "body_typography_typography": "globals/typography?id=text",
+  "link_normal_typography_typography": "",
+  "link_normal_color": "",
+  "link_hover_typography_typography": "",
+  "link_hover_color": "",
+  "button_background_color": "globals/colors?id=primary",
+  "button_text_color": "globals/colors?id=0dd3cd9",
+  "button_typography_typography": "globals/typography?id=accent",
+  "button_hover_text_color": "globals/colors?id=secondary",
+  "body_color": "globals/colors?id=text",
+  "button_hover_background_color": "globals/colors?id=accent",
+  "body_background_color": "globals/colors?id=0dd3cd9",
+  "h1_typography_typography": "",
+  "h2_typography_typography": "",
+  "settings_page_transitions_background_color": "globals/colors?id=0dd3cd9",
+  "mobile_browser_background": "globals/colors?id=0dd3cd9"
+ },
+ "button_border_radius": {
+  "unit": "px",
+  "top": "50",
+  "right": "50",
+  "bottom": "50",
+  "left": "50",
+  "isLinked": true
+ },
+ "button_text_shadow_text_shadow": {
+  "horizontal": 0,
+  "vertical": 0,
+  "blur": 33,
+  "color": "rgba(0,0,0,0.3)"
+ },
+ "button_hover_box_shadow_box_shadow": {
+  "horizontal": 0,
+  "vertical": 5,
+  "blur": 20,
+  "spread": -10,
+  "color": "#BDBBBB"
+ },
+ "body_color": "#020202",
+ "body_typography_font_size": {
+  "unit": "px",
+  "size": 23,
+  "sizes": []
+ },
+ "button_typography_typography": "custom",
+ "button_typography_font_family": "MuseoModerno",
+ "button_typography_font_weight": "900",
+ "button_text_color": "#FFFFFF",
+ "button_background_color": "#020202",
+ "button_hover_text_color": "#202020",
+ "button_hover_background_color": "#F5F5F5",
+ "image_box_shadow_box_shadow": {
+  "horizontal": -15,
+  "vertical": 15,
+  "blur": 30,
+  "spread": 0,
+  "color": "rgba(0, 0, 0, 0.25)"
+ },
+ "image_border_radius": {
+  "unit": "px",
+  "top": "3",
+  "right": "3",
+  "bottom": "3",
+  "left": "3",
+  "isLinked": true
+ },
+ "body_background_background": "classic",
+ "link_normal_typography_font_family": "Arimo",
+ "link_normal_typography_font_size": {
+  "unit": "px",
+  "size": 20,
+  "sizes": []
+ },
+ "link_normal_typography_font_weight": "100",
+ "link_hover_typography_font_family": "Arimo",
+ "link_hover_typography_font_size": {
+  "unit": "px",
+  "size": 20,
+  "sizes": []
+ },
+ "link_hover_typography_font_weight": "100",
+ "body_background_color": "#FFFFFF",
+ "lightbox_enable_counter": "",
+ "lightbox_enable_fullscreen": "",
+ "lightbox_enable_share": "",
+ "lightbox_title_src": "",
+ "lightbox_description_src": "",
+ "active_breakpoints": [
+  "viewport_mobile",
+  "viewport_tablet",
+  "viewport_laptop"
+ ],
+ "viewport_laptop": 1600,
+ "body_typography_line_height": {
+  "unit": "em",
+  "size": 1.3,
+  "sizes": []
+ },
+ "body_typography_letter_spacing": {
+  "unit": "px",
+  "size": 0,
+  "sizes": []
+ },
+ "h1_typography_font_family": "MuseoModerno",
+ "h1_typography_font_size": {
+  "unit": "px",
+  "size": 80,
+  "sizes": []
+ },
+ "h1_typography_font_weight": "900",
+ "h1_typography_letter_spacing": {
+  "unit": "px",
+  "size": -5,
+  "sizes": []
+ },
+ "h2_typography_typography": "custom",
+ "h2_typography_font_family": "MuseoModerno",
+ "h2_typography_font_size": {
+  "unit": "px",
+  "size": 45,
+  "sizes": []
+ },
+ "h2_typography_font_weight": "200",
+ "button_typography_font_size": {
+  "unit": "px",
+  "size": 35,
+  "sizes": []
+ },
+ "h1_typography_font_size_laptop": {
+  "unit": "px",
+  "size": 75,
+  "sizes": []
+ },
+ "h1_typography_font_size_tablet": {
+  "unit": "px",
+  "size": 45,
+  "sizes": []
+ },
+ "h1_typography_letter_spacing_mobile": {
+  "unit": "px",
+  "size": -3.5,
+  "sizes": []
+ },
+ "h2_typography_font_size_tablet": {
+  "unit": "px",
+  "size": 40,
+  "sizes": []
+ },
+ "button_typography_font_size_tablet": {
+  "unit": "px",
+  "size": 40,
+  "sizes": []
+ },
+ "h3_typography_typography": "custom",
+ "h3_typography_font_family": "MuseoModerno",
+ "h3_typography_font_size": {
+  "unit": "px",
+  "size": 40,
+  "sizes": []
+ },
+ "h3_typography_font_weight": "200",
+ "h4_typography_typography": "custom",
+ "h4_typography_font_family": "MuseoModerno",
+ "h4_typography_font_size": {
+  "unit": "px",
+  "size": 35,
+  "sizes": []
+ },
+ "h4_typography_font_weight": "200",
+ "h5_typography_typography": "custom",
+ "h5_typography_font_family": "MuseoModerno",
+ "h5_typography_font_size": {
+  "unit": "px",
+  "size": 30,
+  "sizes": []
+ },
+ "h5_typography_font_weight": "200",
+ "h6_typography_typography": "custom",
+ "h6_typography_font_family": "MuseoModerno",
+ "h6_typography_font_size": {
+  "unit": "px",
+  "size": 25,
+  "sizes": []
+ },
+ "h6_typography_font_weight": "200",
+ "site_name": "MATEOREKLAMA",
+ "site_description": "Strony www, Projekty Graficzne, Druk i montaż reklam",
+ "site_logo": {
+  "url": "https://mateoreklama.pl/wp-content/uploads/2025/06/mateoreklama-logo-web-new.svg",
+  "id": 20,
+  "size": "",
+  "alt": "",
+  "source": "library"
+ },
+ "site_favicon": {
+  "url": "https://mateoreklama.pl/wp-content/uploads/2025/06/favi-mateo-new.svg",
+  "id": 21,
+  "size": "",
+  "alt": "",
+  "source": "library"
+ },
+ "default_page_template": "elementor_header_footer",
+ "button_typography_letter_spacing": {
+  "unit": "px",
+  "size": -2,
+  "sizes": []
+ },
+ "settings_page_transitions_background_color": "#FFFFFF",
+ "h1_typography_typography": "custom",
+ "custom_css": ""
+}
