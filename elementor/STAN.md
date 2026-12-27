@@ -1,8 +1,10 @@
-# STAN: Włącznik w Elementorze
+# STAN: etap 1 wg planu v1 (z wtyczką)
+
+Uwaga: w trakcie pracy na `propozycja-elementor` pojawił się plan v2 (bez wtyczki). Ta gałąź to wersja v1, niescalona.
 
 **Zrobione: etap 1** (wtyczka, nagłówek, hero, stopka). Test w próbnym WP 7.2 + Elementor 4.4.4: układ, fonty, kolory i teksty zgodne z oryginałem na 1440-320, Chromium i WebKit, axe 0, bez błędów w konsoli.
 
-**Następny krok:** po „ok” Mateo etap 2 (przegląd na Opusie), potem pozostałe 9 sekcji.
+**Następny krok:** decyzja Mateo: etap 1 od nowa wg v2 (zalecane) czy dalej wtyczka.
 
 **Decyzje:**
 - na żywo strona ma mieć szablon „Elementor pełna szerokość”, nie Canvas
