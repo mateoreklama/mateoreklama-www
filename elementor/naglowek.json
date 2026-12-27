@@ -1,0 +1,30 @@
+{
+ "version": "0.4",
+ "title": "Włącznik: nagłówek",
+ "type": "container",
+ "content": [
+  {
+   "id": "f073bd14",
+   "elType": "container",
+   "isInner": false,
+   "elements": [
+    {
+     "id": "11d6cd89",
+     "elType": "widget",
+     "widgetType": "shortcode",
+     "isInner": false,
+     "elements": [],
+     "settings": {
+      "shortcode": "[wl_naglowek]"
+     }
+    }
+   ],
+   "settings": {
+    "content_width": "full",
+    "html_tag": "div",
+    "css_classes": "wl-nag"
+   }
+  }
+ ],
+ "page_settings": []
+}

@@ -1,0 +1,38 @@
+/* Dopasowanie markupu Elementora do CSS strony statycznej */
+body.wl{margin:0}
+body.wl .e-con{--padding-top:0px;--padding-right:0px;--padding-bottom:0px;--padding-left:0px;--row-gap:0px;--column-gap:0px}
+body.wl .elementor-widget .elementor-widget-container{margin:0;padding:0}
+body.wl .elementor-widget-text-editor,body.wl .elementor-widget-shortcode{font:inherit;color:inherit;letter-spacing:normal}
+body.wl .elementor-widget .elementor-heading-title{margin:0;text-transform:none;font-style:normal;text-decoration:none}
+body.wl .elementor-widget div.elementor-heading-title{font:inherit;color:inherit;letter-spacing:inherit}
+body.wl :where(.elementor-widget) .elementor-heading-title{color:inherit}
+body.wl .elementor-heading-title a{color:inherit}
+body.wl .site-header.nag{display:block;padding:0;width:auto;margin:0}
+body.wl .elementor-button{font:inherit;letter-spacing:normal;text-transform:none;border:0;box-shadow:none;fill:currentColor;text-align:center}
+body.wl .elementor-button-content-wrapper,body.wl .elementor-button-text{display:contents}
+/* motyw Hello Elementor koloruje przyciski na różowo */
+body.wl :where(button){margin:0}
+body.wl button:where(:hover,:focus){color:inherit;background-color:transparent}
+/* opakowania, które nie mogą tworzyć własnego układu */
+body.wl .wl-nag,body.wl .wl-nag>.e-con-inner,body.wl .wl-nag .elementor-widget-shortcode,body.wl .wl-nag .elementor-widget-container,body.wl .wl-nag .elementor-shortcode,
+body.wl .wl-scena,body.wl .wl-scena .elementor-widget-container,body.wl .wl-scena .elementor-shortcode{display:contents}
+body.wl .hero.e-con,body.wl .tx.e-con{display:block}
+body.wl .r.e-con{display:flex;flex-direction:row;position:static}
+body.wl .r>.elementor-element{width:auto;max-width:none;flex:0 0 auto;position:static}
+body.wl .hero-lead p{margin:0;max-width:none}
+/* stopka */
+body.wl .stopka.e-con,body.wl .szyld.e-con,body.wl .sto-dane.e-con{display:block}
+body.wl .sto.e-con{display:grid}
+/* e-con::before Elementora zjada drugi wieszak */
+body.wl .szyld.e-con::before{content:"";display:block;position:absolute;inset:0 18% auto;width:auto;height:4rem;border-style:solid;border-color:var(--c-line);border-width:0 .35rem;border-radius:0}
+body.wl .sto>.elementor-element{width:auto;max-width:none;min-width:0}
+body.wl .sto-adres p{max-width:62ch;margin:0}
+body.wl .prawa p{max-width:none;margin:0}
+body.wl .sto-dane .marka .elementor-heading-title a{font:inherit}
+body.wl [class^="ik-"]::before{content:"";flex:none;width:1.5em;height:1.5em;background:currentColor;-webkit-mask:var(--ikona) center/contain no-repeat;mask:var(--ikona) center/contain no-repeat}
+body.wl address [class^="ik-"]::before{background:var(--z)}
+body.wl .ik-map-pin{--ikona:url(../ikony/map-pin.svg)}
+body.wl .ik-envelope-simple{--ikona:url(../ikony/envelope-simple.svg)}
+body.wl .ik-facebook-logo{--ikona:url(../ikony/facebook-logo.svg)}
+body.wl .ik-instagram-logo{--ikona:url(../ikony/instagram-logo.svg)}
+body.wl .ik-tiktok-logo{--ikona:url(../ikony/tiktok-logo.svg)}

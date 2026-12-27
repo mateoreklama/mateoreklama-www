@@ -1,0 +1,102 @@
+{
+ "version": "0.4",
+ "title": "Włącznik: strona główna",
+ "type": "page",
+ "content": [
+  {
+   "id": "c8aa9744",
+   "elType": "container",
+   "isInner": false,
+   "elements": [
+    {
+     "id": "06d304a7",
+     "elType": "container",
+     "isInner": true,
+     "elements": [
+      {
+       "id": "f78ffb20",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "elements": [],
+       "settings": {
+        "title": "Włączamy firmy w Łodzi",
+        "header_size": "h1"
+       }
+      },
+      {
+       "id": "0583d429",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "elements": [],
+       "settings": {
+        "editor": "<p>Na ulicy i w internecie. Szyldy, strony www, druk i oklejanie robimy od 2009 roku.</p>",
+        "_css_classes": "hero-lead"
+       }
+      },
+      {
+       "id": "27ed56b1",
+       "elType": "container",
+       "isInner": true,
+       "elements": [
+        {
+         "id": "3d38f5e8",
+         "elType": "widget",
+         "widgetType": "button",
+         "isInner": false,
+         "elements": [],
+         "settings": {
+          "text": "Wyceń projekt",
+          "link": {
+           "url": "#kontakt"
+          },
+          "_css_classes": "b"
+         }
+        },
+        {
+         "id": "368f466e",
+         "elType": "widget",
+         "widgetType": "shortcode",
+         "isInner": false,
+         "elements": [],
+         "settings": {
+          "shortcode": "[wl_hero_przelacznik]"
+         }
+        }
+       ],
+       "settings": {
+        "content_width": "full",
+        "html_tag": "div",
+        "css_classes": "r"
+       }
+      }
+     ],
+     "settings": {
+      "content_width": "full",
+      "html_tag": "div",
+      "css_classes": "tx"
+     }
+    },
+    {
+     "id": "574cd30d",
+     "elType": "widget",
+     "widgetType": "shortcode",
+     "isInner": false,
+     "elements": [],
+     "settings": {
+      "shortcode": "[wl_hero_scena]",
+      "_css_classes": "wl-scena"
+     }
+    }
+   ],
+   "settings": {
+    "content_width": "full",
+    "html_tag": "section",
+    "css_classes": "hero",
+    "_element_id": "hero"
+   }
+  }
+ ],
+ "page_settings": []
+}

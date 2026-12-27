@@ -1,0 +1,4 @@
+/* Tylko w edytorze Elementora: wszystko widoczne i klikalne, bez ruchu */
+body.wl *{animation:none!important}
+body.wl .sw{opacity:1}
+body.wl .hero .wl-scena{pointer-events:none}

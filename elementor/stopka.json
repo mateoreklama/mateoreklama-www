@@ -1,0 +1,129 @@
+{
+ "version": "0.4",
+ "title": "Włącznik: stopka",
+ "type": "container",
+ "content": [
+  {
+   "id": "544f09aa",
+   "elType": "container",
+   "isInner": false,
+   "elements": [
+    {
+     "id": "e2088f64",
+     "elType": "container",
+     "isInner": true,
+     "elements": [
+      {
+       "id": "ff11679d",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "elements": [],
+       "settings": {
+        "title": "+48 507 513 486",
+        "header_size": "div",
+        "link": {
+         "url": "tel:+48507513486"
+        }
+       }
+      }
+     ],
+     "settings": {
+      "content_width": "full",
+      "html_tag": "div",
+      "css_classes": "szyld"
+     }
+    },
+    {
+     "id": "c76a15e8",
+     "elType": "container",
+     "isInner": true,
+     "elements": [
+      {
+       "id": "e346b8be",
+       "elType": "container",
+       "isInner": true,
+       "elements": [
+        {
+         "id": "ef53ab39",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "elements": [],
+         "settings": {
+          "title": "MATEOREKLAMA",
+          "header_size": "div",
+          "link": {
+           "url": "/"
+          },
+          "_css_classes": "marka"
+         }
+        },
+        {
+         "id": "5fe73f12",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "elements": [],
+         "settings": {
+          "editor": "<address><p class=\"ik-map-pin\"><span>Al. Tadeusza Kościuszki 101, <span class=\"nw\">90-441 Łódź</span><br>Spotkania tylko po umówieniu telefonicznym.</span></p><a class=\"ik-envelope-simple\" href=\"mailto:biuro@mateoreklama.pl\">biuro@mateoreklama.pl</a><a class=\"ik-facebook-logo\" href=\"https://www.facebook.com/mateoreklama\">Facebook</a><a class=\"ik-instagram-logo\" href=\"https://www.instagram.com/mateoreklama\">Instagram</a><a class=\"ik-tiktok-logo\" href=\"https://www.tiktok.com/@mateoreklama\">TikTok</a></address>",
+          "_css_classes": "sto-adres"
+         }
+        }
+       ],
+       "settings": {
+        "content_width": "full",
+        "html_tag": "div",
+        "css_classes": "sto-dane"
+       }
+      },
+      {
+       "id": "7b48b7b5",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "elements": [],
+       "settings": {
+        "editor": "<nav aria-label=\"Usługi w stopce\"><ul><li><a href=\"/tworzenie-stron-internetowych/\">Tworzenie stron internetowych</a></li><li><a href=\"https://odprojektudorealizacji.pl/\">Strony HTML</a></li><li><a href=\"/projekty-graficzne-materialow-reklamowych/\">Projekty graficzne</a></li><li><a href=\"/druk-materialow-reklamowych/\">Druk reklamowy</a></li><li><a href=\"/montaz-reklam-i-oklejanie/\">Montaż reklam i oklejanie</a></li><li><a href=\"/pakiety-obsluga-wordpress/\">Opieka nad WordPressem</a></li></ul></nav>",
+        "_css_classes": "sto-lista"
+       }
+      },
+      {
+       "id": "8001bef9",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "elements": [],
+       "settings": {
+        "editor": "<nav aria-label=\"Menu w stopce\"><ul><li><a href=\"/oferta/\">Oferta</a></li><li><a href=\"/realizacje/\">Realizacje</a></li><li><a href=\"/cennik-projekty-graficzne/\">Cennik</a></li><li><a href=\"/o-nas/\">O nas</a></li><li><a href=\"/kontakt/\">Kontakt</a></li><li><a href=\"/faq/\">FAQ</a></li><li><a href=\"/polityka-prywatnosci/\">Polityka prywatności</a></li></ul></nav>",
+        "_css_classes": "sto-lista"
+       }
+      },
+      {
+       "id": "8c26f4d2",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "elements": [],
+       "settings": {
+        "editor": "<p>© 2009–2026 MATEOREKLAMA Mateusz Graczyk, NIP 7262505785. Ceny na stronie są cenami netto.</p>",
+        "_css_classes": "prawa"
+       }
+      }
+     ],
+     "settings": {
+      "content_width": "full",
+      "html_tag": "div",
+      "css_classes": "sto"
+     }
+    }
+   ],
+   "settings": {
+    "content_width": "full",
+    "html_tag": "footer",
+    "css_classes": "stopka"
+   }
+  }
+ ],
+ "page_settings": []
+}
