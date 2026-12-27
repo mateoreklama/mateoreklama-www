@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Próbny WordPress z szablonami (na bazie test_playground.py ze skilla wordpress-elementor).
-python3 elementor/test.py KATALOG_WYNIKOW [--serwuj] [--pro KATALOG/elementor-pro]
-  --pro     rozpakowany Elementor Pro (poza repo): prawdziwe mega menu, Custom CSS i Theme Builder
-  Stary kit 12 + globalne.php + 3 szablony; Custom CSS, Custom Fonts i Theme Builder zasymulowane (bez Pro).
-  Menu z Pro zastępuje atrapa.
-  --serwuj  zostawia serwer na http://127.0.0.1:9400 (strona: /strona-glowna-wlacznik/)"""
+"""Próbny WordPress: stary kit 12 jak na żywej stronie, potem kit-wlacznik.zip wgrany importerem Elementora.
+python3 elementor/test.py KATALOG_WYNIKOW --pro KATALOG/elementor-pro [--serwuj] [--pelny]
+  --pro     rozpakowany Elementor Pro (poza repo), wymagany
+  --serwuj  zostawia serwer na http://127.0.0.1:9400 (strona: /strona-glowna-wlacznik/)
+  --pelny   wgrywa kit-wlacznik-pelny.zip"""
 import json, os, shutil, signal, subprocess, sys, tempfile, time, urllib.request
 from pathlib import Path
 
@@ -16,8 +15,8 @@ for n in ["naglowek.json", "strona-glowna.json", "stopka.json"]: shutil.copy(E /
 require_once '/wordpress/wp-load.php';
 wp_set_current_user(1);
 $pro = defined('ELEMENTOR_PRO_VERSION');
-$dir = '/wordpress/import'; $czesc = []; $ids = []; $err = []; $plugin = \Elementor\Plugin::$instance;
-// Stary kit 12 jak na żywej stronie (z proba/test_globalne.py), potem globalne.php uruchomiony dwa razy.
+$dir = '/wordpress/import'; $ids = []; $err = []; $plugin = \Elementor\Plugin::$instance;
+// Stary kit 12 jak na żywej stronie (z proba/test_globalne.py).
 $kid = (int) get_option('elementor_active_kit');
 $ty = function ($id, $f, $s, $w, $ls) { return ['_id' => $id, 'title' => $id, 'typography_typography' => 'custom', 'typography_font_family' => $f, 'typography_font_size' => ['unit' => 'px', 'size' => $s], 'typography_font_weight' => $w, 'typography_letter_spacing' => ['unit' => 'px', 'size' => $ls]]; };
 $old = ['system_colors' => [['_id' => 'primary', 'title' => 'P', 'color' => '#020202'], ['_id' => 'secondary', 'title' => 'S', 'color' => '#202020'], ['_id' => 'text', 'title' => 'T', 'color' => '#020202'], ['_id' => 'accent', 'title' => 'A', 'color' => '#F5F5F5']],
@@ -28,60 +27,50 @@ $old = ['system_colors' => [['_id' => 'primary', 'title' => 'P', 'color' => '#02
  'button_text_color' => '#FFFFFF', 'button_padding' => ['unit' => 'px', 'top' => '20', 'right' => '30', 'bottom' => '20', 'left' => '30', 'isLinked' => false], 'button_border_radius' => ['unit' => 'px', 'top' => '50', 'right' => '50', 'bottom' => '50', 'left' => '50', 'isLinked' => true],
  'image_border_radius' => ['unit' => 'px', 'top' => '3', 'right' => '3', 'bottom' => '3', 'left' => '3', 'isLinked' => true], 'space_between_widgets' => ['unit' => 'px', 'column' => '20', 'row' => '20', 'size' => 20, 'isLinked' => true]];
 update_post_meta($kid, '_elementor_page_settings', $old);
-require "$dir/globalne.php"; do_action('admin_init'); delete_option('wl_globalne_v1'); do_action('admin_init');
-$po = get_post_meta($kid, '_elementor_page_settings', true);
-$zm = []; foreach ($old as $k => $v) if (!in_array($k, ['custom_colors', 'custom_typography']) && $po[$k] != $v) $zm[] = $k;
-$kit_raport = ['zmienione_stare' => $zm, 'kolory' => count($po['custom_colors']), 'style' => count($po['custom_typography'])];
 require_once ABSPATH . 'wp-admin/includes/image.php';
-$bib = []; $up = wp_upload_dir(); wp_mkdir_p($up['basedir'] . '/wl/ikony');
-foreach (array_merge(glob('/wordpress/zdjecia/*.*'), glob('/wordpress/zdjecia/ikony/*.svg')) as $f) {
-  $n = str_replace('/wordpress/zdjecia/', '', $f); $cel = $up['basedir'] . '/wl/' . $n; copy($f, $cel);
-  $svg = substr($n, -4) === '.svg';
-  $id = wp_insert_attachment(['post_mime_type' => $svg ? 'image/svg+xml' : 'image/webp', 'post_title' => basename($n), 'post_status' => 'inherit'], $cel);
-  if (!$svg) wp_update_attachment_metadata($id, wp_generate_attachment_metadata($id, $cel));
-  $bib[$n] = ['id' => $id, 'url' => wp_make_link_relative($up['baseurl'] . '/wl/' . $n)];
-}
-$podmien = function (&$x) use (&$podmien, $bib) { if (!is_array($x)) return;
-  if (isset($x['url']) && is_string($x['url']) && preg_match('~/uploads/wl/(.+)$~', $x['url'], $m) && isset($bib[$m[1]])) { $x['id'] = $bib[$m[1]]['id']; $x['url'] = $bib[$m[1]]['url']; if (!empty($x['alt'])) update_post_meta($x['id'], '_wp_attachment_image_alt', $x['alt']); }
-  foreach ($x as &$y) $podmien($y); };
-$css = ''; $zbierz = function ($e) use (&$zbierz, &$css) { foreach ($e as $x) { if (!$pro && !empty($x['settings']['custom_css'])) $css .= str_replace('selector', '.elementor-element.elementor-element-' . $x['id'], $x['settings']['custom_css']) . "\n"; $zbierz($x['elements']); } };
-// Bez Pro nie ma widżetu Menu: w teście w jego miejsce wchodzi ATRAPA (sam rząd linków), żeby nagłówek miał wysokość i tekst.
-$atrapa = function ($e) use (&$atrapa) { foreach ($e as &$x) { if (($x['widgetType'] ?? '') === 'mega-menu') { $h = ''; foreach ($x['settings']['menu_items'] as $m) $h .= '<a href="' . $m['item_link']['url'] . '">' . $m['item_title'] . '</a>'; $x = ['id' => $x['id'], 'elType' => 'widget', 'widgetType' => 'html', 'settings' => ['_css_classes' => 'wl-menu', 'html' => '<nav class="wl-atrapa">' . $h . '</nav>'], 'elements' => []]; } else $x['elements'] = $atrapa($x['elements']); } return $e; };
-foreach (['naglowek.json', 'strona-glowna.json', 'stopka.json'] as $n) {
-  $tpl = json_decode(str_replace('https:\/\/mateoreklama.pl\/wp-content\/uploads\/wl\/', '\/wp-content\/uploads\/wl\/', str_replace('https://mateoreklama.pl/wp-content/uploads/wl/', '/wp-content/uploads/wl/', file_get_contents("$dir/$n"))), true);
-  if (!$pro) $tpl['content'] = $atrapa($tpl['content']); $podmien($tpl['content']); $zbierz($tpl['content']);
-  $typ = ['naglowek.json' => 'header', 'stopka.json' => 'footer'][$n] ?? 'page'; $tpl['type'] = $pro ? $typ : 'page';
-  $res = $plugin->templates_manager->import_template(['fileName' => $n, 'fileData' => base64_encode(wp_json_encode($tpl))]);
-  if (is_wp_error($res)) { $err[] = "$n: " . $res->get_error_message(); continue; }
-  $data = json_decode(get_post_meta($res[0]['template_id'], '_elementor_data', true), true);
-  if (!$data) { $err[] = "$n: pusty po imporcie"; continue; }
-  $czy = substr_count(wp_json_encode($data), '"custom_css"'); $ma = substr_count(wp_json_encode($tpl['content']), '"custom_css"');
-  if ($czy < $ma) $err[] = "$n: import zgubił custom_css ($czy z $ma)";
-  // import Elementora zmienia ID i próbuje pobrać zdjęcia, więc do podglądu wstawiamy treść z pliku
-  update_post_meta($res[0]['template_id'], '_elementor_data', wp_slash(wp_json_encode($tpl['content'])));
-  $czesc[$n] = $tpl['content']; $ids[$n] = $res[0]['template_id'];
-  if ($pro && $typ !== 'page') { update_post_meta($ids[$n], '_elementor_conditions', ['include/general']); wp_update_post(['ID' => $ids[$n], 'post_status' => 'publish']); }
-}
+// Serwer z plikami: adresy mateoreklama.pl/wp-content/uploads/wl(-fonty)/ podaje z dysku (na żywo pliki wgrywa się wcześniej).
+add_filter('pre_http_request', function ($r, $a, $url) { if (!preg_match('~/uploads/wl/(.+)$~', $url, $m)) return $r; $f = '/wordpress/zdjecia/' . $m[1];
+  return ['headers' => [], 'body' => is_file($f) ? file_get_contents($f) : '', 'response' => ['code' => is_file($f) ? 200 : 404, 'message' => ''], 'cookies' => [], 'filename' => null]; }, 10, 3);
+update_option('elementor_unfiltered_files_upload', '1');
+remove_all_filters('wp_update_attachment_metadata'); // simplexml w Playground wywraca PHP na SVG, na prawdziwym serwerze działa
+$plugin->app = $plugin->app ?: new \Elementor\App\App();
+$mod = $plugin->app->get_component('import-export-customization') ?: new \Elementor\App\Modules\ImportExportCustomization\Module();
+copy("$dir/kit.zip", '/tmp/kit.zip');
+try { $wynik = $mod->import_kit('/tmp/kit.zip', ['include' => ['templates', 'settings']]); } catch (\Throwable $e) { $wynik = []; $err[] = 'kit: ' . $e->getMessage(); }
+$ids = $wynik['templates']['succeed'] ?? []; // klucze liczbowe importer przenumerowuje, więc szukamy po typie
+foreach ($ids as $x) { $d = $plugin->documents->get($x); $ids[['header' => 9701, 'footer' => 9702, 'page' => 9703][$d->get_name()]] = $x; }
+ foreach ($wynik['templates']['failed'] ?? [] as $n => $x) $err[] = "szablon $n: $x";
+$nowy = (int) get_option('elementor_active_kit'); $po = get_post_meta($nowy, '_elementor_page_settings', true);
+$zm = []; foreach ($old as $k => $v) if (!in_array($k, ['custom_colors', 'custom_typography']) && ($po[$k] ?? null) != $v) $zm[] = $k;
+$kit_raport = ['stary' => $kid, 'nowy' => $nowy, 'zmienione_stare' => $zm, 'kolory' => count($po['custom_colors']), 'style' => count($po['custom_typography']), 'fonty' => count($wynik['site-settings']['custom-fonts'] ?? [])];
+// Fonty z mateoreklama.pl podawane z próbnego serwera
+// importer Pro nie nadaje fontom typu, na żywo robi to „Aktualizuj” w każdym foncie
+foreach (get_posts(['post_type' => 'elementor_font', 'posts_per_page' => 20]) as $f) wp_set_object_terms($f->ID, 'custom', 'elementor_font_type');
+foreach (get_posts(['post_type' => 'elementor_font', 'posts_per_page' => 20]) as $f) foreach (['elementor_font_files', 'elementor_font_face'] as $k)
+  update_post_meta($f->ID, $k, map_deep(get_post_meta($f->ID, $k, true), function ($v) { return is_string($v) ? str_replace('https://mateoreklama.pl/wp-content', content_url(), $v) : $v; }));
+apply_filters('elementor/fonts/additional_fonts', []); // na żywo robi to wejście do edytora
+// Alty: importer Elementora ich nie przenosi, na żywo wpisuje się je w Bibliotece mediów.
+$alty = []; $zb = function ($x) use (&$zb, &$alty) { if (!is_array($x)) return; if (!empty($x['url']) && !empty($x['alt'])) $alty[basename($x['url'])] = $x['alt']; foreach ($x as $y) $zb($y); };
+$zb(json_decode(file_get_contents("$dir/strona-glowna.json"), true)); $zb(json_decode(file_get_contents("$dir/naglowek.json"), true));
+$zal = get_posts(['post_type' => 'attachment', 'posts_per_page' => 200, 'post_status' => 'inherit']); $kit_raport['zdjecia'] = count($zal); $kit_raport['svg'] = count(array_filter($zal, function ($z) { return $z->post_mime_type === 'image/svg+xml'; })); $kit_raport['lista_fontow'] = get_option('elementor_fonts_manager_font_types');
+foreach ($zal as $z) if (isset($alty[$z->post_title])) update_post_meta($z->ID, '_wp_attachment_image_alt', $alty[$z->post_title]);
+$css = ''; $dane = json_decode(get_post_meta($ids[9703] ?? 0, '_elementor_data', true), true);
+if (!$dane) $err[] = 'strona główna pusta po imporcie: ' . json_encode($ids) . ' ' . strlen(get_post_meta($ids[9703] ?? 0, '_elementor_data', true)) . ' ' . json_last_error_msg();
+foreach ([9701, 9702] as $n) if (isset($ids[$n])) update_post_meta($ids[$n], '_elementor_conditions', ['include/general']);
 if ($pro) \ElementorPro\Modules\ThemeBuilder\Module::instance()->get_conditions_manager()->get_cache()->regenerate();
 $pid = wp_insert_post(['post_type' => 'page', 'post_status' => 'publish', 'post_title' => 'Strona główna Włącznik', 'post_name' => 'strona-glowna-wlacznik']);
 foreach (['_elementor_edit_mode' => 'builder', '_elementor_template_type' => 'wp-page', '_elementor_version' => ELEMENTOR_VERSION, '_wp_page_template' => 'elementor_header_footer'] as $k => $v) update_post_meta($pid, $k, $v);
-update_post_meta($pid, '_elementor_data', wp_slash(wp_json_encode($czesc['strona-glowna.json'])));
-// Fonty zamiast Elementor > Custom Fonts (Pro)
-foreach ([['WL Archivo Expanded', 800, 'archivo-expanded-800'], ['WL Archivo', 800, 'archivo-800'], ['WL Archivo', 700, 'archivo-700'], ['WL Familjen', 400, 'familjen-grotesk-400'], ['WL Familjen', 500, 'familjen-grotesk-500'], ['WL Familjen', 600, 'familjen-grotesk-600'], ['WL Familjen', 700, 'familjen-grotesk-700']] as $f)
-  $css .= "@font-face{font-family:'{$f[0]}';font-weight:{$f[1]};font-display:swap;src:url(/wp-content/uploads/wl-fonty/{$f[2]}.woff2) format('woff2')}\n";
-$css .= "html{scrollbar-gutter:stable}body{margin:0}.wl-atrapa{display:flex;gap:2rem}.wl-atrapa a{color:var(--e-global-color-wlbialy);text-decoration:none;font:600 17px/44px 'WL Familjen'}@media(max-width:1024px){.wl-atrapa{display:none}}\n";
+update_post_meta($pid, '_elementor_data', wp_slash(wp_json_encode($dane)));
+$css .= "html{scrollbar-gutter:stable}body{margin:0}\n";
 wp_mkdir_p(WPMU_PLUGIN_DIR);
 file_put_contents(WPMU_PLUGIN_DIR . '/wl-test.php', '<?php add_filter("hello_elementor_header_footer", "__return_false");'
-  . 'add_action("wp_head", function () { echo "<style>" . base64_decode("' . base64_encode($css) . '") . "</style>"; }, 999);'
-  . 'function wl_test_szablon($id) { if (is_page("strona-glowna-wlacznik")) echo \\Elementor\\Plugin::$instance->frontend->get_builder_content_for_display($id); }'
-  . (defined('ELEMENTOR_PRO_VERSION') ? '' : 'add_action("elementor/page_templates/header-footer/before_content", function () { wl_test_szablon(' . (int) $ids['naglowek.json'] . '); }, 5);'
-  . 'add_action("elementor/page_templates/header-footer/after_content", function () { wl_test_szablon(' . (int) $ids['stopka.json'] . '); }, 20);'));
+  . 'add_action("wp_head", function () { echo "<style>" . base64_decode("' . base64_encode($css) . '") . "</style>"; }, 999);');
 global $wp_rewrite; $wp_rewrite->set_permalink_structure('/%postname%/'); flush_rewrite_rules();
 update_option('elementor_unfiltered_files_upload', '1');
 $plugin->files_manager->clear_cache();
 file_put_contents("$dir/result.json", json_encode(['errors' => $err, 'kit' => $kit_raport, 'elementor' => ELEMENTOR_VERSION, 'pro' => $pro ? ELEMENTOR_PRO_VERSION : null, 'wp' => get_bloginfo('version')]));
 """)
-shutil.copy(E / "globalne.php", imp)
+shutil.copy(E / ("kit-wlacznik-pelny.zip" if "--pelny" in sys.argv else "kit-wlacznik.zip"), imp / "kit.zip")
 steps = [{"step": "installPlugin", "pluginData": {"resource": "wordpress.org/plugins", "slug": "elementor"}},
          {"step": "installTheme", "themeData": {"resource": "wordpress.org/themes", "slug": "hello-elementor"}, "options": {"activate": True}}]
 cmd = ["npx", "-y", "@wp-playground/cli@latest", "server", "--port=9400", "--mount=%s:/wordpress/import" % imp]

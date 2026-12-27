@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Buduje naglowek.json, strona-glowna.json, stopka.json i zdjecia/wl-logo.svg (plan v2: bez wtyczki).
-Kolory i pismo tylko z globalnych „WŁ …” (globalne.php). Poprawki rób tutaj, nie w JSON-ie.
+Kolory i pismo tylko z globalnych „WŁ …” (kit.py). Poprawki rób tutaj, nie w JSON-ie.
 Użycie: python3 elementor/buduj.py      (wymaga fontTools i brotli)"""
-import json, re, urllib.parse
+import json, re, sys, urllib.parse
 from pathlib import Path
 from bs4 import BeautifulSoup
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import panel, kit
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 from fontTools.pens.svgPathPen import SVGPathPen
@@ -202,8 +204,7 @@ selector .wl-sp>.e-con.on img{animation:wl-mig .5s linear .35s both}
 selector .wl-noc{width:235vw;top:0;translate:-19% -9%}
 selector .wl-cie{background:linear-gradient(0deg,var(--noc) 34%,transparent 66%)}
 selector .wl-tx{width:auto;left:var(--bok);right:var(--bok);bottom:1.5rem}
-selector .wl-lead.elementor-widget.elementor-widget{margin:.8rem 0 1.2rem;font-size:1.0625rem}
-selector .wl-lead.wl-lead .elementor-widget-container,selector .wl-lead.elementor-widget.elementor-widget{font-size:1.0625rem}
+selector .wl-lead.elementor-widget.elementor-widget{margin:.8rem 0 1.2rem}
 selector .wl-rz{flex-wrap:nowrap;justify-content:space-between;gap:.5rem}
 selector .wl-b .elementor-button{min-height:3.25rem;padding:.5rem .9rem;font-size:.9375rem;white-space:nowrap}
 selector .px-s{padding:.25rem}
@@ -303,7 +304,7 @@ def hero():
         ikony += s.replace('class="ik ', 'class="')
     tx = kontener([
         naglowek_tekst(DANE["h1"], "h1", "bialy", "h1"),
-        tekst("<p>%s</p>" % ZUPA.select_one(".hero .tx>p").decode_contents(), "cichyc", "lead", "wl-lead"),
+        tekst("<p>%s</p>" % ZUPA.select_one(".hero .tx>p").decode_contents(), "cichyc", "leadh", "wl-lead"),
         kontener([
             widget("button", "wl-b", {"background_color": kolor("zolty"), "button_text_color": kolor("czarny"), "typography_typography": pismo("przyc"),
                                      "hover_color": kolor("czarny"), "button_background_hover_color": kolor("zolty")},
@@ -438,15 +439,14 @@ FIRMA = [("Tworzenie stron internetowych", "/tworzenie-stron-internetowych/"), (
          ("Montaż reklam i\u00a0oklejanie", "/montaz-reklam-i-oklejanie/"), ("Opieka nad WordPressem", "/pakiety-obsluga-wordpress/")]
 STRONY_MENU = MENU + [("FAQ", "/faq/"), ("Polityka prywatności", "/polityka-prywatnosci/")]
 
-STOPKA_CSS = """selector{ZMIENNE;display:block;overflow:clip;color:var(--jasny);min-height:0}
-selector .wl-szyld{position:relative;max-width:70rem;margin:0 auto 3.5rem;padding-top:4rem;display:block}
+STOPKA_CSS = """selector{ZMIENNE;overflow:clip;color:var(--jasny);min-height:0}
+selector .wl-szyld{position:relative;-wsrodku:70rem;margin-bottom:3.5rem;padding-top:4rem}
 selector .wl-szyld::before{content:"";display:block;position:absolute;inset:0 18% auto;width:auto;height:4rem;border-style:solid;border-color:var(--linia);border-width:0 .35rem;border-radius:0}
 selector .wl-szyld .elementor-heading-title{margin:0}
-selector .wl-szyld .elementor-heading-title>a{display:block;text-align:center;padding:clamp(1.6rem,5vw,3.5rem) 1rem;border-radius:1.2rem;background:var(--z);color:var(--ciemny);box-shadow:0 0 4rem color-mix(in oklab,var(--z) 45%,transparent);font-size:clamp(1.9rem,7.4vw,6.6rem);line-height:1;letter-spacing:-.045em;white-space:nowrap}
+selector .wl-szyld .elementor-heading-title>a{display:block;text-align:center;padding:clamp(1.6rem,5vw,3.5rem) 1rem;border-radius:1.2rem;background:var(--z);color:var(--ciemny);box-shadow:0 0 4rem color-mix(in oklab,var(--z) 45%,transparent);white-space:nowrap}
 selector .wl-szyld .elementor-heading-title>a:hover,selector .wl-szyld .elementor-heading-title>a:focus-visible{color:var(--ciemny);box-shadow:0 0 6rem color-mix(in oklab,var(--z) 55%,transparent)}
-selector .wl-sto{max-width:82rem;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem;align-items:start;width:100%}
+selector .wl-sto{-wsrodku:82rem;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem;align-items:start}
 selector .wl-sto>.elementor-element{width:auto;max-width:none;min-width:0}
-selector .wl-dane{display:block}
 selector .wl-dane .wl-logo{margin-bottom:1rem;text-align:left}
 selector .wl-dane .wl-logo img{width:LOGOrem;height:auto;max-width:100%}
 selector .wl-adres p{text-wrap:pretty;margin:0;max-width:62ch;position:relative;padding-left:2.225rem}
@@ -477,7 +477,7 @@ def stopka(logo_em):
         stopka_html = HTML[HTML.index('<footer'):]
         a = stopka_html.index('href="https://www.%s.com/' % n)
         ik.append("selector .wl-kontakt li:nth-child(%d) a{--ik:%s}" % (i, maska(HTML[HTML.index('<footer') + a:][:60])))
-    tel = naglowek_tekst("+48 507 513 486", "div", "czarny", "h1", url="tel:+48507513486")
+    tel = naglowek_tekst("+48 507 513 486", "div", "czarny", "tel", url="tel:+48507513486")
     dane = kontener([
         zdjecie("wl-logo.svg", "MATEOREKLAMA", "wl-logo", url="/"),
         tekst('<p>Al. Tadeusza Kościuszki 101, <span style="white-space:nowrap">90-441 Łódź</span><br>Spotkania tylko po umówieniu telefonicznym.</p>', "bialy", "tekst", "wl-adres"),
@@ -495,7 +495,18 @@ def stopka(logo_em):
                     background_background="classic", padding=wym("2rem", "clamp(1.25rem,4vw,4rem)", "2.5rem", u="custom"),
                     custom_css=poza_edytorem(css))
 
+KROJE = {'"WL Archivo Expanded"': "wlh2", '"WL Archivo"': "wlcytat", '"WL Familjen"': "wltekst"}
+def do_panelu(k):
+    """Kroje pisma w CSS z ustawień witryny, proste reguły układu do pól panelu."""
+    if k["settings"].get("custom_css"):
+        for n, i in KROJE.items():
+            k["settings"]["custom_css"] = k["settings"]["custom_css"].replace(n, "var(--e-global-typography-%s-font-family)" % i)
+        panel.przenies(k)
+    else:
+        for d in k["elements"]: do_panelu(d)
+
 def zapisz(plik, tytul, typ, tresc):
+    for k in tresc: do_panelu(k)
     (E / plik).write_text(json.dumps({"version": "0.4", "title": tytul, "type": typ, "page_settings": [], "content": tresc},
                                      ensure_ascii=False, indent=1))
 
@@ -508,5 +519,6 @@ if __name__ == "__main__":
     main = kontener(tresc, "wl-main", tytul="Treść strony", html_tag="main", _element_id="content")
     zapisz("strona-glowna.json", "Włącznik: strona główna", "page", [main])
     zapisz("stopka.json", "Włącznik: stopka", "footer", [stopka(em)])
+    kit.main(); print("CSS -> panel:", panel.licz)
     zle = [f for f in ("naglowek.json", "strona-glowna.json", "stopka.json") if re.search("#FFC937", (E / f).read_text(), re.I)]
     print("OK", {f.name: f.stat().st_size for f in E.glob("*.json")}, "#FFC937 w:", zle)

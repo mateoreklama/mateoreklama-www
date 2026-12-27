@@ -22,11 +22,13 @@ Nie używaj: własnej wtyczki, shortcode'ów, Custom CSS całej witryny (działa
 | Plik | Gdzie |
 |---|---|
 | `fonty/*.woff2` (7 plików, gotowe) | Elementor > Editor > Custom Elements > fonty |
-| `globalne.php` (gotowy) | WPCode, PHP Snippet, uruchomić raz |
+| `kit-wlacznik.zip` (kolory, style, fonty, nagłówek, stopka, strona) | Elementor > Narzędzia > Website Templates > Import |
 | `strona-glowna.json`, `naglowek.json`, `stopka.json` | Szablony > Import |
 | `zdjecia/` | Biblioteka mediów |
 
 ## 3. Kolory i fonty globalne (gotowe i sprawdzone)
+**Zmiana 27.12.2026:** `globalne.php` zastąpił kit Elementora (`kit.py`): 15 kolorów i 23 style pisma w Ustawieniach witryny. Import tworzy nowy kit, dokłada „WŁ” do starych kolorów, a poprzedni kit zostaje. Układ sekcji (kolumny, odstępy, wyrównanie, szerokości, tablet i telefon) jest w polach panelu, przenosi go `panel.py`. `kit-wlacznik-pelny.zip` ustawia też style systemowe i zmieni stare podstrony, więc dopiero po ich przebudowie. Dalsze wzmianki o `globalne.php` są historyczne.
+
 Kit 12 na żywej stronie obsługuje też stare podstrony. Jego 4 kolory systemowe i 4 style pisma **zostają bez zmian**. Nowe dopisujemy obok, jako własne kolory i style „WŁ”. Po przebudowie wszystkich podstron stare można usunąć.
 
 - `globalne.php` dopisuje je ze stałymi ID (`wlzolty`, `wlnoc`, `wlh1`…), bo do nich odwołuje się JSON. Dodane ręcznie dostałyby losowe ID i szablon straciłby kolory. Przed zmianą zapisuje kopię ustawień w opcji `wl_globalne_kopia`.
@@ -100,7 +102,7 @@ Sekcja = kontener `section` na pełną szerokość, tło z globalnych. Jak najmn
 
 **Etap 4, szkic na mateoreklama.pl (po „ok”).**
 1. Kopia zapasowa.
-2. Wgraj fonty i zdjęcia, uruchom `globalne.php`, wyłącz go. Sprawdź 3 stare podstrony: bez zmian.
+2. Wgraj `zdjecia/` do `wp-content/uploads/wl/` i `fonty/` do `wp-content/uploads/wl-fonty/`, włącz w Elementorze niefiltrowane pliki (SVG). Zaimportuj `kit-wlacznik.zip`. W Elementor > Custom Fonts otwórz każdy z 3 fontów „WL” i kliknij Aktualizuj (importer Pro ich nie włącza). Wpisz alty zdjęć w Bibliotece mediów. Sprawdź 3 stare podstrony: bez zmian.
 3. Podmień w JSON adresy zdjęć na adresy z Biblioteki mediów.
 4. Szkic strony „Strona główna Włącznik”, noindex, wstaw szablon, Yoast skopiuj z 3583.
 5. Nagłówek i stopka z warunkiem wyświetlania **tylko na tej stronie**. Szablony 769 i 38 bez zmian.
