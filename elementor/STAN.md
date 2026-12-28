@@ -1,7 +1,6 @@
-# STAN (28.12.2026, po etapie 4)
-Cel: strona główna „Włącznik” w Elementorze. mateoreklama.pl bez zmian dla odwiedzających.
-Zrobione: szkic 4952, nagłówek 4955, stopka 4957 (instalator, WPCode 4926, włączony, ma „Cofnij”). Włączona funkcja Elementora „Menu” (mega-menu, wcześniej domyślna). CSS na szkicu: przyciski bez odstępu -2 px i cienia z kitu 12. Przełącznik w hero zostaje jako widget HTML.
-Następny krok: Mateo sprawdza hero i cały szkic (zalogowany). Podgląd bez logowania nie działa, więc wysokości 1440/768/390, JS i LiteSpeed niesprawdzone.
-Decyzje: edytujemy w Elementorze, HTML zostaje jako wzór. „Cofnij” i ponowna instalacja kasują ręczne zmiany.
-Przed publikacją: „publikuj” od Mateo, potwierdzić „28 opinii w Google” i 3 cytaty.
-Linki: https://mateoreklama.pl/?page_id=4952&preview=true
+# STAN (28.12.2026, opublikowane)
+Cel: strona główna „Włącznik” na mateoreklama.pl w Elementorze.
+Zrobione: 4952 opublikowana i ustawiona jako główna (index, canonical /, 1 H1). Stara 3583 jako szkic. Instalator 4926 wyłączony. Sprawdzone 1440 i 390: brak błędów w konsoli.
+Następny krok: Mateo zatwierdza zmianę WPCode 4902 (https://mcp.wpvibe.ai/approve/op_59a676f621c44aff, ważne do 15:11) i włącza fragment (preload starych fontów pominięty na 4952). Potem PageSpeed 3 razy (telefon min. 90, LCP do 2,5 s).
+Powrót: opublikować 3583, ustawić w Ustawienia > Czytanie, wyczyścić cache.
+Decyzje: edytujemy w Elementorze, HTML jako wzór. Podstrony mają stary nagłówek i stopkę.
