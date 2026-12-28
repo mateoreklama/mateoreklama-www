@@ -1,6 +1,6 @@
-# STAN (28.12.2026, opublikowane)
-Cel: strona główna „Włącznik” na mateoreklama.pl w Elementorze.
-Zrobione: 4952 opublikowana i ustawiona jako główna (index, canonical /, 1 H1). Stara 3583 jako szkic. Instalator 4926 wyłączony. Sprawdzone 1440 i 390: brak błędów w konsoli.
-Następny krok: Mateo zatwierdza zmianę WPCode 4902 (https://mcp.wpvibe.ai/approve/op_59a676f621c44aff, ważne do 15:11) i włącza fragment (preload starych fontów pominięty na 4952). Potem PageSpeed 3 razy (telefon min. 90, LCP do 2,5 s).
-Powrót: opublikować 3583, ustawić w Ustawienia > Czytanie, wyczyścić cache.
-Decyzje: edytujemy w Elementorze, HTML jako wzór. Podstrony mają stary nagłówek i stopkę.
+# STAN (28.12.2026, publikacja cofnięta)
+Cel: nowy wygląd „Włącznik” w Elementorze. Mateo NIE chce teraz podmiany strony głównej.
+Zrobione: przywrócona stara strona główna 3583 (canonical /, index). Nowa 4952 wróciła do szkicu (noindex). WPCode 4902 bez zmian, instalator 4926 wyłączony.
+Zostało na stronie: szkic, nagłówek 4955 i stopka 4957 (tylko dla szkicu), kolory i style „WŁ” w kicie 12, włączona funkcja „Menu”.
+Następny krok: decyzja Mateo co dalej ze szkicem. Nie podmieniać strony głównej bez wyraźnej zgody na samą podmianę.
+Usunięcie wszystkiego: włączyć 4926 i w Kokpicie „Cofnij i usuń nową stronę”.
